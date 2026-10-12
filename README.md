@@ -3,6 +3,16 @@
 边练打字，边学 **Java / Python** 编程语言，边背 **英语六级 / 考研** 词汇。
 微服务架构，后续新增功能只需增加新服务，不影响现有模块。
 
+## 界面预览
+
+| 首页仪表盘 | 编程语言练习列表 |
+|:---:|:---:|
+| ![首页](docs/screenshots/home.png) | ![编程练习列表](docs/screenshots/code-list.png) |
+
+| 编程打字 · 语法高亮对照 | 词汇打字 · 看释义拼写 | 排行榜 |
+|:---:|:---:|:---:|
+| ![编程打字](docs/screenshots/code-typing.png) | ![词汇打字](docs/screenshots/word-typing.png) | ![排行榜](docs/screenshots/leaderboard.png) |
+
 ## 一、功能总览
 
 | 模块 | 功能 |
