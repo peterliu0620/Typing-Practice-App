@@ -1,0 +1,55 @@
+# ==================== Java / Maven ====================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+.mvn/timing.properties
+
+# ==================== Node / 前端 ====================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# 网关托管的前端构建产物（由 typing-web/dist 复制而来，属于构建输出）
+typing-gateway/src/main/resources/static/
+
+# ==================== 运行时数据（H2 文件库 / 日志） ====================
+# 注意：必须锚定到仓库根目录（前导 /），否则会误伤
+# typing-content-service/src/main/resources/data/ 下的题库 JSON
+/data/
+/logs/
+*.log
+*.mv.db
+*.trace.db
+*.lock.db
+*.h2.db
+
+# ==================== IDE / 编辑器 ====================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+
+# ==================== 操作系统 ====================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==================== 临时 / 调试产物 ====================
+*.tmp
+*.bak

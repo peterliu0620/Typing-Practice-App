@@ -1,0 +1,3452 @@
+[
+ {
+  "word": "abide",
+  "phonetic": "/əˈbaɪd/",
+  "translation": "vi. 遵守；vt. 容忍",
+  "example": "You must abide by the rules."
+ },
+ {
+  "word": "abolition",
+  "phonetic": "/ˌæbəˈlɪʃn/",
+  "translation": "n. 废除，废止",
+  "example": "He fought for the abolition of slavery."
+ },
+ {
+  "word": "abort",
+  "phonetic": "/əˈbɔːt/",
+  "translation": "vi./vt. 中止，使流产",
+  "example": "The mission was aborted."
+ },
+ {
+  "word": "abreast",
+  "phonetic": "/əˈbrest/",
+  "translation": "adv. 并列地（keep abreast of）",
+  "example": "Keep abreast of new research."
+ },
+ {
+  "word": "abrupt",
+  "phonetic": "/əˈbrʌpt/",
+  "translation": "adj. 突然的；唐突的",
+  "example": "The meeting came to an abrupt end."
+ },
+ {
+  "word": "absolve",
+  "phonetic": "/əbˈzɒlv/",
+  "translation": "vt. 解除责任，赦免",
+  "example": "The court absolved him of blame."
+ },
+ {
+  "word": "abstain",
+  "phonetic": "/əbˈsteɪn/",
+  "translation": "vi. 弃权；戒绝",
+  "example": "Three members abstained from voting."
+ },
+ {
+  "word": "accede",
+  "phonetic": "/əkˈsiːd/",
+  "translation": "vi. 同意；就任",
+  "example": "He acceded to the throne in 2020."
+ },
+ {
+  "word": "acclaim",
+  "phonetic": "/əˈkleɪm/",
+  "translation": "n./vt. 称赞，欢迎",
+  "example": "The novel won critical acclaim."
+ },
+ {
+  "word": "accomplice",
+  "phonetic": "/əˈkɒmplɪs/",
+  "translation": "n. 共犯，同谋",
+  "example": "The police caught his accomplice."
+ },
+ {
+  "word": "accountable",
+  "phonetic": "/əˈkaʊntəbl/",
+  "translation": "adj. 负有责任的",
+  "example": "Leaders are accountable for results."
+ },
+ {
+  "word": "accredit",
+  "phonetic": "/əˈkredɪt/",
+  "translation": "vt. 委派；认证",
+  "example": "The school is fully accredited."
+ },
+ {
+  "word": "acumen",
+  "phonetic": "/ˈækjəmən/",
+  "translation": "n. 敏锐，精明",
+  "example": "She has great business acumen."
+ },
+ {
+  "word": "adamant",
+  "phonetic": "/ˈædəmənt/",
+  "translation": "adj. 坚定不移的",
+  "example": "He remained adamant on the issue."
+ },
+ {
+  "word": "additive",
+  "phonetic": "/ˈædətɪv/",
+  "translation": "n. 添加剂",
+  "example": "Avoid foods with additives."
+ },
+ {
+  "word": "adduce",
+  "phonetic": "/əˈdjuːs/",
+  "translation": "vt. 引用；举出",
+  "example": "Counsel adduced fresh evidence."
+ },
+ {
+  "word": "adherent",
+  "phonetic": "/ədˈhɪərənt/",
+  "translation": "n. 拥护者，信徒",
+  "example": "He is a strict adherent of the theory."
+ },
+ {
+  "word": "adjourn",
+  "phonetic": "/əˈdʒɜːn/",
+  "translation": "vi./vt. 休会，延期",
+  "example": "The court adjourned for lunch."
+ },
+ {
+  "word": "admonish",
+  "phonetic": "/ədˈmɒnɪʃ/",
+  "translation": "vt. 告诫，警告",
+  "example": "The judge admonished the jury."
+ },
+ {
+  "word": "adorn",
+  "phonetic": "/əˈdɔːn/",
+  "translation": "vt. 装饰，装扮",
+  "example": "Flowers adorned the hall."
+ },
+ {
+  "word": "advent",
+  "phonetic": "/ˈædvent/",
+  "translation": "n. 到来，出现",
+  "example": "The advent of AI changed work."
+ },
+ {
+  "word": "adversary",
+  "phonetic": "/ˈædvəsəri/",
+  "translation": "n. 对手，敌手",
+  "example": "Respect your adversary."
+ },
+ {
+  "word": "adversity",
+  "phonetic": "/ədˈvɜːsəti/",
+  "translation": "n. 逆境，不幸",
+  "example": "He faced adversity with courage."
+ },
+ {
+  "word": "aesthetic",
+  "phonetic": "/iːsˈθetɪk/",
+  "translation": "adj. 审美的",
+  "example": "The design has aesthetic appeal."
+ },
+ {
+  "word": "affable",
+  "phonetic": "/ˈæfəbl/",
+  "translation": "adj. 和蔼可亲的",
+  "example": "Our host was affable and kind."
+ },
+ {
+  "word": "affinity",
+  "phonetic": "/əˈfɪnəti/",
+  "translation": "n. 亲和力；吸引力",
+  "example": "She feels a strong affinity with him."
+ },
+ {
+  "word": "affront",
+  "phonetic": "/əˈfrʌnt/",
+  "translation": "n./vt. 侮辱，冒犯",
+  "example": "The remark was an affront to us."
+ },
+ {
+  "word": "aggravate",
+  "phonetic": "/ˈæɡrəveɪt/",
+  "translation": "vt. 加重，使恶化",
+  "example": "The delay aggravated the problem."
+ },
+ {
+  "word": "aggregate",
+  "phonetic": "/ˈæɡrɪɡət/",
+  "translation": "n. 总数；adj. 合计的",
+  "example": "The aggregate rose by 5%."
+ },
+ {
+  "word": "agile",
+  "phonetic": "/ˈædʒaɪl/",
+  "translation": "adj. 敏捷的，灵活的",
+  "example": "Agile teams adapt quickly."
+ },
+ {
+  "word": "alienate",
+  "phonetic": "/ˈeɪliəneɪt/",
+  "translation": "vt. 使疏远，离间",
+  "example": "Arrogance alienates friends."
+ },
+ {
+  "word": "allege",
+  "phonetic": "/əˈledʒ/",
+  "translation": "vt. 声称，指控",
+  "example": "The suit alleges negligence."
+ },
+ {
+  "word": "allegiance",
+  "phonetic": "/əˈliːdʒəns/",
+  "translation": "n. 忠诚，拥护",
+  "example": "Soldiers pledge allegiance."
+ },
+ {
+  "word": "alleviate",
+  "phonetic": "/əˈliːvieɪt/",
+  "translation": "vt. 减轻，缓解",
+  "example": "Tax cuts alleviate hardship."
+ },
+ {
+  "word": "allude",
+  "phonetic": "/əˈluːd/",
+  "translation": "vi. 暗指，提到",
+  "example": "He alluded to past failures."
+ },
+ {
+  "word": "allure",
+  "phonetic": "/əˈlʊə/",
+  "translation": "n./vt. 诱惑，吸引",
+  "example": "The allure of fame is strong."
+ },
+ {
+  "word": "aloof",
+  "phonetic": "/əˈluːf/",
+  "translation": "adj. 冷淡的，疏远的",
+  "example": "He remained aloof from the group."
+ },
+ {
+  "word": "altruism",
+  "phonetic": "/ˈæltruɪzəm/",
+  "translation": "n. 利他主义，无私",
+  "example": "Altruism drives volunteers."
+ },
+ {
+  "word": "ambiguity",
+  "phonetic": "/ˌæmbɪˈɡjuːəti/",
+  "translation": "n. 含糊不清，歧义",
+  "example": "The clause is full of ambiguity."
+ },
+ {
+  "word": "ambivalent",
+  "phonetic": "/æmˈbɪvələnt/",
+  "translation": "adj. 矛盾的，情感矛盾的",
+  "example": "She felt ambivalent about moving."
+ },
+ {
+  "word": "ameliorate",
+  "phonetic": "/əˈmiːliəreɪt/",
+  "translation": "vt. 改善，改良",
+  "example": "Reforms ameliorated living conditions."
+ },
+ {
+  "word": "amenable",
+  "phonetic": "/əˈmiːnəbl/",
+  "translation": "adj. 顺从的，经得起检验的",
+  "example": "He is amenable to suggestions."
+ },
+ {
+  "word": "amiable",
+  "phonetic": "/ˈeɪmiəbl/",
+  "translation": "adj. 和蔼的，亲切的",
+  "example": "Our neighbor is amiable."
+ },
+ {
+  "word": "amplify",
+  "phonetic": "/ˈæmplɪfaɪ/",
+  "translation": "vt. 放大，增强",
+  "example": "Social media amplifies rumors."
+ },
+ {
+  "word": "analogous",
+  "phonetic": "/əˈnæləɡəs/",
+  "translation": "adj. 类似的，相似的",
+  "example": "The process is analogous to baking."
+ },
+ {
+  "word": "anarchy",
+  "phonetic": "/ˈænəki/",
+  "translation": "n. 无政府状态，混乱",
+  "example": "The strike led to near anarchy."
+ },
+ {
+  "word": "animosity",
+  "phonetic": "/ˌænɪˈmɒsəti/",
+  "translation": "n. 敌意，憎恶",
+  "example": "There is deep animosity between them."
+ },
+ {
+  "word": "anomaly",
+  "phonetic": "/əˈnɒməli/",
+  "translation": "n. 异常，反常",
+  "example": "The data shows one anomaly."
+ },
+ {
+  "word": "antagonize",
+  "phonetic": "/ænˈtæɡənaɪz/",
+  "translation": "vt. 使对立，招惹",
+  "example": "Do not antagonize the voters."
+ },
+ {
+  "word": "antipathy",
+  "phonetic": "/ænˈtɪpəθi/",
+  "translation": "n. 反感，厌恶",
+  "example": "He has an antipathy to crowds."
+ },
+ {
+  "word": "antiquated",
+  "phonetic": "/ˈæntɪkweɪtɪd/",
+  "translation": "adj. 过时的，陈旧的",
+  "example": "The equipment is antiquated."
+ },
+ {
+  "word": "apathetic",
+  "phonetic": "/ˌæpəˈθetɪk/",
+  "translation": "adj. 冷漠的，无动于衷的",
+  "example": "Voters grew apathetic."
+ },
+ {
+  "word": "appall",
+  "phonetic": "/əˈpɔːl/",
+  "translation": "vt. 使震惊，使惊恐",
+  "example": "The conditions appalled inspectors."
+ },
+ {
+  "word": "appease",
+  "phonetic": "/əˈpiːz/",
+  "translation": "vt. 安抚，缓和",
+  "example": "The gift appeased the child."
+ },
+ {
+  "word": "apposite",
+  "phonetic": "/ˈæpəzɪt/",
+  "translation": "adj. 恰当的，贴切的",
+  "example": "He chose an apposite example."
+ },
+ {
+  "word": "apprehend",
+  "phonetic": "/ˌæprɪˈhend/",
+  "translation": "vt. 领会；逮捕",
+  "example": "The suspect was apprehended."
+ },
+ {
+  "word": "arbiter",
+  "phonetic": "/ˈɑːbɪtə/",
+  "translation": "n. 仲裁人，裁决者",
+  "example": "The judge was the arbiter."
+ },
+ {
+  "word": "arcane",
+  "phonetic": "/ɑːˈkeɪn/",
+  "translation": "adj. 神秘的，晦涩难懂的",
+  "example": "The text uses arcane symbols."
+ },
+ {
+  "word": "archaic",
+  "phonetic": "/ɑːˈkeɪɪk/",
+  "translation": "adj. 古老的，过时的",
+  "example": "The law uses archaic wording."
+ },
+ {
+  "word": "ardent",
+  "phonetic": "/ˈɑːdnt/",
+  "translation": "adj. 热情的，热烈的",
+  "example": "She is an ardent supporter."
+ },
+ {
+  "word": "arduous",
+  "phonetic": "/ˈɑːdjuəs/",
+  "translation": "adj. 艰巨的，费力的",
+  "example": "The journey was arduous."
+ },
+ {
+  "word": "articulate",
+  "phonetic": "/ɑːˈtɪkjuleɪt/",
+  "translation": "adj. 善于表达的",
+  "example": "She is smart and articulate."
+ },
+ {
+  "word": "ascertain",
+  "phonetic": "/ˌæsəˈteɪn/",
+  "translation": "vt. 查明，确定",
+  "example": "We must ascertain the cause."
+ },
+ {
+  "word": "aspiration",
+  "phonetic": "/ˌæspəˈreɪʃn/",
+  "translation": "n. 抱负，渴望",
+  "example": "She has aspirations to lead."
+ },
+ {
+  "word": "assent",
+  "phonetic": "/əˈsent/",
+  "translation": "n./vi. 同意，赞成",
+  "example": "The bill received royal assent."
+ },
+ {
+  "word": "assiduous",
+  "phonetic": "/əˈsɪdjuəs/",
+  "translation": "adj. 刻苦的，勤勉的",
+  "example": "Assiduous practice won the prize."
+ },
+ {
+  "word": "assuage",
+  "phonetic": "/əˈsweɪdʒ/",
+  "translation": "vt. 缓和，减轻",
+  "example": "Words cannot assuage her grief."
+ },
+ {
+  "word": "astute",
+  "phonetic": "/əˈstjuːt/",
+  "translation": "adj. 敏锐的，精明的",
+  "example": "He is an astute investor."
+ },
+ {
+  "word": "atrophy",
+  "phonetic": "/ˈætrəfi/",
+  "translation": "vi./n. 萎缩，衰退",
+  "example": "Muscles atrophy without use."
+ },
+ {
+  "word": "attenuate",
+  "phonetic": "/əˈtenjueɪt/",
+  "translation": "vt. 使减弱，稀释",
+  "example": "Distance attenuates the signal."
+ },
+ {
+  "word": "audacious",
+  "phonetic": "/ɔːˈdeɪʃəs/",
+  "translation": "adj. 大胆的，无畏的",
+  "example": "It was an audacious plan."
+ },
+ {
+  "word": "augment",
+  "phonetic": "/ɔːɡˈment/",
+  "translation": "vt. 增加，扩大",
+  "example": "We augmented the sample size."
+ },
+ {
+  "word": "auspicious",
+  "phonetic": "/ɔːˈspɪʃəs/",
+  "translation": "adj. 吉利的，吉祥的",
+  "example": "It was an auspicious start."
+ },
+ {
+  "word": "austere",
+  "phonetic": "/ɒˈstɪə/",
+  "translation": "adj. 严峻的；朴素的",
+  "example": "He led an austere life."
+ },
+ {
+  "word": "authoritarian",
+  "phonetic": "/ɔːˌθɒrɪˈteəriən/",
+  "translation": "adj. 独裁的，专制的",
+  "example": "The regime was authoritarian."
+ },
+ {
+  "word": "autonomous",
+  "phonetic": "/ɔːˈtɒnəməs/",
+  "translation": "adj. 自治的，自主的",
+  "example": "The region is largely autonomous."
+ },
+ {
+  "word": "avarice",
+  "phonetic": "/ˈævərɪs/",
+  "translation": "n. 贪婪",
+  "example": "Avarice ruined the family."
+ },
+ {
+  "word": "aversion",
+  "phonetic": "/əˈvɜːʃn/",
+  "translation": "n. 厌恶，反感",
+  "example": "She has an aversion to snakes."
+ },
+ {
+  "word": "balk",
+  "phonetic": "/bɔːk/",
+  "translation": "vi. 畏缩，犹豫",
+  "example": "Investors balked at the risk."
+ },
+ {
+  "word": "banal",
+  "phonetic": "/bəˈnɑːl/",
+  "translation": "adj. 平庸的，陈腐的",
+  "example": "The film was banal."
+ },
+ {
+  "word": "belie",
+  "phonetic": "/bɪˈlaɪ/",
+  "translation": "vt. 掩饰，与…矛盾",
+  "example": "His calm belied his anger."
+ },
+ {
+  "word": "belligerent",
+  "phonetic": "/bəˈlɪdʒərənt/",
+  "translation": "adj. 好战的，交战的",
+  "example": "He grew belligerent after drinking."
+ },
+ {
+  "word": "benevolent",
+  "phonetic": "/bəˈnevələnt/",
+  "translation": "adj. 仁慈的，慈善的",
+  "example": "A benevolent donor funded it."
+ },
+ {
+  "word": "bequeath",
+  "phonetic": "/bɪˈkwiːð/",
+  "translation": "vt. 遗赠，传给",
+  "example": "She bequeathed her estate to charity."
+ },
+ {
+  "word": "berate",
+  "phonetic": "/bɪˈreɪt/",
+  "translation": "vt. 严责，训斥",
+  "example": "The coach berated the players."
+ },
+ {
+  "word": "biased",
+  "phonetic": "/ˈbaɪəst/",
+  "translation": "adj. 有偏见的",
+  "example": "The sample was clearly biased."
+ },
+ {
+  "word": "bilateral",
+  "phonetic": "/ˌbaɪˈlætərəl/",
+  "translation": "adj. 双边的",
+  "example": "They signed a bilateral treaty."
+ },
+ {
+  "word": "bland",
+  "phonetic": "/blænd/",
+  "translation": "adj. 平淡的，温和的",
+  "example": "The soup was bland."
+ },
+ {
+  "word": "bombastic",
+  "phonetic": "/bɒmˈbæstɪk/",
+  "translation": "adj. 夸夸其谈的",
+  "example": "The speech was bombastic."
+ },
+ {
+  "word": "buoyant",
+  "phonetic": "/ˈbɔɪənt/",
+  "translation": "adj. 轻快的；上涨的",
+  "example": "Markets remained buoyant."
+ },
+ {
+  "word": "bureaucratic",
+  "phonetic": "/ˌbjʊərəˈkrætɪk/",
+  "translation": "adj. 官僚的",
+  "example": "The process is too bureaucratic."
+ },
+ {
+  "word": "candid",
+  "phonetic": "/ˈkændɪd/",
+  "translation": "adj. 坦率的，直言的",
+  "example": "Give me your candid opinion."
+ },
+ {
+  "word": "capitulate",
+  "phonetic": "/kəˈpɪtʃuleɪt/",
+  "translation": "vi. 投降，屈服",
+  "example": "The rebels refused to capitulate."
+ },
+ {
+  "word": "carping",
+  "phonetic": "/ˈkɑːpɪŋ/",
+  "translation": "adj. 吹毛求疵的",
+  "example": "He ignored carping critics."
+ },
+ {
+  "word": "catalyst",
+  "phonetic": "/ˈkætəlɪst/",
+  "translation": "n. 催化剂，诱因",
+  "example": "The crisis was a catalyst for change."
+ },
+ {
+  "word": "categorical",
+  "phonetic": "/ˌkætəˈɡɒrɪkl/",
+  "translation": "adj. 无条件的，明确的",
+  "example": "He gave a categorical denial."
+ },
+ {
+  "word": "censor",
+  "phonetic": "/ˈsensə/",
+  "translation": "vt./n. 审查，删改",
+  "example": "The film was censored."
+ },
+ {
+  "word": "cerebral",
+  "phonetic": "/səˈriːbrəl/",
+  "translation": "adj. 大脑的；理智的",
+  "example": "Chess is a cerebral game."
+ },
+ {
+  "word": "chagrin",
+  "phonetic": "/ˈʃæɡrɪn/",
+  "translation": "n. 懊恼，委屈",
+  "example": "To her chagrin, she lost."
+ },
+ {
+  "word": "chastise",
+  "phonetic": "/tʃæˈstaɪz/",
+  "translation": "vt. 严惩，谴责",
+  "example": "The teacher chastised the class."
+ },
+ {
+  "word": "chronological",
+  "phonetic": "/ˌkrɒnəˈlɒdʒɪkl/",
+  "translation": "adj. 按时间顺序的",
+  "example": "List events in chronological order."
+ },
+ {
+  "word": "circumspect",
+  "phonetic": "/ˈsɜːkəmspekt/",
+  "translation": "adj. 谨慎的，周到的",
+  "example": "Be circumspect in public."
+ },
+ {
+  "word": "clandestine",
+  "phonetic": "/klænˈdestɪn/",
+  "translation": "adj. 秘密的，暗中的",
+  "example": "They held clandestine meetings."
+ },
+ {
+  "word": "coerce",
+  "phonetic": "/kəʊˈɜːs/",
+  "translation": "vt. 强迫，胁迫",
+  "example": "No one can coerce a free choice."
+ },
+ {
+  "word": "cogent",
+  "phonetic": "/ˈkəʊdʒənt/",
+  "translation": "adj. 有说服力的",
+  "example": "She made a cogent argument."
+ },
+ {
+  "word": "coherent",
+  "phonetic": "/kəʊˈhɪərənt/",
+  "translation": "adj. 连贯的，一致的",
+  "example": "Write a coherent essay."
+ },
+ {
+  "word": "coincide",
+  "phonetic": "/ˌkəʊɪnˈsaɪd/",
+  "translation": "vi. 同时发生，一致",
+  "example": "Our views largely coincide."
+ },
+ {
+  "word": "collateral",
+  "phonetic": "/kəˈlætərəl/",
+  "translation": "n. 抵押品；adj. 并行的",
+  "example": "The loan required collateral."
+ },
+ {
+  "word": "collusion",
+  "phonetic": "/kəˈluːʒn/",
+  "translation": "n. 勾结，串通",
+  "example": "The firms acted in collusion."
+ },
+ {
+  "word": "commensurate",
+  "phonetic": "/kəˈmenʃərət/",
+  "translation": "adj. 相称的，相当的",
+  "example": "Pay should be commensurate with skill."
+ },
+ {
+  "word": "complacent",
+  "phonetic": "/kəmˈpleɪsnt/",
+  "translation": "adj. 自满的，沾沾自喜的",
+  "example": "Do not grow complacent."
+ },
+ {
+  "word": "complaisant",
+  "phonetic": "/kəmˈpleɪzənt/",
+  "translation": "adj. 殷勤的，随和的",
+  "example": "He was complaisant to a fault."
+ },
+ {
+  "word": "complicity",
+  "phonetic": "/kəmˈplɪsəti/",
+  "translation": "n. 共谋，牵连",
+  "example": "His complicity was proven."
+ },
+ {
+  "word": "comply",
+  "phonetic": "/kəmˈplaɪ/",
+  "translation": "vi. 遵守，服从",
+  "example": "All firms must comply."
+ },
+ {
+  "word": "compound",
+  "phonetic": "/ˈkɒmpaʊnd/",
+  "translation": "vt. 加重；n. 化合物",
+  "example": "Smoking compounds the risk."
+ },
+ {
+  "word": "comprehensive",
+  "phonetic": "/ˌkɒmprɪˈhensɪv/",
+  "translation": "adj. 全面的，综合的",
+  "example": "The review is comprehensive."
+ },
+ {
+  "word": "compromise",
+  "phonetic": "/ˈkɒmprəmaɪz/",
+  "translation": "n./vi. 妥协，折中",
+  "example": "Peace requires compromise."
+ },
+ {
+  "word": "concede",
+  "phonetic": "/kənˈsiːd/",
+  "translation": "vt. 承认；让步",
+  "example": "He conceded defeat gracefully."
+ },
+ {
+  "word": "conducive",
+  "phonetic": "/kənˈdjuːsɪv/",
+  "translation": "adj. 有助于…的",
+  "example": "Quiet is conducive to study."
+ },
+ {
+  "word": "conjecture",
+  "phonetic": "/kənˈdʒektʃə/",
+  "translation": "n./vt. 推测，猜测",
+  "example": "That is pure conjecture."
+ },
+ {
+  "word": "conscientious",
+  "phonetic": "/ˌkɒnʃiˈenʃəs/",
+  "translation": "adj. 认真的，尽责的",
+  "example": "She is a conscientious worker."
+ },
+ {
+  "word": "consecrate",
+  "phonetic": "/ˈkɒnsɪkreɪt/",
+  "translation": "vt. 献给，尊为神圣",
+  "example": "The chapel was consecrated in 1900."
+ },
+ {
+  "word": "consensus",
+  "phonetic": "/kənˈsensəs/",
+  "translation": "n. 共识，一致意见",
+  "example": "The experts reached a consensus."
+ },
+ {
+  "word": "conservative",
+  "phonetic": "/kənˈsɜːvətɪv/",
+  "translation": "adj. 保守的；n. 保守派",
+  "example": "He holds conservative views."
+ },
+ {
+  "word": "conspicuous",
+  "phonetic": "/kənˈspɪkjuəs/",
+  "translation": "adj. 显眼的，明显的",
+  "example": "She was conspicuous by her absence."
+ },
+ {
+  "word": "construe",
+  "phonetic": "/kənˈstruː/",
+  "translation": "vt. 解释，理解",
+  "example": "His words were construed as a threat."
+ },
+ {
+  "word": "consummate",
+  "phonetic": "/ˈkɒnsəmət/",
+  "translation": "adj. 完美的；vt. 完成",
+  "example": "He is a consummate professional."
+ },
+ {
+  "word": "contempt",
+  "phonetic": "/kənˈtempt/",
+  "translation": "n. 蔑视，轻视",
+  "example": "He showed contempt for the rules."
+ },
+ {
+  "word": "contentions",
+  "phonetic": "/kənˈtenʃəs/",
+  "translation": "adj. 有争议的",
+  "example": "The plan is contentious."
+ },
+ {
+  "word": "contingent",
+  "phonetic": "/kənˈtɪndʒənt/",
+  "translation": "adj. 视条件而定的",
+  "example": "Success is contingent on effort."
+ },
+ {
+  "word": "contravene",
+  "phonetic": "/ˌkɒntrəˈviːn/",
+  "translation": "vt. 违反，违背",
+  "example": "The act contravenes the law."
+ },
+ {
+  "word": "contrite",
+  "phonetic": "/ˈkɒntraɪt/",
+  "translation": "adj. 悔悟的，自责的",
+  "example": "He gave a contrite apology."
+ },
+ {
+  "word": "contrived",
+  "phonetic": "/kənˈtraɪvd/",
+  "translation": "adj. 不自然的，做作的",
+  "example": "The ending felt contrived."
+ },
+ {
+  "word": "controvert",
+  "phonetic": "/ˈkɒntrəvɜːt/",
+  "translation": "vt. 反驳，辩论",
+  "example": "The claim cannot be controverted."
+ },
+ {
+  "word": "conventional",
+  "phonetic": "/kənˈvenʃənl/",
+  "translation": "adj. 传统的，常规的",
+  "example": "Conventional methods failed."
+ },
+ {
+  "word": "copious",
+  "phonetic": "/ˈkəʊpiəs/",
+  "translation": "adj. 大量的，丰富的",
+  "example": "She took copious notes."
+ },
+ {
+  "word": "corollary",
+  "phonetic": "/kəˈrɒləri/",
+  "translation": "n. 必然结果，推论",
+  "example": "Poverty is a corollary of war."
+ },
+ {
+  "word": "corroborate",
+  "phonetic": "/kəˈrɒbəreɪt/",
+  "translation": "vt. 证实，支持",
+  "example": "Evidence corroborates his story."
+ },
+ {
+  "word": "cosmopolitan",
+  "phonetic": "/ˌkɒzməˈpɒlɪtən/",
+  "translation": "adj. 世界性的，国际化的",
+  "example": "It is a cosmopolitan city."
+ },
+ {
+  "word": "countenance",
+  "phonetic": "/ˈkaʊntənəns/",
+  "translation": "n. 面容；vt. 支持",
+  "example": "We cannot countenance cheating."
+ },
+ {
+  "word": "counterfeit",
+  "phonetic": "/ˈkaʊntəfɪt/",
+  "translation": "adj. 假冒的；vt. 伪造",
+  "example": "The note was counterfeit."
+ },
+ {
+  "word": "credible",
+  "phonetic": "/ˈkredəbl/",
+  "translation": "adj. 可信的，可靠的",
+  "example": "He is a credible witness."
+ },
+ {
+  "word": "credulous",
+  "phonetic": "/ˈkredjələs/",
+  "translation": "adj. 轻信的，易受骗的",
+  "example": "Credulous buyers lost money."
+ },
+ {
+  "word": "criterion",
+  "phonetic": "/kraɪˈtɪəriən/",
+  "translation": "n. 标准，准则（复数 criteria）",
+  "example": "What criteria did you use?"
+ },
+ {
+  "word": "culminate",
+  "phonetic": "/ˈkʌlmɪneɪt/",
+  "translation": "vi. 达到顶点，告终",
+  "example": "The festival culminated in fireworks."
+ },
+ {
+  "word": "culpable",
+  "phonetic": "/ˈkʌlpəbl/",
+  "translation": "adj. 应受责备的",
+  "example": "The report found him culpable."
+ },
+ {
+  "word": "cumbersome",
+  "phonetic": "/ˈkʌmbəsəm/",
+  "translation": "adj. 笨重的，繁琐的",
+  "example": "The process is cumbersome."
+ },
+ {
+  "word": "curtail",
+  "phonetic": "/kɜːˈteɪl/",
+  "translation": "vt. 削减，缩短",
+  "example": "They curtailed spending."
+ },
+ {
+  "word": "cynical",
+  "phonetic": "/ˈsɪnɪkl/",
+  "translation": "adj. 愤世嫉俗的",
+  "example": "He is cynical about politics."
+ },
+ {
+  "word": "dearth",
+  "phonetic": "/dɜːθ/",
+  "translation": "n. 缺乏，短缺",
+  "example": "There is a dearth of data."
+ },
+ {
+  "word": "debacle",
+  "phonetic": "/deɪˈbɑːkl/",
+  "translation": "n. 崩溃，惨败",
+  "example": "The launch was a debacle."
+ },
+ {
+  "word": "debase",
+  "phonetic": "/dɪˈbeɪs/",
+  "translation": "vt. 贬低，降低",
+  "example": "Inflation debases the currency."
+ },
+ {
+  "word": "debilitate",
+  "phonetic": "/dɪˈbɪlɪteɪt/",
+  "translation": "vt. 使衰弱",
+  "example": "Fever debilitated the patient."
+ },
+ {
+  "word": "decadent",
+  "phonetic": "/ˈdekədənt/",
+  "translation": "adj. 颓废的，堕落的",
+  "example": "The empire grew decadent."
+ },
+ {
+  "word": "decorous",
+  "phonetic": "/ˈdekərəs/",
+  "translation": "adj. 端庄的，得体的",
+  "example": "She behaved with decorous grace."
+ },
+ {
+  "word": "deem",
+  "phonetic": "/diːm/",
+  "translation": "vt. 认为，视为",
+  "example": "They deemed it necessary."
+ },
+ {
+  "word": "deference",
+  "phonetic": "/ˈdefərəns/",
+  "translation": "n. 尊重，顺从",
+  "example": "He bowed in deference."
+ },
+ {
+  "word": "deficient",
+  "phonetic": "/dɪˈfɪʃnt/",
+  "translation": "adj. 缺乏的，不足的",
+  "example": "The diet was deficient in iron."
+ },
+ {
+  "word": "deleterious",
+  "phonetic": "/ˌdeləˈtɪəriəs/",
+  "translation": "adj. 有害的",
+  "example": "Smoking is deleterious."
+ },
+ {
+  "word": "delineate",
+  "phonetic": "/dɪˈlɪnieɪt/",
+  "translation": "vt. 描画，描述",
+  "example": "The report delineates the risks."
+ },
+ {
+  "word": "demur",
+  "phonetic": "/dɪˈmɜː/",
+  "translation": "vi. 表示异议，反对",
+  "example": "She demurred at the suggestion."
+ },
+ {
+  "word": "denigrate",
+  "phonetic": "/ˈdenɪɡreɪt/",
+  "translation": "vt. 诋毁，贬低",
+  "example": "Do not denigrate others."
+ },
+ {
+  "word": "deplete",
+  "phonetic": "/dɪˈpliːt/",
+  "translation": "vt. 耗尽，使枯竭",
+  "example": "War depletes resources."
+ },
+ {
+  "word": "deplore",
+  "phonetic": "/dɪˈplɔː/",
+  "translation": "vt. 谴责，哀叹",
+  "example": "Leaders deplored the attack."
+ },
+ {
+  "word": "deprecate",
+  "phonetic": "/ˈdeprəkeɪt/",
+  "translation": "vt. 反对，不赞成",
+  "example": "We deprecate such violence."
+ },
+ {
+  "word": "deride",
+  "phonetic": "/dɪˈraɪd/",
+  "translation": "vt. 嘲笑，嘲弄",
+  "example": "Critics derided the idea."
+ },
+ {
+  "word": "derivative",
+  "phonetic": "/dɪˈrɪvətɪv/",
+  "translation": "adj. 派生的；n. 衍生物",
+  "example": "The work is largely derivative."
+ },
+ {
+  "word": "desiccate",
+  "phonetic": "/ˈdesɪkeɪt/",
+  "translation": "vt. 使干燥，使脱水",
+  "example": "The sun desiccated the soil."
+ },
+ {
+  "word": "desolate",
+  "phonetic": "/ˈdesələt/",
+  "translation": "adj. 荒凉的，孤独的",
+  "example": "The village felt desolate."
+ },
+ {
+  "word": "despise",
+  "phonetic": "/dɪˈspaɪz/",
+  "translation": "vt. 鄙视，蔑视",
+  "example": "He despises dishonesty."
+ },
+ {
+  "word": "desultory",
+  "phonetic": "/ˈdesəltəri/",
+  "translation": "adj. 散漫的，无计划的",
+  "example": "The talk was desultory."
+ },
+ {
+  "word": "detriment",
+  "phonetic": "/ˈdetrɪmənt/",
+  "translation": "n. 损害，伤害",
+  "example": "Smoking works to our detriment."
+ },
+ {
+  "word": "deviate",
+  "phonetic": "/ˈdiːvieɪt/",
+  "translation": "vi. 偏离，背离",
+  "example": "Do not deviate from the truth."
+ },
+ {
+  "word": "devious",
+  "phonetic": "/ˈdiːviəs/",
+  "translation": "adj. 狡诈的，曲折的",
+  "example": "He took a devious route."
+ },
+ {
+  "word": "devoid",
+  "phonetic": "/dɪˈvɔɪd/",
+  "translation": "adj. 缺乏的，无的",
+  "example": "The plan is devoid of logic."
+ },
+ {
+  "word": "dexterity",
+  "phonetic": "/dekˈsterəti/",
+  "translation": "n. 灵巧，熟练",
+  "example": "Typing fast requires dexterity."
+ },
+ {
+  "word": "didactic",
+  "phonetic": "/dɪˈdæktɪk/",
+  "translation": "adj. 说教的，教导的",
+  "example": "The tone was too didactic."
+ },
+ {
+  "word": "diffident",
+  "phonetic": "/ˈdɪfɪdənt/",
+  "translation": "adj. 缺乏自信的，羞怯的",
+  "example": "He is diffident in public."
+ },
+ {
+  "word": "digress",
+  "phonetic": "/daɪˈɡres/",
+  "translation": "vi. 离题，扯开",
+  "example": "Let me not digress further."
+ },
+ {
+  "word": "dilapidated",
+  "phonetic": "/dɪˈlæpɪdeɪtɪd/",
+  "translation": "adj. 破旧的，倒塌的",
+  "example": "The house looked dilapidated."
+ },
+ {
+  "word": "diligent",
+  "phonetic": "/ˈdɪlɪdʒənt/",
+  "translation": "adj. 勤勉的，认真的",
+  "example": "She is diligent at her studies."
+ },
+ {
+  "word": "discernible",
+  "phonetic": "/dɪˈsɜːnəbl/",
+  "translation": "adj. 可辨别的，看得出的",
+  "example": "There is no discernible pattern."
+ },
+ {
+  "word": "discord",
+  "phonetic": "/ˈdɪskɔːd/",
+  "translation": "n. 不和，不一致",
+  "example": "The family was full of discord."
+ },
+ {
+  "word": "discrepancy",
+  "phonetic": "/dɪsˈkrepənsi/",
+  "translation": "n. 差异，不一致",
+  "example": "There is a discrepancy in the data."
+ },
+ {
+  "word": "discretion",
+  "phonetic": "/dɪˈskreʃn/",
+  "translation": "n. 谨慎，自行决定",
+  "example": "Use your own discretion."
+ },
+ {
+  "word": "disingenuous",
+  "phonetic": "/ˌdɪsɪnˈdʒenjuəs/",
+  "translation": "adj. 不真诚的，狡诈的",
+  "example": "His answer was disingenuous."
+ },
+ {
+  "word": "disparage",
+  "phonetic": "/dɪˈspærɪdʒ/",
+  "translation": "vt. 贬低，轻视",
+  "example": "Never disparage your peers."
+ },
+ {
+  "word": "disparate",
+  "phonetic": "/ˈdɪspərət/",
+  "translation": "adj. 迥然不同的",
+  "example": "The data comes from disparate sources."
+ },
+ {
+  "word": "disseminate",
+  "phonetic": "/dɪˈsemɪneɪt/",
+  "translation": "vt. 散布，传播",
+  "example": "The group disseminates information."
+ },
+ {
+  "word": "dissent",
+  "phonetic": "/dɪˈsent/",
+  "translation": "vi./n. 不同意，异议",
+  "example": "Two judges dissented."
+ },
+ {
+  "word": "dissolution",
+  "phonetic": "/ˌdɪsəˈluːʃn/",
+  "translation": "n. 解散，溶解",
+  "example": "The dissolution of parliament."
+ },
+ {
+  "word": "dissonance",
+  "phonetic": "/ˈdɪsənəns/",
+  "translation": "n. 不和谐，不一致",
+  "example": "There is dissonance between words and deeds."
+ },
+ {
+  "word": "distortion",
+  "phonetic": "/dɪˈstɔːʃn/",
+  "translation": "n. 歪曲，变形",
+  "example": "The media caused a distortion."
+ },
+ {
+  "word": "diverge",
+  "phonetic": "/daɪˈvɜːdʒ/",
+  "translation": "vi. 分岔，分歧",
+  "example": "Their paths diverged later."
+ },
+ {
+  "word": "diversion",
+  "phonetic": "/daɪˈvɜːʃn/",
+  "translation": "n. 转移；消遣",
+  "example": "Reading is a pleasant diversion."
+ },
+ {
+  "word": "divulge",
+  "phonetic": "/daɪˈvʌldʒ/",
+  "translation": "vt. 泄露，透露",
+  "example": "He refused to divulge the source."
+ },
+ {
+  "word": "dogmatic",
+  "phonetic": "/dɒɡˈmætɪk/",
+  "translation": "adj. 教条的，武断的",
+  "example": "His views are dogmatic."
+ },
+ {
+  "word": "dominant",
+  "phonetic": "/ˈdɒmɪnənt/",
+  "translation": "adj. 占主导的",
+  "example": "English is the dominant language."
+ },
+ {
+  "word": "dormant",
+  "phonetic": "/ˈdɔːmənt/",
+  "translation": "adj. 休眠的，暂停的",
+  "example": "The volcano lies dormant."
+ },
+ {
+  "word": "dubious",
+  "phonetic": "/ˈdjuːbiəs/",
+  "translation": "adj. 可疑的，怀疑的",
+  "example": "The claim is dubious."
+ },
+ {
+  "word": "dupe",
+  "phonetic": "/djuːp/",
+  "translation": "n./vt. 欺骗，上当者",
+  "example": "Scammers dupe the elderly."
+ },
+ {
+  "word": "ebullient",
+  "phonetic": "/ɪˈbʌliənt/",
+  "translation": "adj. 热情奔放的",
+  "example": "She was ebullient after winning."
+ },
+ {
+  "word": "eclectic",
+  "phonetic": "/ɪˈklektɪk/",
+  "translation": "adj. 兼收并蓄的",
+  "example": "He has eclectic tastes."
+ },
+ {
+  "word": "efficacious",
+  "phonetic": "/ˌefɪˈkeɪʃəs/",
+  "translation": "adj. 有效的，灵验的",
+  "example": "The drug proved efficacious."
+ },
+ {
+  "word": "effrontery",
+  "phonetic": "/əˈfrʌntəri/",
+  "translation": "n. 厚颜无耻",
+  "example": "He had the effrontery to deny it."
+ },
+ {
+  "word": "egregious",
+  "phonetic": "/ɪˈɡriːdʒiəs/",
+  "translation": "adj. 极坏的，惊人的",
+  "example": "It was an egregious error."
+ },
+ {
+  "word": "elicit",
+  "phonetic": "/ɪˈlɪsɪt/",
+  "translation": "vt. 引出，探出",
+  "example": "The question elicited no answer."
+ },
+ {
+  "word": "elusive",
+  "phonetic": "/ɪˈluːsɪv/",
+  "translation": "adj. 难以捉摸的",
+  "example": "Success remained elusive."
+ },
+ {
+  "word": "emancipate",
+  "phonetic": "/ɪˈmænsɪpeɪt/",
+  "translation": "vt. 解放，释放",
+  "example": "Laws emancipated the slaves."
+ },
+ {
+  "word": "embellish",
+  "phonetic": "/ɪmˈbelɪʃ/",
+  "translation": "vt. 装饰，润色",
+  "example": "He embellished the story."
+ },
+ {
+  "word": "embroider",
+  "phonetic": "/ɪmˈbrɔɪdə/",
+  "translation": "vt. 刺绣；夸大",
+  "example": "She embroidered the truth."
+ },
+ {
+  "word": "eminent",
+  "phonetic": "/ˈemɪnənt/",
+  "translation": "adj. 杰出的，显赫的",
+  "example": "An eminent scholar spoke."
+ },
+ {
+  "word": "emphatic",
+  "phonetic": "/ɪmˈfætɪk/",
+  "translation": "adj. 强调的，坚决的",
+  "example": "He gave an emphatic denial."
+ },
+ {
+  "word": "empirical",
+  "phonetic": "/ɪmˈpɪrɪkl/",
+  "translation": "adj. 经验的，实证的",
+  "example": "Empirical evidence supports it."
+ },
+ {
+  "word": "emulate",
+  "phonetic": "/ˈemjuleɪt/",
+  "translation": "vt. 仿效，同…竞争",
+  "example": "Young players emulate the star."
+ },
+ {
+  "word": "encroach",
+  "phonetic": "/ɪnˈkrəʊtʃ/",
+  "translation": "vi. 侵占，蚕食",
+  "example": "Buildings encroach on farmland."
+ },
+ {
+  "word": "endemic",
+  "phonetic": "/enˈdemɪk/",
+  "translation": "adj. 地方性的，流行的",
+  "example": "Corruption is endemic here."
+ },
+ {
+  "word": "enervate",
+  "phonetic": "/ˈenəveɪt/",
+  "translation": "vt. 使衰弱，使无力",
+  "example": "The heat enervated us."
+ },
+ {
+  "word": "engender",
+  "phonetic": "/ɪnˈdʒendə/",
+  "translation": "vt. 产生，引起",
+  "example": "Fear engenders hatred."
+ },
+ {
+  "word": "enigma",
+  "phonetic": "/ɪˈnɪɡmə/",
+  "translation": "n. 谜，谜团",
+  "example": "His smile was an enigma."
+ },
+ {
+  "word": "ephemeral",
+  "phonetic": "/ɪˈfemərəl/",
+  "translation": "adj. 短暂的，朝生暮死的",
+  "example": "Fame is often ephemeral."
+ },
+ {
+  "word": "epitome",
+  "phonetic": "/ɪˈpɪtəmi/",
+  "translation": "n. 典型，缩影",
+  "example": "She is the epitome of grace."
+ },
+ {
+  "word": "equanimity",
+  "phonetic": "/ˌekwəˈnɪməti/",
+  "translation": "n. 沉着，平静",
+  "example": "He faced danger with equanimity."
+ },
+ {
+  "word": "equivocal",
+  "phonetic": "/ɪˈkwɪvəkl/",
+  "translation": "adj. 模棱两可的",
+  "example": "The answer was equivocal."
+ },
+ {
+  "word": "erroneous",
+  "phonetic": "/ɪˈrəʊniəs/",
+  "translation": "adj. 错误的",
+  "example": "The conclusion is erroneous."
+ },
+ {
+  "word": "erudite",
+  "phonetic": "/ˈeruːdaɪt/",
+  "translation": "adj. 博学的",
+  "example": "He is an erudite professor."
+ },
+ {
+  "word": "eschew",
+  "phonetic": "/ɪsˈtʃuː/",
+  "translation": "vt. 避开，回避",
+  "example": "She eschews gossip."
+ },
+ {
+  "word": "esoteric",
+  "phonetic": "/ˌesəˈterɪk/",
+  "translation": "adj. 深奥的，秘传的",
+  "example": "The topic is esoteric."
+ },
+ {
+  "word": "espouse",
+  "phonetic": "/ɪˈspaʊz/",
+  "translation": "vt. 拥护，支持",
+  "example": "He espouses radical ideas."
+ },
+ {
+  "word": "ethos",
+  "phonetic": "/ˈiːθɒs/",
+  "translation": "n. 民族精神，气质",
+  "example": "The school ethos values kindness."
+ },
+ {
+  "word": "eulogy",
+  "phonetic": "/ˈjuːlədʒi/",
+  "translation": "n. 颂词，悼词",
+  "example": "The minister gave a eulogy."
+ },
+ {
+  "word": "evanescent",
+  "phonetic": "/ˌevəˈnesnt/",
+  "translation": "adj. 迅速消失的",
+  "example": "The mist was evanescent."
+ },
+ {
+  "word": "exacerbate",
+  "phonetic": "/ɪɡˈzæsəbeɪt/",
+  "translation": "vt. 使恶化，加重",
+  "example": "Lying exacerbates the problem."
+ },
+ {
+  "word": "exacting",
+  "phonetic": "/ɪɡˈzæktɪŋ/",
+  "translation": "adj. 严格的，苛求的",
+  "example": "The work is exacting."
+ },
+ {
+  "word": "exculpate",
+  "phonetic": "/ˈekskʌlpeɪt/",
+  "translation": "vt. 开脱，证明无罪",
+  "example": "The evidence exculpated him."
+ },
+ {
+  "word": "exemplary",
+  "phonetic": "/ɪɡˈzempləri/",
+  "translation": "adj. 模范的，典范的",
+  "example": "Her conduct was exemplary."
+ },
+ {
+  "word": "exhaustive",
+  "phonetic": "/ɪɡˈzɔːstɪv/",
+  "translation": "adj. 详尽的，彻底的",
+  "example": "The report is exhaustive."
+ },
+ {
+  "word": "exonerate",
+  "phonetic": "/ɪɡˈzɒnəreɪt/",
+  "translation": "vt. 免除责任，昭雪",
+  "example": "The court exonerated him."
+ },
+ {
+  "word": "expedient",
+  "phonetic": "/ɪkˈspiːdiənt/",
+  "translation": "adj. 权宜的；n. 办法",
+  "example": "It was a temporary expedient."
+ },
+ {
+  "word": "expunge",
+  "phonetic": "/ɪkˈspʌndʒ/",
+  "translation": "vt. 删除，擦去",
+  "example": "Expunge the record."
+ },
+ {
+  "word": "extant",
+  "phonetic": "/ekˈstænt/",
+  "translation": "adj. 现存的，尚存的",
+  "example": "Few manuscripts are extant."
+ },
+ {
+  "word": "extol",
+  "phonetic": "/ɪkˈstəʊl/",
+  "translation": "vt. 颂扬，赞美",
+  "example": "Critics extolled the film."
+ },
+ {
+  "word": "extraneous",
+  "phonetic": "/ɪkˈstreɪniəs/",
+  "translation": "adj. 外来的，无关的",
+  "example": "Remove extraneous details."
+ },
+ {
+  "word": "extrapolate",
+  "phonetic": "/ɪkˈstræpəleɪt/",
+  "translation": "vt. 推断，外推",
+  "example": "We extrapolated from past data."
+ },
+ {
+  "word": "facetious",
+  "phonetic": "/fəˈsiːʃəs/",
+  "translation": "adj. 滑稽的，好开玩笑的",
+  "example": "He made a facetious remark."
+ },
+ {
+  "word": "facile",
+  "phonetic": "/ˈfæsaɪl/",
+  "translation": "adj. 轻易的，浅薄的",
+  "example": "That is a facile answer."
+ },
+ {
+  "word": "fallacious",
+  "phonetic": "/fəˈleɪʃəs/",
+  "translation": "adj. 谬误的，骗人的",
+  "example": "The argument is fallacious."
+ },
+ {
+  "word": "fastidious",
+  "phonetic": "/fæˈstɪdiəs/",
+  "translation": "adj. 挑剔的，一丝不苟的",
+  "example": "She is fastidious about hygiene."
+ },
+ {
+  "word": "fatuous",
+  "phonetic": "/ˈfætʃuəs/",
+  "translation": "adj. 愚昧的，蠢的",
+  "example": "It was a fatuous remark."
+ },
+ {
+  "word": "feckless",
+  "phonetic": "/ˈfekləs/",
+  "translation": "adj. 无用的，不负责任的",
+  "example": "A feckless plan failed."
+ },
+ {
+  "word": "feigned",
+  "phonetic": "/feɪnd/",
+  "translation": "adj. 假装的，虚伪的",
+  "example": "He showed feigned interest."
+ },
+ {
+  "word": "fervent",
+  "phonetic": "/ˈfɜːvənt/",
+  "translation": "adj. 热诚的，热烈的",
+  "example": "She is a fervent believer."
+ },
+ {
+  "word": "fetter",
+  "phonetic": "/ˈfetə/",
+  "translation": "vt. 束缚；n. 镣铐",
+  "example": "Rules fetter creativity."
+ },
+ {
+  "word": "fickle",
+  "phonetic": "/ˈfɪkl/",
+  "translation": "adj. 变化无常的",
+  "example": "Fashion is fickle."
+ },
+ {
+  "word": "fictitious",
+  "phonetic": "/fɪkˈtɪʃəs/",
+  "translation": "adj. 虚构的，假的",
+  "example": "The name is fictitious."
+ },
+ {
+  "word": "finesse",
+  "phonetic": "/fɪˈnes/",
+  "translation": "n. 技巧；vt. 巧妙处理",
+  "example": "He handled it with finesse."
+ },
+ {
+  "word": "flippant",
+  "phonetic": "/ˈflɪpənt/",
+  "translation": "adj. 轻率的，无礼的",
+  "example": "A flippant answer angered her."
+ },
+ {
+  "word": "flout",
+  "phonetic": "/flaʊt/",
+  "translation": "vt. 藐视，违抗",
+  "example": "They flouted the law."
+ },
+ {
+  "word": "foible",
+  "phonetic": "/ˈfɔɪbl/",
+  "translation": "n. 小缺点，弱点",
+  "example": "Everyone has a foible."
+ },
+ {
+  "word": "foment",
+  "phonetic": "/fəˈment/",
+  "translation": "vt. 煽动，激起",
+  "example": "Rumors fomented unrest."
+ },
+ {
+  "word": "forbear",
+  "phonetic": "/fɔːˈbeə/",
+  "translation": "vi. 忍耐，克制",
+  "example": "We forbore from comment."
+ },
+ {
+  "word": "forestall",
+  "phonetic": "/fɔːˈstɔːl/",
+  "translation": "vt. 预先阻止，先发制人",
+  "example": "They forestalled the attack."
+ },
+ {
+  "word": "formidable",
+  "phonetic": "/ˈfɔːmɪdəbl/",
+  "translation": "adj. 令人敬畏的，强大的",
+  "example": "A formidable opponent."
+ },
+ {
+  "word": "fortuitous",
+  "phonetic": "/fɔːˈtjuːɪtəs/",
+  "translation": "adj. 偶然的，幸运的",
+  "example": "A fortuitous meeting."
+ },
+ {
+  "word": "fractious",
+  "phonetic": "/ˈfrækʃəs/",
+  "translation": "adj. 易怒的，倔强的",
+  "example": "The crowd grew fractious."
+ },
+ {
+  "word": "fraudulent",
+  "phonetic": "/ˈfrɔːdjələnt/",
+  "translation": "adj. 欺诈的",
+  "example": "The deal was fraudulent."
+ },
+ {
+  "word": "frugal",
+  "phonetic": "/ˈfruːɡl/",
+  "translation": "adj. 节俭的",
+  "example": "He lived a frugal life."
+ },
+ {
+  "word": "furtive",
+  "phonetic": "/ˈfɜːtɪv/",
+  "translation": "adj. 偷偷的，隐秘的",
+  "example": "He cast a furtive glance."
+ },
+ {
+  "word": "futile",
+  "phonetic": "/ˈfjuːtaɪl/",
+  "translation": "adj. 无效的，无益的",
+  "example": "Resistance was futile."
+ },
+ {
+  "word": "garrulous",
+  "phonetic": "/ˈɡærələs/",
+  "translation": "adj. 唠叨的，话多的",
+  "example": "Our guide was garrulous."
+ },
+ {
+  "word": "germane",
+  "phonetic": "/dʒɜːˈmeɪn/",
+  "translation": "adj. 有密切关系的，贴切的",
+  "example": "Ask germane questions."
+ },
+ {
+  "word": "glib",
+  "phonetic": "/ɡlɪb/",
+  "translation": "adj. 能言善辩的，油滑的",
+  "example": "A glib salesperson."
+ },
+ {
+  "word": "gregarious",
+  "phonetic": "/ɡrɪˈɡeəriəs/",
+  "translation": "adj. 群居的，爱交际的",
+  "example": "He is gregarious by nature."
+ },
+ {
+  "word": "guile",
+  "phonetic": "/ɡaɪl/",
+  "translation": "n. 狡诈，诡计",
+  "example": "He won by guile."
+ },
+ {
+  "word": "hackneyed",
+  "phonetic": "/ˈhæknid/",
+  "translation": "adj. 陈腐的，老套的",
+  "example": "A hackneyed phrase."
+ },
+ {
+  "word": "harangue",
+  "phonetic": "/həˈræŋ/",
+  "translation": "n./vt. 长篇演说，训斥",
+  "example": "He harangued the crowd."
+ },
+ {
+  "word": "haughty",
+  "phonetic": "/ˈhɔːti/",
+  "translation": "adj. 傲慢的，骄傲的",
+  "example": "Her haughty manner annoyed us."
+ },
+ {
+  "word": "hegemony",
+  "phonetic": "/hɪˈdʒeməni/",
+  "translation": "n. 霸权，支配权",
+  "example": "The empire sought hegemony."
+ },
+ {
+  "word": "heresy",
+  "phonetic": "/ˈherəsi/",
+  "translation": "n. 异端邪说",
+  "example": "His ideas were deemed heresy."
+ },
+ {
+  "word": "hiatus",
+  "phonetic": "/haɪˈeɪtəs/",
+  "translation": "n. 间断，裂隙",
+  "example": "The show returned after a hiatus."
+ },
+ {
+  "word": "hyperbole",
+  "phonetic": "/haɪˈpɜːbəli/",
+  "translation": "n. 夸张，夸大",
+  "example": "The ad was pure hyperbole."
+ },
+ {
+  "word": "iconoclast",
+  "phonetic": "/aɪˈkɒnəklæst/",
+  "translation": "n. 打破传统观念的人",
+  "example": "He was an iconoclast in art."
+ },
+ {
+  "word": "idiosyncrasy",
+  "phonetic": "/ˌɪdiəˈsɪŋkrəsi/",
+  "translation": "n. 特质，癖好",
+  "example": "Everyone has an idiosyncrasy."
+ },
+ {
+  "word": "ignoble",
+  "phonetic": "/ɪɡˈnəʊbl/",
+  "translation": "adj. 卑鄙的，不光彩的",
+  "example": "It was an ignoble act."
+ },
+ {
+  "word": "illicit",
+  "phonetic": "/ɪˈlɪsɪt/",
+  "translation": "adj. 违法的，不正当的",
+  "example": "The illicit trade flourished."
+ },
+ {
+  "word": "immutable",
+  "phonetic": "/ɪˈmjuːtəbl/",
+  "translation": "adj. 不可变的，永恒的",
+  "example": "The laws of physics are immutable."
+ },
+ {
+  "word": "impartial",
+  "phonetic": "/ɪmˈpɑːʃl/",
+  "translation": "adj. 公正的，无偏见的",
+  "example": "An impartial referee."
+ },
+ {
+  "word": "impecunious",
+  "phonetic": "/ˌɪmpɪˈkjuːniəs/",
+  "translation": "adj. 贫穷的，没钱的",
+  "example": "He was impecunious but proud."
+ },
+ {
+  "word": "impediment",
+  "phonetic": "/ɪmˈpedɪmənt/",
+  "translation": "n. 障碍，阻碍",
+  "example": "Fear is an impediment."
+ },
+ {
+  "word": "imperative",
+  "phonetic": "/ɪmˈperətɪv/",
+  "translation": "adj. 绝对必要的；n. 命令",
+  "example": "It is imperative to act now."
+ },
+ {
+  "word": "impervious",
+  "phonetic": "/ɪmˈpɜːviəs/",
+  "translation": "adj. 不受影响的，透不过的",
+  "example": "The coat is impervious to rain."
+ },
+ {
+  "word": "impetuous",
+  "phonetic": "/ɪmˈpetʃuəs/",
+  "translation": "adj. 冲动的，鲁莽的",
+  "example": "He is impetuous by nature."
+ },
+ {
+  "word": "impinge",
+  "phonetic": "/ɪmˈpɪndʒ/",
+  "translation": "vi. 冲击，侵犯",
+  "example": "Noise impinges on study."
+ },
+ {
+  "word": "implacable",
+  "phonetic": "/ɪmˈplækəbl/",
+  "translation": "adj. 无法平息的，无情的",
+  "example": "An implacable enemy."
+ },
+ {
+  "word": "implausible",
+  "phonetic": "/ɪmˈplɔːzəbl/",
+  "translation": "adj. 难以置信的",
+  "example": "His excuse was implausible."
+ },
+ {
+  "word": "implicit",
+  "phonetic": "/ɪmˈplɪsɪt/",
+  "translation": "adj. 含蓄的，绝对的",
+  "example": "There was implicit trust."
+ },
+ {
+  "word": "importunate",
+  "phonetic": "/ɪmˈpɔːtʃənət/",
+  "translation": "adj. 缠扰不休的",
+  "example": "Importunate creditors called."
+ },
+ {
+  "word": "impoverish",
+  "phonetic": "/ɪmˈpɒvərɪʃ/",
+  "translation": "vt. 使贫穷，使枯竭",
+  "example": "War impoverishes nations."
+ },
+ {
+  "word": "improvident",
+  "phonetic": "/ɪmˈprɒvɪdənt/",
+  "translation": "adj. 不顾将来的，浪费的",
+  "example": "Improvident spending led to debt."
+ },
+ {
+  "word": "impugn",
+  "phonetic": "/ɪmˈpjuːn/",
+  "translation": "vt. 攻击，质疑",
+  "example": "He impugned her motives."
+ },
+ {
+  "word": "inadvertent",
+  "phonetic": "/ˌɪnədˈvɜːtənt/",
+  "translation": "adj. 疏忽的，无意中做的",
+  "example": "An inadvertent error."
+ },
+ {
+  "word": "incessant",
+  "phonetic": "/ɪnˈsesnt/",
+  "translation": "adj. 不断的，不停的",
+  "example": "Incessant rain delayed us."
+ },
+ {
+  "word": "inchoate",
+  "phonetic": "/ɪnˈkəʊət/",
+  "translation": "adj. 刚开始的，未完成的",
+  "example": "An inchoate plan."
+ },
+ {
+  "word": "incisive",
+  "phonetic": "/ɪnˈsaɪsɪv/",
+  "translation": "adj. 深刻的，尖锐的",
+  "example": "An incisive analysis."
+ },
+ {
+  "word": "inclined",
+  "phonetic": "/ɪnˈklaɪnd/",
+  "translation": "adj. 倾向于…的",
+  "example": "I am inclined to agree."
+ },
+ {
+  "word": "incompatible",
+  "phonetic": "/ˌɪnkəmˈpætəbl/",
+  "translation": "adj. 不相容的",
+  "example": "The two are incompatible."
+ },
+ {
+  "word": "incongruous",
+  "phonetic": "/ɪnˈkɒŋɡruəs/",
+  "translation": "adj. 不协调的，不一致的",
+  "example": "An incongruous remark."
+ },
+ {
+  "word": "incontrovertible",
+  "phonetic": "/ˌɪnkɒntrəˈvɜːtəbl/",
+  "translation": "adj. 无可辩驳的",
+  "example": "Incontrovertible evidence."
+ },
+ {
+  "word": "incorrigible",
+  "phonetic": "/ɪnˈkɒrɪdʒəbl/",
+  "translation": "adj. 不可救药的",
+  "example": "An incorrigible liar."
+ },
+ {
+  "word": "increment",
+  "phonetic": "/ˈɪŋkrəmənt/",
+  "translation": "n. 增加，增量",
+  "example": "Pay rose by increments."
+ },
+ {
+  "word": "indict",
+  "phonetic": "/ɪnˈdaɪt/",
+  "translation": "vt. 起诉，控告",
+  "example": "The grand jury indicted him."
+ },
+ {
+  "word": "indigenous",
+  "phonetic": "/ɪnˈdɪdʒənəs/",
+  "translation": "adj. 本土的，土生的",
+  "example": "Indigenous cultures."
+ },
+ {
+  "word": "indignant",
+  "phonetic": "/ɪnˈdɪɡnənt/",
+  "translation": "adj. 愤慨的，义愤的",
+  "example": "She was indignant at the charge."
+ },
+ {
+  "word": "indiscriminate",
+  "phonetic": "/ˌɪndɪˈskrɪmɪnət/",
+  "translation": "adj. 不加区别的，任意的",
+  "example": "Indiscriminate cutting of trees."
+ },
+ {
+  "word": "indolent",
+  "phonetic": "/ˈɪndələnt/",
+  "translation": "adj. 懒惰的",
+  "example": "An indolent lifestyle."
+ },
+ {
+  "word": "ineffable",
+  "phonetic": "/ɪnˈefəbl/",
+  "translation": "adj. 难以言喻的",
+  "example": "Ineffable beauty."
+ },
+ {
+  "word": "ineluctable",
+  "phonetic": "/ˌɪnɪˈlʌktəbl/",
+  "translation": "adj. 不可避免的",
+  "example": "An ineluctable fate."
+ },
+ {
+  "word": "inept",
+  "phonetic": "/ɪˈnept/",
+  "translation": "adj. 无能的，笨拙的",
+  "example": "An inept manager."
+ },
+ {
+  "word": "inert",
+  "phonetic": "/ɪˈnɜːt/",
+  "translation": "adj. 惰性的，呆滞的",
+  "example": "The gas is inert."
+ },
+ {
+  "word": "ingrained",
+  "phonetic": "/ɪnˈɡreɪnd/",
+  "translation": "adj. 根深蒂固的",
+  "example": "Deeply ingrained habits."
+ },
+ {
+  "word": "inherent",
+  "phonetic": "/ɪnˈhɪərənt/",
+  "translation": "adj. 固有的，内在的",
+  "example": "Inherent risks remain."
+ },
+ {
+  "word": "inimical",
+  "phonetic": "/ɪˈnɪmɪkl/",
+  "translation": "adj. 有害的，敌意的",
+  "example": "A climate inimical to growth."
+ },
+ {
+  "word": "iniquitous",
+  "phonetic": "/ɪˈnɪkwɪtəs/",
+  "translation": "adj. 不公正的，邪恶的",
+  "example": "An iniquitous law."
+ },
+ {
+  "word": "innocuous",
+  "phonetic": "/ɪˈnɒkjuəs/",
+  "translation": "adj. 无害的，无恶意的",
+  "example": "An innocuous comment."
+ },
+ {
+  "word": "innuendo",
+  "phonetic": "/ˌɪnjuˈendəʊ/",
+  "translation": "n. 暗讽，影射",
+  "example": "The remark was full of innuendo."
+ },
+ {
+  "word": "insidious",
+  "phonetic": "/ɪnˈsɪdiəs/",
+  "translation": "adj. 隐伏的，阴险的",
+  "example": "An insidious disease."
+ },
+ {
+  "word": "insinuate",
+  "phonetic": "/ɪnˈsɪnjueɪt/",
+  "translation": "vt. 暗示，含沙射影",
+  "example": "He insinuated that she lied."
+ },
+ {
+  "word": "insipid",
+  "phonetic": "/ɪnˈsɪpɪd/",
+  "translation": "adj. 淡而无味的，枯燥的",
+  "example": "An insipid conversation."
+ },
+ {
+  "word": "insolent",
+  "phonetic": "/ˈɪnsələnt/",
+  "translation": "adj. 无礼的，傲慢的",
+  "example": "An insolent reply."
+ },
+ {
+  "word": "intangible",
+  "phonetic": "/ɪnˈtændʒəbl/",
+  "translation": "adj. 无形的，触摸不到的",
+  "example": "Goodwill is an intangible asset."
+ },
+ {
+  "word": "interminable",
+  "phonetic": "/ɪnˈtɜːmɪnəbl/",
+  "translation": "adj. 冗长不堪的",
+  "example": "An interminable speech."
+ },
+ {
+  "word": "intractable",
+  "phonetic": "/ɪnˈtræktəbl/",
+  "translation": "adj. 难对付的，棘手的",
+  "example": "An intractable problem."
+ },
+ {
+  "word": "intransigent",
+  "phonetic": "/ɪnˈtrænsɪdʒənt/",
+  "translation": "adj. 不妥协的，不让步的",
+  "example": "He remained intransigent."
+ },
+ {
+  "word": "intrepid",
+  "phonetic": "/ɪnˈtrepɪd/",
+  "translation": "adj. 无畏的，勇敢的",
+  "example": "An intrepid explorer."
+ },
+ {
+  "word": "inundate",
+  "phonetic": "/ˈɪnʌndeɪt/",
+  "translation": "vt. 淹没，使不胜应付",
+  "example": "We were inundated with calls."
+ },
+ {
+  "word": "invective",
+  "phonetic": "/ɪnˈvektɪv/",
+  "translation": "n. 痛骂，猛烈抨击",
+  "example": "The article was pure invective."
+ },
+ {
+  "word": "inveterate",
+  "phonetic": "/ɪnˈvetərət/",
+  "translation": "adj. 根深蒂固的，积习的",
+  "example": "An inveterate smoker."
+ },
+ {
+  "word": "invidious",
+  "phonetic": "/ɪnˈvɪdiəs/",
+  "translation": "adj. 惹人反感的，不公平的",
+  "example": "An invidious comparison."
+ },
+ {
+  "word": "irascible",
+  "phonetic": "/ɪˈræsəbl/",
+  "translation": "adj. 易怒的，脾气坏的",
+  "example": "He grew irascible with age."
+ },
+ {
+  "word": "irresolute",
+  "phonetic": "/ɪˈrezəluːt/",
+  "translation": "adj. 优柔寡断的",
+  "example": "An irresolute leader."
+ },
+ {
+  "word": "itinerant",
+  "phonetic": "/aɪˈtɪnərənt/",
+  "translation": "adj. 巡回的，流动的",
+  "example": "An itinerant preacher."
+ },
+ {
+  "word": "jejune",
+  "phonetic": "/dʒɪˈdʒuːn/",
+  "translation": "adj. 幼稚的，贫乏的",
+  "example": "A jejune argument."
+ },
+ {
+  "word": "jocular",
+  "phonetic": "/ˈdʒɒkjələ/",
+  "translation": "adj. 爱开玩笑的，滑稽的",
+  "example": "He was in a jocular mood."
+ },
+ {
+  "word": "judicious",
+  "phonetic": "/dʒuˈdɪʃəs/",
+  "translation": "adj. 明智的，审慎的",
+  "example": "A judicious choice."
+ },
+ {
+  "word": "juxtapose",
+  "phonetic": "/ˌdʒʌkstəˈpəʊz/",
+  "translation": "vt. 并置，并列",
+  "example": "The artist juxtaposed images."
+ },
+ {
+  "word": "laconic",
+  "phonetic": "/ləˈkɒnɪk/",
+  "translation": "adj. 简洁的，简明的",
+  "example": "He gave a laconic reply."
+ },
+ {
+  "word": "lament",
+  "phonetic": "/ləˈment/",
+  "translation": "vi./vt. 哀悼，悲痛",
+  "example": "They lamented the loss."
+ },
+ {
+  "word": "languid",
+  "phonetic": "/ˈlæŋɡwɪd/",
+  "translation": "adj. 倦怠的，无精打采的",
+  "example": "A languid afternoon."
+ },
+ {
+  "word": "largesse",
+  "phonetic": "/lɑːˈʒes/",
+  "translation": "n. 慷慨，馈赠",
+  "example": "The foundation gave with largesse."
+ },
+ {
+  "word": "latent",
+  "phonetic": "/ˈleɪtnt/",
+  "translation": "adj. 潜在的，隐伏的",
+  "example": "Latent talent."
+ },
+ {
+  "word": "laud",
+  "phonetic": "/lɔːd/",
+  "translation": "vt. 赞美，称赞",
+  "example": "Critics lauded the play."
+ },
+ {
+  "word": "lethargic",
+  "phonetic": "/ləˈθɑːdʒɪk/",
+  "translation": "adj. 昏睡的，无生气的",
+  "example": "The heat made us lethargic."
+ },
+ {
+  "word": "levity",
+  "phonetic": "/ˈlevəti/",
+  "translation": "n. 轻浮，轻率",
+  "example": "A moment of levity."
+ },
+ {
+  "word": "libertine",
+  "phonetic": "/ˈlɪbətiːn/",
+  "translation": "n. 放荡者",
+  "example": "He lived like a libertine."
+ },
+ {
+  "word": "listless",
+  "phonetic": "/ˈlɪstləs/",
+  "translation": "adj. 无精打采的，倦怠的",
+  "example": "She felt listless."
+ },
+ {
+  "word": "loquacious",
+  "phonetic": "/ləˈkweɪʃəs/",
+  "translation": "adj. 多话的，健谈的",
+  "example": "A loquacious host."
+ },
+ {
+  "word": "lucid",
+  "phonetic": "/ˈluːsɪd/",
+  "translation": "adj. 清晰易懂的，明晰的",
+  "example": "A lucid explanation."
+ },
+ {
+  "word": "lugubrious",
+  "phonetic": "/luːˈɡuːbriəs/",
+  "translation": "adj. 悲哀的，阴郁的",
+  "example": "A lugubrious expression."
+ },
+ {
+  "word": "magnanimous",
+  "phonetic": "/mæɡˈnænɪməs/",
+  "translation": "adj. 宽宏大量的，高尚的",
+  "example": "He was magnanimous in victory."
+ },
+ {
+  "word": "malleable",
+  "phonetic": "/ˈmæliəbl/",
+  "translation": "adj. 可塑的，易影响的",
+  "example": "Children are malleable."
+ },
+ {
+  "word": "martinet",
+  "phonetic": "/ˌmɑːtɪˈnet/",
+  "translation": "n. 严格执行纪律的人",
+  "example": "The sergeant was a martinet."
+ },
+ {
+  "word": "maudlin",
+  "phonetic": "/ˈmɔːdlɪn/",
+  "translation": "adj. 伤感的，多愁善感的",
+  "example": "A maudlin film."
+ },
+ {
+  "word": "maverick",
+  "phonetic": "/ˈmævərɪk/",
+  "translation": "n. 特立独行的人，adj. 不服从的",
+  "example": "He is a political maverick."
+ },
+ {
+  "word": "mellifluous",
+  "phonetic": "/məˈlɪfluəs/",
+  "translation": "adj. 悦耳的，流畅的",
+  "example": "A mellifluous voice."
+ },
+ {
+  "word": "mendacious",
+  "phonetic": "/menˈdeɪʃəs/",
+  "translation": "adj. 虚假的，说谎的",
+  "example": "Mendacious claims."
+ },
+ {
+  "word": "mercurial",
+  "phonetic": "/mɜːˈkjʊəriəl/",
+  "translation": "adj. 多变的，善变的",
+  "example": "A mercurial temperament."
+ },
+ {
+  "word": "meretricious",
+  "phonetic": "/ˌmerəˈtrɪʃəs/",
+  "translation": "adj. 华而不实的，俗气的",
+  "example": "Meretricious decoration."
+ },
+ {
+  "word": "meticulous",
+  "phonetic": "/məˈtɪkjələs/",
+  "translation": "adj. 极仔细的，一丝不苟的",
+  "example": "He is meticulous in his work."
+ },
+ {
+  "word": "misanthrope",
+  "phonetic": "/ˈmɪsənθrəʊp/",
+  "translation": "n. 厌恶人类的人",
+  "example": "The old man became a misanthrope."
+ },
+ {
+  "word": "mitigate",
+  "phonetic": "/ˈmɪtɪɡeɪt/",
+  "translation": "vt. 减轻，缓和",
+  "example": "Steps to mitigate risk."
+ },
+ {
+  "word": "mollify",
+  "phonetic": "/ˈmɒlɪfaɪ/",
+  "translation": "vt. 安抚，缓和",
+  "example": "He tried to mollify her."
+ },
+ {
+  "word": "moribund",
+  "phonetic": "/ˈmɒrɪbʌnd/",
+  "translation": "adj. 垂死的，停滞的",
+  "example": "A moribund industry."
+ },
+ {
+  "word": "munificent",
+  "phonetic": "/mjuːˈnɪfɪsnt/",
+  "translation": "adj. 慷慨的，丰厚的",
+  "example": "A munificent gift."
+ },
+ {
+  "word": "nadir",
+  "phonetic": "/ˈneɪdɪə/",
+  "translation": "n. 最低点，谷底",
+  "example": "Relations reached their nadir."
+ },
+ {
+  "word": "nascent",
+  "phonetic": "/ˈnæsnt/",
+  "translation": "adj. 初生的，新生的",
+  "example": "A nascent industry."
+ },
+ {
+  "word": "nebulous",
+  "phonetic": "/ˈnebjələs/",
+  "translation": "adj. 模糊的，朦胧的",
+  "example": "A nebulous concept."
+ },
+ {
+  "word": "nefarious",
+  "phonetic": "/nɪˈfeəriəs/",
+  "translation": "adj. 邪恶的，穷凶极恶的",
+  "example": "A nefarious scheme."
+ },
+ {
+  "word": "negate",
+  "phonetic": "/nɪˈɡeɪt/",
+  "translation": "vt. 否定，使无效",
+  "example": "One error negated the gains."
+ },
+ {
+  "word": "nemesis",
+  "phonetic": "/ˈneməsɪs/",
+  "translation": "n. 复仇者，克星",
+  "example": "The scandal became his nemesis."
+ },
+ {
+  "word": "neophyte",
+  "phonetic": "/ˈniːəfaɪt/",
+  "translation": "n. 初学者，新手",
+  "example": "The class is for neophytes."
+ },
+ {
+  "word": "nonchalant",
+  "phonetic": "/ˈnɒnʃələnt/",
+  "translation": "adj. 漠不关心的，冷静的",
+  "example": "He was nonchalant about the risk."
+ },
+ {
+  "word": "nondescript",
+  "phonetic": "/ˈnɒndɪskrɪpt/",
+  "translation": "adj. 平庸的，难以形容的",
+  "example": "A nondescript building."
+ },
+ {
+  "word": "notoriety",
+  "phonetic": "/nəʊtəˈraɪəti/",
+  "translation": "n. 恶名，声名狼藉",
+  "example": "The case gained notoriety."
+ },
+ {
+  "word": "novel",
+  "phonetic": "/ˈnɒvl/",
+  "translation": "adj. 新颖的，新奇的",
+  "example": "A novel approach."
+ },
+ {
+  "word": "noxious",
+  "phonetic": "/ˈnɒkʃəs/",
+  "translation": "adj. 有害的，有毒的",
+  "example": "Noxious fumes."
+ },
+ {
+  "word": "nuance",
+  "phonetic": "/ˈnjuːɑːns/",
+  "translation": "n. 细微差别",
+  "example": "Every word has a nuance."
+ },
+ {
+  "word": "obdurate",
+  "phonetic": "/ˈɒbdjərət/",
+  "translation": "adj. 顽固的，冷酷的",
+  "example": "He remained obdurate."
+ },
+ {
+  "word": "obeisance",
+  "phonetic": "/əʊˈbeɪsns/",
+  "translation": "n. 敬礼，尊重",
+  "example": "He made obeisance to the king."
+ },
+ {
+  "word": "obfuscate",
+  "phonetic": "/ˈɒbfəskeɪt/",
+  "translation": "vt. 使模糊，混淆",
+  "example": "Jargon obfuscates meaning."
+ },
+ {
+  "word": "obligatory",
+  "phonetic": "/əˈblɪɡətri/",
+  "translation": "adj. 义务的，必须的",
+  "example": "Attendance is obligatory."
+ },
+ {
+  "word": "obsequious",
+  "phonetic": "/əbˈsiːkwiəs/",
+  "translation": "adj. 谄媚的，奉承的",
+  "example": "An obsequious clerk."
+ },
+ {
+  "word": "obstinate",
+  "phonetic": "/ˈɒbstɪnət/",
+  "translation": "adj. 顽固的，倔强的",
+  "example": "He is obstinate by nature."
+ },
+ {
+  "word": "obtrusive",
+  "phonetic": "/əbˈtruːsɪv/",
+  "translation": "adj. 突出的，强加于人的",
+  "example": "An obtrusive advertisement."
+ },
+ {
+  "word": "officious",
+  "phonetic": "/əˈfɪʃəs/",
+  "translation": "adj. 多管闲事的",
+  "example": "An officious neighbor."
+ },
+ {
+  "word": "ominous",
+  "phonetic": "/ˈɒmɪnəs/",
+  "translation": "adj. 预兆的，不吉利的",
+  "example": "Ominous clouds gathered."
+ },
+ {
+  "word": "onerous",
+  "phonetic": "/ˈəʊnərəs/",
+  "translation": "adj. 繁重的，麻烦的",
+  "example": "An onerous duty."
+ },
+ {
+  "word": "opaque",
+  "phonetic": "/əʊˈpeɪk/",
+  "translation": "adj. 不透明的，难懂的",
+  "example": "An opaque argument."
+ },
+ {
+  "word": "opprobrium",
+  "phonetic": "/əˈprəʊbriəm/",
+  "translation": "n. 耻辱，责骂",
+  "example": "He faced public opprobrium."
+ },
+ {
+  "word": "ossified",
+  "phonetic": "/ˈɒsɪfaɪd/",
+  "translation": "adj. 僵化的，硬化的",
+  "example": "Ossified institutions."
+ },
+ {
+  "word": "ostentatious",
+  "phonetic": "/ˌɒstenˈteɪʃəs/",
+  "translation": "adj. 炫耀的，铺张的",
+  "example": "Ostentatious display."
+ },
+ {
+  "word": "ostracize",
+  "phonetic": "/ˈɒstrəsaɪz/",
+  "translation": "vt. 放逐，排斥",
+  "example": "The group ostracized him."
+ },
+ {
+  "word": "palliative",
+  "phonetic": "/ˈpæliətɪv/",
+  "translation": "adj. 治标的，缓和的",
+  "example": "Palliative measures."
+ },
+ {
+  "word": "panacea",
+  "phonetic": "/ˌpænəˈsiːə/",
+  "translation": "n. 万灵药",
+  "example": "Education is no panacea."
+ },
+ {
+  "word": "paradigm",
+  "phonetic": "/ˈpærədaɪm/",
+  "translation": "n. 范式，典范",
+  "example": "A new paradigm of learning."
+ },
+ {
+  "word": "paradox",
+  "phonetic": "/ˈpærədɒks/",
+  "translation": "n. 悖论，矛盾",
+  "example": "The paradox of choice."
+ },
+ {
+  "word": "paragon",
+  "phonetic": "/ˈpærəɡən/",
+  "translation": "n. 模范，完美典型",
+  "example": "She is a paragon of virtue."
+ },
+ {
+  "word": "pariah",
+  "phonetic": "/pəˈraɪə/",
+  "translation": "n. 被排斥的人",
+  "example": "He became a social pariah."
+ },
+ {
+  "word": "parody",
+  "phonetic": "/ˈpærədi/",
+  "translation": "n./vt. 模仿，拙劣的模仿",
+  "example": "The film is a parody."
+ },
+ {
+  "word": "parsimonious",
+  "phonetic": "/ˌpɑːsɪˈməʊniəs/",
+  "translation": "adj. 吝啬的，过分节俭的",
+  "example": "A parsimonious budget."
+ },
+ {
+  "word": "paucity",
+  "phonetic": "/ˈpɔːsəti/",
+  "translation": "n. 缺乏，少量",
+  "example": "A paucity of evidence."
+ },
+ {
+  "word": "pedantic",
+  "phonetic": "/pɪˈdæntɪk/",
+  "translation": "adj. 学究气的，卖弄学问的",
+  "example": "A pedantic scholar."
+ },
+ {
+  "word": "pejorative",
+  "phonetic": "/pɪˈdʒɒrətɪv/",
+  "translation": "adj. 贬义的，轻蔑的",
+  "example": "A pejorative term."
+ },
+ {
+  "word": "pellucid",
+  "phonetic": "/pəˈluːsɪd/",
+  "translation": "adj. 清澈的，明了的",
+  "example": "Pellucid prose."
+ },
+ {
+  "word": "penchant",
+  "phonetic": "/ˈpenʃən/",
+  "translation": "n. 偏好，嗜好",
+  "example": "He has a penchant for coffee."
+ },
+ {
+  "word": "penurious",
+  "phonetic": "/pəˈnjʊəriəs/",
+  "translation": "adj. 贫困的，吝啬的",
+  "example": "Penurious times."
+ },
+ {
+  "word": "peremptory",
+  "phonetic": "/pəˈremptəri/",
+  "translation": "adj. 断然的，命令式的",
+  "example": "A peremptory tone."
+ },
+ {
+  "word": "perfidy",
+  "phonetic": "/ˈpɜːfədi/",
+  "translation": "n. 不忠，背信",
+  "example": "An act of perfidy."
+ },
+ {
+  "word": "perfunctory",
+  "phonetic": "/pəˈfʌŋktəri/",
+  "translation": "adj. 敷衍的，马虎的",
+  "example": "A perfunctory check."
+ },
+ {
+  "word": "pernicious",
+  "phonetic": "/pəˈnɪʃəs/",
+  "translation": "adj. 有害的，恶性的",
+  "example": "A pernicious influence."
+ },
+ {
+  "word": "perspicacious",
+  "phonetic": "/ˌpɜːspɪˈkeɪʃəs/",
+  "translation": "adj. 敏锐的，聪颖的",
+  "example": "A perspicacious observer."
+ },
+ {
+  "word": "pertinacious",
+  "phonetic": "/ˌpɜːtɪˈneɪʃəs/",
+  "translation": "adj. 顽固的，执拗的",
+  "example": "Pertinacious effort."
+ },
+ {
+  "word": "peruse",
+  "phonetic": "/pəˈruːz/",
+  "translation": "vt. 仔细阅读，浏览",
+  "example": "Peruse the contract."
+ },
+ {
+  "word": "perverse",
+  "phonetic": "/pəˈvɜːs/",
+  "translation": "adj. 悖理的，任性的",
+  "example": "A perverse decision."
+ },
+ {
+  "word": "pique",
+  "phonetic": "/piːk/",
+  "translation": "vt./n. 激起，不满",
+  "example": "The story piqued my interest."
+ },
+ {
+  "word": "pitfall",
+  "phonetic": "/ˈpɪtfɔːl/",
+  "translation": "n. 陷阱，隐患",
+  "example": "Beware of common pitfalls."
+ },
+ {
+  "word": "placate",
+  "phonetic": "/pləˈkeɪt/",
+  "translation": "vt. 安抚，抚慰",
+  "example": "He tried to placate the crowd."
+ },
+ {
+  "word": "platitude",
+  "phonetic": "/ˈplætɪtjuːd/",
+  "translation": "n. 陈词滥调",
+  "example": "The speech was full of platitudes."
+ },
+ {
+  "word": "plethora",
+  "phonetic": "/ˈpleθərə/",
+  "translation": "n. 过多，过剩",
+  "example": "A plethora of options."
+ },
+ {
+  "word": "poignant",
+  "phonetic": "/ˈpɔɪnjənt/",
+  "translation": "adj. 辛酸的，动人的",
+  "example": "A poignant memory."
+ },
+ {
+  "word": "ponderous",
+  "phonetic": "/ˈpɒndərəs/",
+  "translation": "adj. 沉重的，沉闷的",
+  "example": "A ponderous book."
+ },
+ {
+  "word": "pragmatic",
+  "phonetic": "/præɡˈmætɪk/",
+  "translation": "adj. 务实的，实用主义的",
+  "example": "Take a pragmatic approach."
+ },
+ {
+  "word": "precarious",
+  "phonetic": "/prɪˈkeəriəs/",
+  "translation": "adj. 危险的，不确定的",
+  "example": "A precarious position."
+ },
+ {
+  "word": "precipitate",
+  "phonetic": "/prɪˈsɪpɪteɪt/",
+  "translation": "vt. 加速，促使",
+  "example": "The news precipitated a crisis."
+ },
+ {
+  "word": "preclude",
+  "phonetic": "/prɪˈkluːd/",
+  "translation": "vt. 排除，阻止",
+  "example": "Rain precluded the match."
+ },
+ {
+  "word": "predilection",
+  "phonetic": "/ˌpriːdɪˈlekʃn/",
+  "translation": "n. 偏好，偏爱",
+  "example": "He has a predilection for jazz."
+ },
+ {
+  "word": "preeminent",
+  "phonetic": "/priˈemɪnənt/",
+  "translation": "adj. 卓越的，杰出的",
+  "example": "A preeminent scientist."
+ },
+ {
+  "word": "prepossessing",
+  "phonetic": "/ˌpriːpəˈzesɪŋ/",
+  "translation": "adj. 给人好感的，有魅力的",
+  "example": "A prepossessing manner."
+ },
+ {
+  "word": "presumptuous",
+  "phonetic": "/prɪˈzʌmptʃuəs/",
+  "translation": "adj. 放肆的，冒失的",
+  "example": "It was presumptuous to ask."
+ },
+ {
+  "word": "prevaricate",
+  "phonetic": "/prɪˈværɪkeɪt/",
+  "translation": "vi. 支吾，搪塞",
+  "example": "He prevaricated when asked."
+ },
+ {
+  "word": "pristine",
+  "phonetic": "/ˈprɪstiːn/",
+  "translation": "adj. 崭新的，原始的",
+  "example": "A pristine environment."
+ },
+ {
+  "word": "probity",
+  "phonetic": "/ˈprəʊbəti/",
+  "translation": "n. 正直，诚实",
+  "example": "A man of probity."
+ },
+ {
+  "word": "proclivity",
+  "phonetic": "/prəˈklɪvəti/",
+  "translation": "n. 倾向，癖好",
+  "example": "A proclivity to worry."
+ },
+ {
+  "word": "prodigal",
+  "phonetic": "/ˈprɒdɪɡl/",
+  "translation": "adj. 浪费的；n. 浪子",
+  "example": "The prodigal son returned."
+ },
+ {
+  "word": "prodigious",
+  "phonetic": "/prəˈdɪdʒəs/",
+  "translation": "adj. 巨大的，惊人的",
+  "example": "A prodigious achievement."
+ },
+ {
+  "word": "profane",
+  "phonetic": "/prəˈfeɪn/",
+  "translation": "adj. 亵渎的；vt. 亵渎",
+  "example": "Profane language."
+ },
+ {
+  "word": "profligate",
+  "phonetic": "/ˈprɒflɪɡət/",
+  "translation": "adj. 恣意挥霍的",
+  "example": "Profligate spending."
+ },
+ {
+  "word": "profuse",
+  "phonetic": "/prəˈfjuːs/",
+  "translation": "adj. 丰富的，大量的",
+  "example": "Profuse thanks."
+ },
+ {
+  "word": "proliferate",
+  "phonetic": "/prəˈlɪfəreɪt/",
+  "translation": "vi. 激增，繁殖",
+  "example": "Apps proliferate quickly."
+ },
+ {
+  "word": "prolix",
+  "phonetic": "/ˈprəʊlɪks/",
+  "translation": "adj. 冗长的，啰嗦的",
+  "example": "A prolix essay."
+ },
+ {
+  "word": "promulgate",
+  "phonetic": "/ˈprɒmlɡeɪt/",
+  "translation": "vt. 颁布，传播",
+  "example": "The law was promulgated."
+ },
+ {
+  "word": "propensity",
+  "phonetic": "/prəˈpensəti/",
+  "translation": "n. 倾向，习性",
+  "example": "A propensity for risk."
+ },
+ {
+  "word": "propitious",
+  "phonetic": "/prəˈpɪʃəs/",
+  "translation": "adj. 吉利的，有利的",
+  "example": "A propitious moment."
+ },
+ {
+  "word": "prosaic",
+  "phonetic": "/prəˈzeɪɪk/",
+  "translation": "adj. 平淡的，乏味的",
+  "example": "A prosaic style."
+ },
+ {
+  "word": "proscribe",
+  "phonetic": "/prəˈskraɪb/",
+  "translation": "vt. 禁止，剥夺法律保护",
+  "example": "The regime proscribed dissent."
+ },
+ {
+  "word": "protean",
+  "phonetic": "/ˈprəʊtiən/",
+  "translation": "adj. 多变的，变化多端的",
+  "example": "A protean career."
+ },
+ {
+  "word": "provident",
+  "phonetic": "/ˈprɒvɪdənt/",
+  "translation": "adj. 有远见的，节俭的",
+  "example": "A provident planner."
+ },
+ {
+  "word": "puerile",
+  "phonetic": "/ˈpjʊəraɪl/",
+  "translation": "adj. 幼稚的，孩子气的",
+  "example": "A puerile joke."
+ },
+ {
+  "word": "pugnacious",
+  "phonetic": "/pʌɡˈnæʃəs/",
+  "translation": "adj. 好斗的，好战的",
+  "example": "A pugnacious leader."
+ },
+ {
+  "word": "punctilious",
+  "phonetic": "/pʌŋkˈtɪliəs/",
+  "translation": "adj. 拘泥细节的，一丝不苟的",
+  "example": "He is punctilious about time."
+ },
+ {
+  "word": "pundit",
+  "phonetic": "/ˈpʌndɪt/",
+  "translation": "n. 权威专家，学者",
+  "example": "Political pundits disagreed."
+ },
+ {
+  "word": "querulous",
+  "phonetic": "/ˈkwerələs/",
+  "translation": "adj. 抱怨的，易怒的",
+  "example": "A querulous patient."
+ },
+ {
+  "word": "quiescent",
+  "phonetic": "/kwiˈesnt/",
+  "translation": "adj. 静止的，沉寂的",
+  "example": "A quiescent market."
+ },
+ {
+  "word": "quotidian",
+  "phonetic": "/kwəˈtɪdiən/",
+  "translation": "adj. 每日的，平凡的",
+  "example": "Quotidian routines."
+ },
+ {
+  "word": "ramification",
+  "phonetic": "/ˌræmɪfɪˈkeɪʃn/",
+  "translation": "n. 后果，衍生物",
+  "example": "The decision had wide ramifications."
+ },
+ {
+  "word": "rancorous",
+  "phonetic": "/ˈræŋkərəs/",
+  "translation": "adj. 充满怨恨的",
+  "example": "A rancorous debate."
+ },
+ {
+  "word": "rapacious",
+  "phonetic": "/rəˈpeɪʃəs/",
+  "translation": "adj. 贪婪的，掠夺的",
+  "example": "Rapacious developers."
+ },
+ {
+  "word": "rarefied",
+  "phonetic": "/ˈreərɪfaɪd/",
+  "translation": "adj. 稀薄的，高深莫测的",
+  "example": "A rarefied atmosphere."
+ },
+ {
+  "word": "recalcitrant",
+  "phonetic": "/rɪˈkælsɪtrənt/",
+  "translation": "adj. 顽抗的，不服从的",
+  "example": "Recalcitrant students."
+ },
+ {
+  "word": "rectitude",
+  "phonetic": "/ˈrektɪtjuːd/",
+  "translation": "n. 正直，端正",
+  "example": "Moral rectitude."
+ },
+ {
+  "word": "redolent",
+  "phonetic": "/ˈredələnt/",
+  "translation": "adj. 使人联想…的，芬芳的",
+  "example": "Redolent of spring."
+ },
+ {
+  "word": "refractory",
+  "phonetic": "/rɪˈfræktəri/",
+  "translation": "adj. 难驾驭的，顽固的",
+  "example": "Refractory material."
+ },
+ {
+  "word": "refute",
+  "phonetic": "/rɪˈfjuːt/",
+  "translation": "vt. 驳斥，反驳",
+  "example": "He refuted every claim."
+ },
+ {
+  "word": "relegate",
+  "phonetic": "/ˈrelɪɡeɪt/",
+  "translation": "vt. 使降级，把…委托",
+  "example": "The team was relegated."
+ },
+ {
+  "word": "remonstrate",
+  "phonetic": "/ˈremənstreɪt/",
+  "translation": "vi. 抗议，规劝",
+  "example": "They remonstrated with the boss."
+ },
+ {
+  "word": "renege",
+  "phonetic": "/rɪˈniːɡ/",
+  "translation": "vi. 违约，背信",
+  "example": "He reneged on the deal."
+ },
+ {
+  "word": "reprehensible",
+  "phonetic": "/ˌreprɪˈhensəbl/",
+  "translation": "adj. 应受谴责的",
+  "example": "Reprehensible conduct."
+ },
+ {
+  "word": "repudiate",
+  "phonetic": "/rɪˈpjuːdieɪt/",
+  "translation": "vt. 拒绝，否定",
+  "example": "The court repudiated the claim."
+ },
+ {
+  "word": "rescind",
+  "phonetic": "/rɪˈsɪnd/",
+  "translation": "vt. 废除，取消",
+  "example": "The order was rescinded."
+ },
+ {
+  "word": "resolute",
+  "phonetic": "/ˈrezəluːt/",
+  "translation": "adj. 坚决的，果断的",
+  "example": "She remained resolute."
+ },
+ {
+  "word": "reticent",
+  "phonetic": "/ˈretɪsnt/",
+  "translation": "adj. 沉默寡言的，含蓄的",
+  "example": "He is reticent about the past."
+ },
+ {
+  "word": "revere",
+  "phonetic": "/rɪˈvɪə/",
+  "translation": "vt. 崇敬，敬畏",
+  "example": "Students revere the old master."
+ },
+ {
+  "word": "rhetoric",
+  "phonetic": "/ˈretərɪk/",
+  "translation": "n. 修辞，华丽辞藻",
+  "example": "Empty rhetoric."
+ },
+ {
+  "word": "ribald",
+  "phonetic": "/ˈrɪbld/",
+  "translation": "adj. 下流的，粗俗的",
+  "example": "A ribald joke."
+ },
+ {
+  "word": "rue",
+  "phonetic": "/ruː/",
+  "translation": "vt. 后悔，悲叹",
+  "example": "You will rue the day."
+ },
+ {
+  "word": "ruminate",
+  "phonetic": "/ˈruːmɪneɪt/",
+  "translation": "vi. 沉思，反刍",
+  "example": "He ruminated on the news."
+ },
+ {
+  "word": "sagacious",
+  "phonetic": "/səˈɡeɪʃəs/",
+  "translation": "adj. 睿智的，明智的",
+  "example": "A sagacious leader."
+ },
+ {
+  "word": "salient",
+  "phonetic": "/ˈseɪliənt/",
+  "translation": "adj. 显著的，突出的",
+  "example": "The salient points."
+ },
+ {
+  "word": "salutary",
+  "phonetic": "/ˈsæljətri/",
+  "translation": "adj. 有益的，裨益的",
+  "example": "A salutary lesson."
+ },
+ {
+  "word": "sanction",
+  "phonetic": "/ˈsæŋkʃn/",
+  "translation": "n./vt. 制裁，批准",
+  "example": "Economic sanctions."
+ },
+ {
+  "word": "sanguine",
+  "phonetic": "/ˈsæŋɡwɪn/",
+  "translation": "adj. 乐观的，自信的",
+  "example": "She is sanguine about the future."
+ },
+ {
+  "word": "sardonic",
+  "phonetic": "/sɑːˈdɒnɪk/",
+  "translation": "adj. 讽刺的，嘲笑的",
+  "example": "A sardonic smile."
+ },
+ {
+  "word": "satiate",
+  "phonetic": "/ˈseɪʃieɪt/",
+  "translation": "vt. 使饱足，使厌腻",
+  "example": "Nothing could satiate his appetite."
+ },
+ {
+  "word": "scintillating",
+  "phonetic": "/ˈsɪntɪleɪtɪŋ/",
+  "translation": "adj. 才华出众的，闪亮的",
+  "example": "A scintillating performance."
+ },
+ {
+  "word": "scrupulous",
+  "phonetic": "/ˈskruːpjələs/",
+  "translation": "adj. 审慎的，恪守道德的",
+  "example": "He is scrupulous in business."
+ },
+ {
+  "word": "solicitous",
+  "phonetic": "/səˈlɪsɪtəs/",
+  "translation": "adj. 挂念的，热切关注的",
+  "example": "He was solicitous about her health."
+ },
+ {
+  "word": "soporific",
+  "phonetic": "/ˌsɒpəˈrɪfɪk/",
+  "translation": "adj. 催眠的，令人昏昏欲睡的",
+  "example": "A soporific lecture."
+ },
+ {
+  "word": "spurious",
+  "phonetic": "/ˈspjʊəriəs/",
+  "translation": "adj. 伪造的，谬误的",
+  "example": "A spurious argument."
+ },
+ {
+  "word": "squelch",
+  "phonetic": "/skweltʃ/",
+  "translation": "vt. 镇压，压碎",
+  "example": "The rumor was squelched."
+ },
+ {
+  "word": "staid",
+  "phonetic": "/steɪd/",
+  "translation": "adj. 古板的，稳重的",
+  "example": "A staid institution."
+ },
+ {
+  "word": "stalwart",
+  "phonetic": "/ˈstɔːlwət/",
+  "translation": "adj. 坚定的，健壮的",
+  "example": "A stalwart supporter."
+ },
+ {
+  "word": "stigmatize",
+  "phonetic": "/ˈstɪɡmətaɪz/",
+  "translation": "vt. 侮辱，污名化",
+  "example": "Do not stigmatize the poor."
+ },
+ {
+  "word": "stolid",
+  "phonetic": "/ˈstɒlɪd/",
+  "translation": "adj. 不动感情的，冷淡的",
+  "example": "A stolid expression."
+ },
+ {
+  "word": "strident",
+  "phonetic": "/ˈstraɪdnt/",
+  "translation": "adj. 刺耳的，强硬的",
+  "example": "A strident critic."
+ },
+ {
+  "word": "stupefy",
+  "phonetic": "/ˈstjuːpɪfaɪ/",
+  "translation": "vt. 使麻木，使惊讶",
+  "example": "The news stupefied us."
+ },
+ {
+  "word": "subjugate",
+  "phonetic": "/ˈsʌbdʒʊɡeɪt/",
+  "translation": "vt. 征服，使屈从",
+  "example": "The tribe was subjugated."
+ },
+ {
+  "word": "sublime",
+  "phonetic": "/səˈblaɪm/",
+  "translation": "adj. 崇高的，壮丽的",
+  "example": "Sublime beauty."
+ },
+ {
+  "word": "substantiate",
+  "phonetic": "/səbˈstænʃieɪt/",
+  "translation": "vt. 证实，使具体化",
+  "example": "Data substantiated the claim."
+ },
+ {
+  "word": "subterfuge",
+  "phonetic": "/ˈsʌbtəfjuːdʒ/",
+  "translation": "n. 托词，诡计",
+  "example": "He obtained it by subterfuge."
+ },
+ {
+  "word": "subversive",
+  "phonetic": "/səbˈvɜːsɪv/",
+  "translation": "adj. 颠覆性的，破坏性的",
+  "example": "Subversive ideas."
+ },
+ {
+  "word": "succinct",
+  "phonetic": "/səkˈsɪŋkt/",
+  "translation": "adj. 简洁的，简明的",
+  "example": "A succinct summary."
+ },
+ {
+  "word": "supercilious",
+  "phonetic": "/ˌsuːpəˈsɪliəs/",
+  "translation": "adj. 傲慢的，目空一切的",
+  "example": "A supercilious tone."
+ },
+ {
+  "word": "superfluous",
+  "phonetic": "/suːˈpɜːfluəs/",
+  "translation": "adj. 多余的，过剩的",
+  "example": "Cut superfluous words."
+ },
+ {
+  "word": "supplant",
+  "phonetic": "/səˈplɑːnt/",
+  "translation": "vt. 取代，排挤",
+  "example": "Email supplanted letters."
+ },
+ {
+  "word": "supplicate",
+  "phonetic": "/ˈsʌplɪkeɪt/",
+  "translation": "vt. 恳求，祈求",
+  "example": "He supplicated the king."
+ },
+ {
+  "word": "surfeit",
+  "phonetic": "/ˈsɜːfɪt/",
+  "translation": "n./vt. 过量，饮食过度",
+  "example": "A surfeit of food."
+ },
+ {
+  "word": "surreptitious",
+  "phonetic": "/ˌsʌrəpˈtɪʃəs/",
+  "translation": "adj. 暗中进行的，偷偷的",
+  "example": "A surreptitious glance."
+ },
+ {
+  "word": "sycophant",
+  "phonetic": "/ˈsɪkəfænt/",
+  "translation": "n. 谄媚者，马屁精",
+  "example": "He surrounded himself with sycophants."
+ },
+ {
+  "word": "tacit",
+  "phonetic": "/ˈtæsɪt/",
+  "translation": "adj. 默许的，不言而喻的",
+  "example": "Tacit consent."
+ },
+ {
+  "word": "taciturn",
+  "phonetic": "/ˈtæsɪtɜːn/",
+  "translation": "adj. 沉默寡言的",
+  "example": "A taciturn farmer."
+ },
+ {
+  "word": "tantamount",
+  "phonetic": "/ˈtæntəmaʊnt/",
+  "translation": "adj. 同等的，相当于",
+  "example": "It is tantamount to treason."
+ },
+ {
+  "word": "taut",
+  "phonetic": "/tɔːt/",
+  "translation": "adj. 绷紧的，紧张的",
+  "example": "A taut thriller."
+ },
+ {
+  "word": "temerity",
+  "phonetic": "/təˈmerəti/",
+  "translation": "n. 鲁莽，蛮勇",
+  "example": "He had the temerity to object."
+ },
+ {
+  "word": "tenacious",
+  "phonetic": "/təˈneɪʃəs/",
+  "translation": "adj. 顽强的，坚持的",
+  "example": "Tenacious effort."
+ },
+ {
+  "word": "tentative",
+  "phonetic": "/ˈtentətɪv/",
+  "translation": "adj. 试验性的，暂定的",
+  "example": "A tentative plan."
+ },
+ {
+  "word": "tenuous",
+  "phonetic": "/ˈtenjuəs/",
+  "translation": "adj. 脆弱的，微细的",
+  "example": "A tenuous argument."
+ },
+ {
+  "word": "tepid",
+  "phonetic": "/ˈtepɪd/",
+  "translation": "adj. 微温的，不热情的",
+  "example": "A tepid response."
+ },
+ {
+  "word": "timorous",
+  "phonetic": "/ˈtɪmərəs/",
+  "translation": "adj. 胆怯的，羞怯的",
+  "example": "A timorous reply."
+ },
+ {
+  "word": "torpid",
+  "phonetic": "/ˈtɔːpɪd/",
+  "translation": "adj. 迟钝的，懒散的",
+  "example": "A torpid economy."
+ },
+ {
+  "word": "tractable",
+  "phonetic": "/ˈtræktəbl/",
+  "translation": "adj. 易处理的，温顺的",
+  "example": "The problem proved tractable."
+ },
+ {
+  "word": "transcendent",
+  "phonetic": "/trænˈsendənt/",
+  "translation": "adj. 卓越的，超凡的",
+  "example": "Transcendent talent."
+ },
+ {
+  "word": "transgress",
+  "phonetic": "/trænzˈɡres/",
+  "translation": "vt. 违犯，逾越",
+  "example": "He transgressed the law."
+ },
+ {
+  "word": "transitory",
+  "phonetic": "/ˈtrænzətri/",
+  "translation": "adj. 短暂的，转瞬的",
+  "example": "Transitory fame."
+ },
+ {
+  "word": "travail",
+  "phonetic": "/ˈtræveɪl/",
+  "translation": "n. 艰辛，痛苦",
+  "example": "Years of travail."
+ },
+ {
+  "word": "treacherous",
+  "phonetic": "/ˈtretʃərəs/",
+  "translation": "adj. 背叛的，危险的",
+  "example": "A treacherous path."
+ },
+ {
+  "word": "trepidation",
+  "phonetic": "/ˌtrepɪˈdeɪʃn/",
+  "translation": "n. 惊恐，不安",
+  "example": "She opened it with trepidation."
+ },
+ {
+  "word": "truculent",
+  "phonetic": "/ˈtrʌkjələnt/",
+  "translation": "adj. 好斗的，残暴的",
+  "example": "A truculent tone."
+ },
+ {
+  "word": "tumultuous",
+  "phonetic": "/tjuːˈmʌltʃuəs/",
+  "translation": "adj. 喧闹的，动乱的",
+  "example": "A tumultuous year."
+ },
+ {
+  "word": "turgid",
+  "phonetic": "/ˈtɜːdʒɪd/",
+  "translation": "adj. 浮夸的，肿胀的",
+  "example": "Turgid prose."
+ },
+ {
+  "word": "turpitude",
+  "phonetic": "/ˈtɜːpɪtjuːd/",
+  "translation": "n. 邪恶，卑劣",
+  "example": "Moral turpitude."
+ },
+ {
+  "word": "tyranny",
+  "phonetic": "/ˈtɪrəni/",
+  "translation": "n. 暴政，专制",
+  "example": "They fled tyranny."
+ },
+ {
+  "word": "umbrage",
+  "phonetic": "/ˈʌmbrɪdʒ/",
+  "translation": "n. 不快，阴影",
+  "example": "She took umbrage at his joke."
+ },
+ {
+  "word": "unassuming",
+  "phonetic": "/ˌʌnəˈsjuːmɪŋ/",
+  "translation": "adj. 谦逊的，不摆架子的",
+  "example": "He is unassuming despite fame."
+ },
+ {
+  "word": "uncanny",
+  "phonetic": "/ʌnˈkæni/",
+  "translation": "adj. 神秘的，不可思议的",
+  "example": "An uncanny resemblance."
+ },
+ {
+  "word": "unconscionable",
+  "phonetic": "/ʌnˈkɒnʃənəbl/",
+  "translation": "adj. 不合理的，昧良心的",
+  "example": "An unconscionable delay."
+ },
+ {
+  "word": "unflappable",
+  "phonetic": "/ʌnˈflæpəbl/",
+  "translation": "adj. 镇定的，不慌张的",
+  "example": "She stayed unflappable."
+ },
+ {
+  "word": "unprecedented",
+  "phonetic": "/ʌnˈpresɪdentɪd/",
+  "translation": "adj. 史无前例的",
+  "example": "Unprecedented growth."
+ },
+ {
+  "word": "unscathed",
+  "phonetic": "/ʌnˈskeɪðd/",
+  "translation": "adj. 未受伤的，无恙的",
+  "example": "He escaped unscathed."
+ },
+ {
+  "word": "untenable",
+  "phonetic": "/ʌnˈtenəbl/",
+  "translation": "adj. 站不住脚的，防守不住的",
+  "example": "The position is untenable."
+ },
+ {
+  "word": "untoward",
+  "phonetic": "/ʌnˈtəʊəd/",
+  "translation": "adj. 不幸的，麻烦的",
+  "example": "Nothing untoward happened."
+ },
+ {
+  "word": "unwitting",
+  "phonetic": "/ʌnˈwɪtɪŋ/",
+  "translation": "adj. 不知情的，无意的",
+  "example": "An unwitting mistake."
+ },
+ {
+  "word": "urbane",
+  "phonetic": "/ɜːˈbeɪn/",
+  "translation": "adj. 温文尔雅的，老练的",
+  "example": "An urbane gentleman."
+ },
+ {
+  "word": "usurp",
+  "phonetic": "/juːˈzɜːp/",
+  "translation": "vt. 篡夺，侵占",
+  "example": "He usurped the throne."
+ },
+ {
+  "word": "utilitarian",
+  "phonetic": "/ˌjuːtɪlɪˈteəriən/",
+  "translation": "adj. 实用的，功利主义的",
+  "example": "A utilitarian design."
+ },
+ {
+  "word": "vacillate",
+  "phonetic": "/ˈvæsəleɪt/",
+  "translation": "vi. 犹豫，摇摆",
+  "example": "Do not vacillate now."
+ },
+ {
+  "word": "vacuous",
+  "phonetic": "/ˈvækjuəs/",
+  "translation": "adj. 空洞的，愚蠢的",
+  "example": "A vacuous remark."
+ },
+ {
+  "word": "validate",
+  "phonetic": "/ˈvælɪdeɪt/",
+  "translation": "vt. 验证，使生效",
+  "example": "The study validated the theory."
+ },
+ {
+  "word": "venerate",
+  "phonetic": "/ˈvenəreɪt/",
+  "translation": "vt. 尊敬，崇敬",
+  "example": "The people venerate him."
+ },
+ {
+  "word": "veracity",
+  "phonetic": "/vəˈræsəti/",
+  "translation": "n. 真实性，诚实",
+  "example": "We doubt the veracity of the claim."
+ },
+ {
+  "word": "verbose",
+  "phonetic": "/vɜːˈbəʊs/",
+  "translation": "adj. 冗长的，啰嗦的",
+  "example": "A verbose reply."
+ },
+ {
+  "word": "vestige",
+  "phonetic": "/ˈvestɪdʒ/",
+  "translation": "n. 痕迹，残余",
+  "example": "No vestige of the old town remains."
+ },
+ {
+  "word": "vex",
+  "phonetic": "/veks/",
+  "translation": "vt. 使烦恼，使恼怒",
+  "example": "The problem vexed him."
+ },
+ {
+  "word": "vicarious",
+  "phonetic": "/vɪˈkeəriəs/",
+  "translation": "adj. 间接感受的，替代的",
+  "example": "Vicarious pleasure."
+ },
+ {
+  "word": "vicissitude",
+  "phonetic": "/vɪˈsɪsɪtjuːd/",
+  "translation": "n. 变迁，兴衰",
+  "example": "The vicissitudes of life."
+ },
+ {
+  "word": "vigilant",
+  "phonetic": "/ˈvɪdʒɪlənt/",
+  "translation": "adj. 警觉的，警惕的",
+  "example": "Stay vigilant at night."
+ },
+ {
+  "word": "vilify",
+  "phonetic": "/ˈvɪlɪfaɪ/",
+  "translation": "vt. 诽谤，中伤",
+  "example": "The press vilified him."
+ },
+ {
+  "word": "vindicate",
+  "phonetic": "/ˈvɪndɪkeɪt/",
+  "translation": "vt. 证明无罪，辩白",
+  "example": "The verdict vindicated her."
+ },
+ {
+  "word": "virulent",
+  "phonetic": "/ˈvɪrələnt/",
+  "translation": "adj. 剧毒的，恶毒的",
+  "example": "A virulent attack."
+ },
+ {
+  "word": "viscous",
+  "phonetic": "/ˈvɪskəs/",
+  "translation": "adj. 黏性的，黏稠的",
+  "example": "A viscous liquid."
+ },
+ {
+  "word": "vitiate",
+  "phonetic": "/ˈvɪʃieɪt/",
+  "translation": "vt. 损害，使失效",
+  "example": "Errors vitiated the result."
+ },
+ {
+  "word": "vituperate",
+  "phonetic": "/vɪˈtjuːpəreɪt/",
+  "translation": "vt. 痛斥，责骂",
+  "example": "He vituperated against the regime."
+ },
+ {
+  "word": "vociferous",
+  "phonetic": "/vəˈsɪfərəs/",
+  "translation": "adj. 喧哗的，大声疾呼的",
+  "example": "Vociferous protests."
+ },
+ {
+  "word": "volatile",
+  "phonetic": "/ˈvɒlətaɪl/",
+  "translation": "adj. 易变的，不稳定的",
+  "example": "Volatile prices."
+ },
+ {
+  "word": "voluble",
+  "phonetic": "/ˈvɒljəbl/",
+  "translation": "adj. 健谈的，流利的",
+  "example": "A voluble host."
+ },
+ {
+  "word": "voracious",
+  "phonetic": "/vəˈreɪʃəs/",
+  "translation": "adj. 狼吞虎咽的，贪婪的",
+  "example": "A voracious reader."
+ },
+ {
+  "word": "zealous",
+  "phonetic": "/ˈzeləs/",
+  "translation": "adj. 热心的，积极的",
+  "example": "Zealous supporters."
+ }
+]

@@ -1,0 +1,29 @@
+server:
+  port: 8082
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: typing-content-service
+  datasource:
+    url: jdbc:h2:file:./data/content-db;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+
+typing:
+  content:
+    # 启动时题库为空则自动从 resources/data/*.json 导入
+    seed-on-start: true
+    # 单词按顺序每 N 个分为一个单元
+    words-per-unit: 25
+
+logging:
+  level:
+    com.typing: info

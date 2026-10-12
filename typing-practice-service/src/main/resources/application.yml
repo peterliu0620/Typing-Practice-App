@@ -1,0 +1,26 @@
+server:
+  port: 8083
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: typing-practice-service
+  datasource:
+    url: jdbc:h2:file:./data/practice-db;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+
+typing:
+  # 排行服务地址：完成练习后上报成绩（异步容错，失败不影响主流程）
+  rank-service-url: ${TYPING_RANK_SERVICE_URL:http://localhost:8084}
+
+logging:
+  level:
+    com.typing: info

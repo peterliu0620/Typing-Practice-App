@@ -1,0 +1,48 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: typing-gateway
+  cloud:
+    gateway:
+      default-filters:
+        - PreserveHostHeader
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowed-origins: "*"
+            allowed-methods: "*"
+            allowed-headers: "*"
+            max-age: 3600
+      routes:
+        # 用户服务：注册 / 登录 / 个人信息
+        - id: typing-user-service
+          uri: ${TYPING_USER_SERVICE_URL:http://localhost:8081}
+          predicates:
+            - Path=/api/user/**
+        # 内容服务：题库（公开）
+        - id: typing-content-service
+          uri: ${TYPING_CONTENT_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/content/**
+        # 练习服务：会话 / 成绩 / 错题本
+        - id: typing-practice-service
+          uri: ${TYPING_PRACTICE_SERVICE_URL:http://localhost:8083}
+          predicates:
+            - Path=/api/practice/**
+        # 排行服务：排行榜 / 打卡 / 成就
+        - id: typing-rank-service
+          uri: ${TYPING_RANK_SERVICE_URL:http://localhost:8084}
+          predicates:
+            - Path=/api/rank/**
+
+typing:
+  jwt:
+    # 必须与用户服务保持一致
+    secret: ${TYPING_JWT_SECRET:typing-app-local-dev-secret-key-2026-please-override}
+
+logging:
+  level:
+    com.typing: info
+    org.springframework.cloud.gateway: warn
