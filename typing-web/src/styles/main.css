@@ -325,6 +325,8 @@ input:focus, select:focus { border-color: var(--primary); }
 .char { position: relative; border-radius: 2px; }
 .char.pending { color: #b8c2d1; }
 .char.done { color: var(--text); }
+/* 自动补全的字符（IDE 代劳：括号/引号配对、Tab 补缩进，无需手动敲） */
+.char.auto { color: var(--success); background: rgba(34, 160, 107, 0.10); }
 .char.error { color: #fff; background: var(--danger); }
 .char.current { background: var(--primary); color: #fff; }
 .char.current.error { background: var(--danger); }

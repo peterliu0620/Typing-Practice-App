@@ -99,7 +99,7 @@
     </div>
 
     <div v-if="!finished" class="typing-tip">
-      {{ mode === 'code' ? '灰色字符待输入 · 输错会标红，输入正确后继续 · 支持退格修正' : '' }}
+      {{ mode === 'code' ? '灰色字符待输入 · 输错会标红 · 退格可修正 · 括号/引号自动补全 · Tab 补全本行缩进' : '' }}
     </div>
 
     <!-- 成绩卡片 -->
@@ -409,6 +409,14 @@ function onKeydown(e) {
     goBack()
     return
   }
+  if (e.key === 'Tab') {
+    // 代码模式：Tab 一键补全当前行剩余的前导缩进（对齐 IDE 的 Tab 缩进习惯）
+    if (mode.value === 'code') {
+      e.preventDefault()
+      fillLineIndent()
+    }
+    return
+  }
   if (e.key === 'Backspace') {
     e.preventDefault()
     if (mode.value === 'code') {
@@ -447,6 +455,7 @@ function onKeydown(e) {
     if (e.key === c.ch) {
       c.status = 'done'
       inputIdx.value++
+      autoClosePair(e.key) // IDE 习惯：敲左括号/左引号，右半自动补全
       advanceOverLocked()
       if (inputIdx.value >= flatChars.value.length) {
         finishPractice()
@@ -520,6 +529,59 @@ function onKeydown(e) {
 function advanceOverLocked() {
   while (inputIdx.value < flatChars.value.length && flatChars.value[inputIdx.value]?.locked) {
     inputIdx.value++
+  }
+}
+
+/* ================= 自动补全 / Tab 快捷键（模拟 IDE 习惯） ================= */
+const AUTO_PAIRS = { '(': ')', '[': ']', '{': '}', '"': '"', "'": "'", '<': '>' }
+
+/**
+ * 敲出左符号后，若目标文本紧接着就是配对的右符号，自动补全（模拟 IDE）。
+ * 自动补全的字符标记为 'auto'：计入完成数与正确数，无需再敲，退格可撤销。
+ */
+function autoClosePair(opener) {
+  const closer = AUTO_PAIRS[opener]
+  if (!closer) return
+  while (inputIdx.value < flatChars.value.length) {
+    const n = flatChars.value[inputIdx.value]
+    if (!n || n.locked || n.ch !== closer) break
+    n.status = 'auto'
+    inputIdx.value++
+  }
+}
+
+/** 定位光标所在行，及该行在 flatChars 中的起始下标 */
+function locateCurrentLine() {
+  let start = 0
+  for (const ln of lines.value) {
+    const end = start + ln.length
+    if (inputIdx.value < end) return { line: ln, start }
+    start = end
+  }
+  // 光标在文末：取最后一行
+  const last = lines.value[lines.value.length - 1] || []
+  return { line: last, start }
+}
+
+/**
+ * Tab：补全当前行还剩余的前导缩进（光标须位于本行行首空白区内）。
+ * 像 IDE 里按 Tab 补缩进一样，剩余空格一键完成，标记为 'auto'。
+ */
+function fillLineIndent() {
+  const { line, start } = locateCurrentLine()
+  let firstNonSpace = 0
+  while (firstNonSpace < line.length && (line[firstNonSpace].ch === ' ' || line[firstNonSpace].ch === '\t')) {
+    firstNonSpace++
+  }
+  const cursorInLine = inputIdx.value - start
+  if (cursorInLine >= firstNonSpace) return // 不在前导缩进区，Tab 不处理
+  for (let k = cursorInLine; k < firstNonSpace; k++) {
+    if (!line[k].locked) line[k].status = 'auto'
+  }
+  inputIdx.value = start + firstNonSpace
+  advanceOverLocked()
+  if (inputIdx.value >= flatChars.value.length) {
+    finishPractice()
   }
 }
 
