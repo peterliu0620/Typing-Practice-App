@@ -505,24 +505,35 @@ onMounted(async () => {
     // 词汇练习
     mode.value = 'word'
     subject.value = route.query.book || 'cet6'
+    const unitParam = route.query.unit ? Number(route.query.unit) : null
     let data = null
     try {
       data = JSON.parse(sessionStorage.getItem('typing_words') || 'null')
     } catch { /* ignore */ }
-    if (!data || data.book !== subject.value) {
-      // session 数据失效：重新随机拉取
-      const res = await api.randomWords(subject.value, Number(route.query.count) || 10)
-      if (res.ok) data = { book: subject.value, words: res.data }
+    // session 数据失效判定：书不同、或单元不匹配、或词表不是数组/为空
+    const stale = !data
+      || data.book !== subject.value
+      || (unitParam !== null && Number(data.unit) !== unitParam)
+      || !Array.isArray(data.words)
+      || data.words.length === 0
+    if (stale) {
+      const res = unitParam !== null
+        ? await api.words({ book: subject.value, unit: unitParam, size: 25 })
+        : await api.randomWords(subject.value, Number(route.query.count) || 10)
+      if (res.ok) {
+        const list = Array.isArray(res.data) ? res.data : (res.data?.list || [])
+        data = { book: subject.value, unit: unitParam, words: list }
+      }
     }
-    if (!data || !data.words || data.words.length === 0) {
+    if (!data || !Array.isArray(data.words) || data.words.length === 0) {
       alert('词汇数据加载失败')
       router.push('/word')
       return
     }
     words.value = data.words
     wordStatus.value = data.words.map(() => '')
-    title.value = route.query.unit
-      ? `${subject.value === 'cet6' ? '六级' : '考研'}词汇 · Unit ${route.query.unit}`
+    title.value = unitParam !== null
+      ? `${subject.value === 'cet6' ? '六级' : '考研'}词汇 · Unit ${unitParam}`
       : `${subject.value === 'cet6' ? '六级' : '考研'}词汇 · 随机 ${data.words.length} 词`
     subtitle.value = `共 ${data.words.length} 个单词 · 看释义拼写`
     const startRes = await api.startSession('word', data.words[0].id, title.value, subject.value)

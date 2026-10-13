@@ -101,7 +101,10 @@ async function startRandomNow() {
 async function startSpecificUnit(u) {
   const res = await api.words({ book: book.value, unit: u, size: wordsPerUnit.value })
   if (!res.ok) return
-  sessionStorage.setItem('typing_words', JSON.stringify({ book: book.value, words: res.data }))
+  // 分页接口返回 { list, total }，需取出 list
+  const list = Array.isArray(res.data) ? res.data : (res.data?.list || [])
+  if (list.length === 0) return
+  sessionStorage.setItem('typing_words', JSON.stringify({ book: book.value, unit: u, words: list }))
   router.push({
     path: '/typing/word',
     query: { book: book.value, unit: u }
