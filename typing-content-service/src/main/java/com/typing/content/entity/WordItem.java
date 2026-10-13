@@ -41,6 +41,14 @@ public class WordItem {
     @Column(length = 512)
     private String example;
 
+    /** 词根词缀 / 记忆提示（如 "quer(词根:询问) + ion(名:……的行为)"） */
+    @Column(length = 128)
+    private String root;
+
+    /** 词频（来自考研真题语料统计，越大越常考） */
+    @Column(name = "freq")
+    private Integer freq;
+
     private LocalDateTime createdAt;
 
     @PrePersist

@@ -273,7 +273,18 @@ input:focus, select:focus { border-color: var(--primary); }
   text-align: center;
 }
 .word-panel .w-translation { font-size: 20px; font-weight: 600; margin-bottom: 10px; min-height: 30px; }
-.word-panel .w-phonetic { color: var(--text-secondary); font-size: 14px; margin-bottom: 18px; min-height: 20px; }
+.word-panel .w-phonetic { color: var(--text-secondary); font-size: 14px; margin-bottom: 6px; min-height: 20px; }
+.word-panel .w-root {
+  display: inline-block;
+  font-size: 13px;
+  color: var(--accent, #4f9cf9);
+  background: rgba(79, 156, 249, 0.1);
+  border: 1px solid rgba(79, 156, 249, 0.28);
+  border-radius: 8px;
+  padding: 4px 12px;
+  margin-bottom: 18px;
+  letter-spacing: 0.3px;
+}
 .word-panel .w-target {
   font-family: Consolas, monospace;
   font-size: 34px;

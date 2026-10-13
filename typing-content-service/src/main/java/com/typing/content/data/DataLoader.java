@@ -114,6 +114,9 @@ public class DataLoader {
                 w.setPhonetic((String) item.getOrDefault("phonetic", ""));
                 w.setTranslation((String) item.getOrDefault("translation", ""));
                 w.setExample((String) item.getOrDefault("example", ""));
+                w.setRoot((String) item.getOrDefault("root", ""));
+                Object freq = item.get("freq");
+                w.setFreq(freq instanceof Number ? ((Number) freq).intValue() : null);
                 wordRepository.save(w);
                 countInUnit++;
             }

@@ -43,6 +43,9 @@
     <div v-if="mode === 'word' && !finished" class="word-panel">
       <div class="w-translation">{{ showTranslation ? currentWord?.translation : '（释义已隐藏）' }}</div>
       <div class="w-phonetic">{{ currentWord?.phonetic || '' }}</div>
+      <div v-if="showTranslation && currentWord?.root" class="w-root">
+        🌱 {{ currentWord.root }}
+      </div>
       <div class="w-target">
         <span
           v-for="(ch, i) in currentWordChars"
