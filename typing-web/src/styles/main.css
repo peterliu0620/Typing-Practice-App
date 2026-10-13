@@ -169,7 +169,7 @@ input:focus, select:focus { border-color: var(--primary); }
 .stat-card .value { font-size: 28px; font-weight: 700; margin-top: 6px; }
 .stat-card .unit { font-size: 13px; color: var(--text-secondary); font-weight: 400; }
 
-.module-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.module-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
 @media (max-width: 860px) { .module-grid { grid-template-columns: 1fr; } }
 
 .module-card {
@@ -178,10 +178,83 @@ input:focus, select:focus { border-color: var(--primary); }
   transition: all 0.15s ease;
 }
 .module-card:hover { border-color: var(--primary); transform: translateY(-2px); }
+.module-card.active { border-color: var(--primary); background: var(--primary-light); }
 .module-card .m-icon { font-size: 34px; }
 .module-card h3 { margin: 10px 0 6px; font-size: 17px; }
 .module-card p { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
 .module-card .m-meta { margin-top: 12px; font-size: 12px; color: var(--primary); }
+
+/* ============ 符号专项卡片 ============ */
+.symbol-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+}
+.symbol-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  cursor: pointer;
+  background: var(--card-bg, #fff);
+  transition: all 0.15s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 84px;
+  justify-content: space-between;
+}
+.symbol-card:hover { border-color: var(--primary); background: var(--primary-light); transform: translateY(-2px); }
+.symbol-card .sc-text {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-primary);
+  word-break: break-all;
+  line-height: 1.4;
+}
+.symbol-card .sc-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.symbol-card .sc-hint {
+  font-size: 11px;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+/* ============ 符号练习面板 ============ */
+.symbol-panel-wrapper { margin-top: 4px; }
+.symbol-panel {
+  padding: 48px 28px;
+  text-align: center;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.symbol-panel .sp-hint {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+.symbol-panel .sp-target {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.5;
+  word-break: break-all;
+  margin-bottom: 18px;
+}
+.symbol-panel .sp-progress { display: flex; justify-content: center; gap: 6px; }
+.symbol-panel .sp-progress i {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--border); display: inline-block;
+}
+.symbol-panel .sp-progress i.done { background: var(--success, #22a06b); }
+.symbol-panel .sp-progress i.current { background: var(--primary); transform: scale(1.3); }
+.symbol-panel .sp-progress i.error { background: var(--danger, #e5484d); }
 
 /* ============ 选择页 ============ */
 .filter-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; align-items: center; }
@@ -250,12 +323,24 @@ input:focus, select:focus { border-color: var(--primary); }
 }
 
 .char { position: relative; border-radius: 2px; }
-.char.pending { color: #9aa7ba; }
+.char.pending { color: #b8c2d1; }
 .char.done { color: var(--text); }
 .char.error { color: #fff; background: var(--danger); }
 .char.current { background: var(--primary); color: #fff; }
 .char.current.error { background: var(--danger); }
 .char.space.error, .char.space.current { border-radius: 2px; }
+/* 代码补全：灰色骨架提示（不可输入，比待输入更深以示区分） */
+.char.locked { color: #6b7789; opacity: 1; }
+
+.cloze-tip {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: normal;
+}
+.cloze-tip b { color: var(--primary); }
 
 /* 代码语法着色（未输入部分） */
 .tok-kw { color: #7c3aed; }

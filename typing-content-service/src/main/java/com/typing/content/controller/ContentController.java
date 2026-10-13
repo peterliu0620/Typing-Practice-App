@@ -53,6 +53,46 @@ public class ContentController {
         return Result.ok(contentService.getSnippet(id));
     }
 
+    /** 代码补全：把片段解析为「可见骨架 + 待输入空位」 */
+    @GetMapping("/snippets/{id}/cloze")
+    public Result<Map<String, Object>> snippetCloze(
+            @PathVariable Long id,
+            @RequestParam(defaultValue = "0.6") double ratio) {
+        return Result.ok(contentService.snippetCloze(id, ratio));
+    }
+
+    /* ==================== 符号 / 代码模式专项 ==================== */
+
+    /** 符号专项元信息 */
+    @GetMapping("/symbols/meta")
+    public Result<Map<String, Object>> symbolMeta() {
+        return Result.ok(contentService.symbolMeta());
+    }
+
+    /** 符号专项列表 */
+    @GetMapping("/symbols")
+    public Result<Map<String, Object>> listSymbols(
+            @RequestParam String lang,
+            @RequestParam(required = false) String category,
+            @RequestParam(defaultValue = "0") int difficulty,
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "50") int size) {
+        var result = contentService.listSymbols(lang, category, difficulty, page, size);
+        return Result.ok(Map.of(
+                "list", result.getContent(),
+                "total", result.getTotalElements()));
+    }
+
+    /** 随机抽取 N 条符号专项（用于连续训练） */
+    @GetMapping("/symbols/random")
+    public Result<List<com.typing.content.entity.SymbolItem>> randomSymbols(
+            @RequestParam String lang,
+            @RequestParam(required = false) String category,
+            @RequestParam(defaultValue = "0") int difficulty,
+            @RequestParam(defaultValue = "10") int count) {
+        return Result.ok(contentService.randomSymbols(lang, category, difficulty, count));
+    }
+
     /** 词库元信息：词书、单元、数量 */
     @GetMapping("/words/meta")
     public Result<Map<String, Object>> wordMeta() {

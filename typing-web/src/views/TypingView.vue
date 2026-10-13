@@ -27,7 +27,7 @@
       <div class="progress-fill" :style="{ width: progressPercent + '%' }"></div>
     </div>
 
-    <!-- 代码模式 -->
+    <!-- 代码模式（整段抄写 / 代码补全） -->
     <div v-if="mode === 'code' && !finished" class="code-panel">
       <div v-for="(line, li) in lines" :key="li">
         <span
@@ -36,6 +36,34 @@
           class="char"
           :class="charClass(c)"
         >{{ c.ch === ' ' ? '\u00A0' : c.ch }}</span>
+      </div>
+      <div v-if="isCloze" class="cloze-tip">
+        🧩 灰色为提示骨架，只需输入 <b>{{ clozeBlankCount }}</b> 个高亮片段
+      </div>
+    </div>
+
+    <!-- 符号专项 -->
+    <div v-if="mode === 'symbol' && !finished" class="symbol-panel-wrapper">
+      <div class="symbol-panel card">
+        <div class="sp-hint">
+          第 {{ symbolIdx + 1 }} / {{ symbolList.length }} 组
+          <template v-if="currentSymbol?.hint"> · 提示：{{ currentSymbol.hint }}</template>
+        </div>
+        <div class="sp-target">
+          <span
+            v-for="(c, i) in currentSymbolChars"
+            :key="i"
+            class="char"
+            :class="symbolCharClass(i)"
+          >{{ c === ' ' ? '\u00A0' : c }}</span>
+        </div>
+        <div class="sp-progress">
+          <i
+            v-for="(s, i) in symbolList"
+            :key="i"
+            :class="{ done: i < symbolIdx, current: i === symbolIdx, error: symbolStatus[i] === 'error' }"
+          ></i>
+        </div>
       </div>
     </div>
 
@@ -124,7 +152,7 @@ const route = useRoute()
 const router = useRouter()
 
 /* ================= 状态 ================= */
-const mode = ref('code') // code | word
+const mode = ref('code') // code | word | symbol
 const title = ref('打字练习')
 const subtitle = ref('')
 const sessionId = ref(null)
@@ -136,9 +164,19 @@ const elapsed = ref(0)
 const timer = ref(null)
 
 // 代码模式
-const lines = ref([]) // [[{idx, ch, status, tokenCls}]]
+const lines = ref([]) // [[{idx, ch, status, tokenCls, locked}]]
 const inputIdx = ref(0)
 const flatChars = ref([])
+
+// 代码补全模式（cloze）
+const isCloze = ref(false)
+const clozeBlankCount = ref(0)
+
+// 符号专项模式
+const symbolList = ref([])
+const symbolIdx = ref(0)
+const symbolInput = ref('')
+const symbolStatus = ref([]) // '' | 'error' | 'done'
 
 // 单词模式
 const words = ref([])
@@ -220,21 +258,76 @@ function buildLines(code, lang) {
   return out
 }
 
+/**
+ * 由代码补全片段构造行。
+ * visible 片段标记为 locked（只作灰显提示，不参与输入），
+ * blank 片段正常参与输入。
+ */
+function buildLinesFromSegments(segments, lang) {
+  let idx = 0
+  const out = []
+  let cur = []
+  let blankCount = 0
+  const pushText = (text, locked) => {
+    for (const ch of text) {
+      if (ch === '\n') {
+        out.push(cur)
+        cur = []
+        continue
+      }
+      cur.push({
+        idx: idx++,
+        ch,
+        status: locked ? 'locked' : 'pending',
+        tokenCls: null,
+        locked
+      })
+      if (!locked) blankCount++
+    }
+  }
+  for (const seg of segments) {
+    if (seg.type === 'visible') pushText(seg.text, true)
+    else pushText(seg.text, false)
+  }
+  out.push(cur)
+  return { lines: out, blankCount }
+}
+
 /* ================= 计算属性 ================= */
 const totalChars = computed(() => {
-  if (mode.value === 'code') return flatChars.value.length
+  if (mode.value === 'code') {
+    // 代码补全：只统计需要输入的字符
+    return isCloze.value ? clozeBlankCount.value : flatChars.value.length
+  }
+  if (mode.value === 'symbol') {
+    return symbolList.value.reduce((s, x) => s + x.text.length, 0)
+  }
   return words.value.reduce((s, w) => s + w.word.length, 0)
 })
 
 const doneCount = computed(() => {
   if (mode.value === 'code') return inputIdx.value
+  if (mode.value === 'symbol') {
+    const done = symbolList.value.slice(0, symbolIdx.value).reduce((s, x) => s + x.text.length, 0)
+    return done + symbolInput.value.length
+  }
   const done = words.value.slice(0, currentWordIdx.value).reduce((s, w) => s + w.word.length, 0)
   return done + wordInput.value.length
 })
 
 const correctCount = computed(() => {
   if (mode.value === 'code') {
-    return flatChars.value.slice(0, inputIdx.value).filter(c => c.status !== 'error').length
+    return flatChars.value.slice(0, inputIdx.value).filter(c => c.status !== 'error' && c.status !== 'locked').length
+  }
+  if (mode.value === 'symbol') {
+    let correct = symbolList.value.slice(0, symbolIdx.value).reduce((s, x) => s + x.text.length, 0)
+    const cur = currentSymbol.value
+    if (cur) {
+      for (let i = 0; i < symbolInput.value.length; i++) {
+        if (symbolInput.value[i] === cur.text[i]) correct++
+      }
+    }
+    return correct
   }
   let correct = words.value.slice(0, currentWordIdx.value).reduce((s, w) => s + w.word.length, 0)
   const cur = currentWord.value
@@ -266,6 +359,10 @@ const currentWord = computed(() => words.value[currentWordIdx.value] || null)
 
 const currentWordChars = computed(() => currentWord.value ? currentWord.value.word.split('') : [])
 
+const currentSymbol = computed(() => symbolList.value[symbolIdx.value] || null)
+
+const currentSymbolChars = computed(() => currentSymbol.value ? currentSymbol.value.text.split('') : [])
+
 /* ================= 渲染 class ================= */
 function charClass(c) {
   const cls = ['char', c.status]
@@ -274,12 +371,30 @@ function charClass(c) {
   return cls
 }
 
+/** 代码补全里，锁定字符用特殊样式（灰显骨架） */
+function isLocked(c) {
+  return c.locked === true
+}
+
 function wordCharClass(i) {
   const ch = wordInput.value[i]
   const cls = ['char']
   if (ch === undefined) {
     cls.push(i === wordInput.value.length ? 'current' : 'pending')
   } else if (ch === currentWordChars.value[i]) {
+    cls.push('done')
+  } else {
+    cls.push('error')
+  }
+  return cls
+}
+
+function symbolCharClass(i) {
+  const ch = symbolInput.value[i]
+  const cls = ['char']
+  if (ch === undefined) {
+    cls.push(i === symbolInput.value.length ? 'current' : 'pending')
+  } else if (ch === currentSymbolChars.value[i]) {
     cls.push('done')
   } else {
     cls.push('error')
@@ -300,10 +415,23 @@ function onKeydown(e) {
       if (inputIdx.value > 0) {
         inputIdx.value--
         const c = flatChars.value[inputIdx.value]
+        // 回退时跳过锁定的骨架字符（它们不属于输入流）
+        if (c && c.locked) {
+          inputIdx.value--
+          const c2 = flatChars.value[inputIdx.value]
+          if (c2) {
+            c2.status = 'pending'
+            const p2 = errors.value.findIndex(er => er.position === inputIdx.value)
+            if (p2 >= 0) errors.value.splice(p2, 1)
+          }
+          return
+        }
         c.status = 'pending'
         const pos = errors.value.findIndex(er => er.position === inputIdx.value)
         if (pos >= 0) errors.value.splice(pos, 1)
       }
+    } else if (mode.value === 'symbol') {
+      symbolInput.value = symbolInput.value.slice(0, -1)
     } else {
       wordInput.value = wordInput.value.slice(0, -1)
     }
@@ -319,6 +447,7 @@ function onKeydown(e) {
     if (e.key === c.ch) {
       c.status = 'done'
       inputIdx.value++
+      advanceOverLocked()
       if (inputIdx.value >= flatChars.value.length) {
         finishPractice()
       }
@@ -331,6 +460,30 @@ function onKeydown(e) {
         refId: null,
         translation: null
       })
+    }
+  } else if (mode.value === 'symbol') {
+    const cur = currentSymbol.value
+    if (!cur) return
+    if (symbolInput.value.length >= cur.text.length) return
+    const expected = cur.text[symbolInput.value.length]
+    if (e.key !== expected) {
+      errors.value.push({
+        expected: cur.text,
+        actual: symbolInput.value + e.key,
+        position: symbolIdx.value,
+        refId: cur.id,
+        translation: cur.hint || cur.text
+      })
+    }
+    symbolInput.value += e.key
+    if (symbolInput.value.length === cur.text.length) {
+      const hadError = errors.value.some(er => er.position === symbolIdx.value)
+      symbolStatus.value[symbolIdx.value] = hadError ? 'error' : 'done'
+      symbolIdx.value++
+      symbolInput.value = ''
+      if (symbolIdx.value >= symbolList.value.length) {
+        finishPractice()
+      }
     }
   } else {
     const cur = currentWord.value
@@ -363,6 +516,13 @@ function onKeydown(e) {
   }
 }
 
+/** 输入指针越过锁定的骨架字符，让光标直接落到下一个可输入位置 */
+function advanceOverLocked() {
+  while (inputIdx.value < flatChars.value.length && flatChars.value[inputIdx.value]?.locked) {
+    inputIdx.value++
+  }
+}
+
 /* ================= 生命周期 ================= */
 function formatTime(sec) {
   const m = Math.floor(sec / 60)
@@ -374,7 +534,7 @@ function goBack() {
   if (!finished.value && sessionId.value) {
     api.abandonSession(sessionId.value)
   }
-  if (mode.value === 'code') {
+  if (mode.value === 'code' || mode.value === 'symbol') {
     router.push('/code')
   } else if (mistakeMode) {
     router.push('/mistakes')
@@ -438,9 +598,14 @@ async function finishPractice() {
 
 function restart() {
   if (mode.value === 'code') {
-    // 重置代码状态
-    for (const c of flatChars.value) c.status = 'pending'
+    // 重置代码状态（locked 骨架字符保持锁定）
+    for (const c of flatChars.value) c.status = c.locked ? 'locked' : 'pending'
     inputIdx.value = 0
+    advanceOverLocked()
+  } else if (mode.value === 'symbol') {
+    for (let i = 0; i < symbolStatus.value.length; i++) symbolStatus.value[i] = ''
+    symbolIdx.value = 0
+    symbolInput.value = ''
   } else {
     for (let i = 0; i < wordStatus.value.length; i++) wordStatus.value[i] = ''
     currentWordIdx.value = 0
@@ -466,22 +631,67 @@ onMounted(async () => {
   window.addEventListener('keydown', onKeydown)
 
   // 1. 判断模式并加载内容
-  if (route.name === 'typing-code') {
-    mode.value = 'code'
-    const snippetId = Number(route.params.id)
+  if (route.name === 'typing-symbol') {
+    // 符号专项：数据来自 CodePracticeView
+    mode.value = 'symbol'
     const lang = route.query.lang || 'java'
     subject.value = lang
-    const res = await api.request(`/api/content/snippets/${snippetId}`)
-    if (!res.ok) {
-      alert('代码片段加载失败')
+    let data = null
+    try {
+      data = JSON.parse(sessionStorage.getItem('typing_symbols') || 'null')
+    } catch { /* ignore */ }
+    if (!data || !Array.isArray(data.symbols) || data.symbols.length === 0) {
+      alert('符号练习数据已失效，请重新选择')
       router.push('/code')
       return
     }
-    title.value = res.data.title
-    subtitle.value = `${lang === 'java' ? 'Java' : 'Python'} · ${res.data.category} · ${res.data.charCount} 字符`
-    lines.value = buildLines(res.data.code, lang)
-    flatChars.value = lines.value.flat()
-    const startRes = await api.startSession('code', snippetId, res.data.title, lang)
+    symbolList.value = data.symbols
+    symbolStatus.value = data.symbols.map(() => '')
+    const totalLen = data.symbols.reduce((s, x) => s + x.text.length, 0)
+    title.value = `${lang === 'java' ? 'Java' : 'Python'} · 符号专项`
+    subtitle.value = `${data.symbols.length} 组 · 共 ${totalLen} 个字符 · 练括号配对与组合符号`
+    const startRes = await api.startSession('code', data.symbols[0].id, title.value, lang)
+    if (startRes.ok) sessionId.value = startRes.data
+    startTimer()
+    return
+  }
+  if (route.name === 'typing-code') {
+    const snippetId = Number(route.params.id)
+    const lang = route.query.lang || 'java'
+    const practiceMode = route.query.mode || 'full'   // full 整段 / cloze 补全
+    subject.value = lang
+    if (practiceMode === 'cloze') {
+      // 代码补全：拉取挖空片段
+      mode.value = 'code'
+      isCloze.value = true
+      const res = await api.snippetCloze(snippetId, 0.6)
+      if (!res.ok) {
+        alert('代码补全数据加载失败')
+        router.push('/code')
+        return
+      }
+      const built = buildLinesFromSegments(res.data.segments, lang)
+      lines.value = built.lines
+      flatChars.value = lines.value.flat()
+      clozeBlankCount.value = built.blankCount
+      advanceOverLocked()
+      title.value = res.data.title + ' · 代码补全'
+      subtitle.value = `${lang === 'java' ? 'Java' : 'Python'} · 照着骨架补全 ${built.blankCount} 个字符`
+    } else {
+      mode.value = 'code'
+      isCloze.value = false
+      const res = await api.request(`/api/content/snippets/${snippetId}`)
+      if (!res.ok) {
+        alert('代码片段加载失败')
+        router.push('/code')
+        return
+      }
+      title.value = res.data.title
+      subtitle.value = `${lang === 'java' ? 'Java' : 'Python'} · ${res.data.category} · ${res.data.charCount} 字符`
+      lines.value = buildLines(res.data.code, lang)
+      flatChars.value = lines.value.flat()
+    }
+    const startRes = await api.startSession('code', snippetId, title.value, lang)
     if (startRes.ok) sessionId.value = startRes.data
   } else if (route.name === 'typing-mistake') {
     // 错题重练：数据来自 MistakesView 传入

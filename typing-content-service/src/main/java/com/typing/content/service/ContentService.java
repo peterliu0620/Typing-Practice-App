@@ -1,8 +1,10 @@
 package com.typing.content.service;
 
 import com.typing.content.entity.CodeSnippet;
+import com.typing.content.entity.SymbolItem;
 import com.typing.content.entity.WordItem;
 import com.typing.content.repository.CodeSnippetRepository;
+import com.typing.content.repository.SymbolItemRepository;
 import com.typing.content.repository.WordItemRepository;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -13,18 +15,24 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 内容查询业务：代码片段与词库的检索、随机抽取
+ * 内容查询业务：代码片段、符号专项与词库的检索、随机抽取
  */
 @Service
 public class ContentService {
 
     private final CodeSnippetRepository snippetRepository;
     private final WordItemRepository wordRepository;
+    private final SymbolItemRepository symbolRepository;
+    private final ClozeService clozeService;
 
     public ContentService(CodeSnippetRepository snippetRepository,
-                          WordItemRepository wordRepository) {
+                          WordItemRepository wordRepository,
+                          SymbolItemRepository symbolRepository,
+                          ClozeService clozeService) {
         this.snippetRepository = snippetRepository;
         this.wordRepository = wordRepository;
+        this.symbolRepository = symbolRepository;
+        this.clozeService = clozeService;
     }
 
     public Page<CodeSnippet> listSnippets(String lang, String category, int difficulty,
@@ -82,5 +90,52 @@ public class ContentService {
                         "name", "考研词汇",
                         "units", wordRepository.findUnitsByBook("kaoyan"),
                         "count", wordRepository.countByBook("kaoyan")));
+    }
+
+    /* ==================== 符号 / 代码模式专项 ==================== */
+
+    public Page<SymbolItem> listSymbols(String lang, String category, int difficulty,
+                                        int page, int size) {
+        Pageable pageable = PageRequest.of(Math.max(page, 0), Math.min(Math.max(size, 1), 200));
+        return symbolRepository.search(lang, category, difficulty, pageable);
+    }
+
+    public List<SymbolItem> randomSymbols(String lang, String category, int difficulty, int count) {
+        int n = Math.min(Math.max(count, 1), 30);
+        return symbolRepository.random(lang, category, difficulty, PageRequest.of(0, n));
+    }
+
+    /** 符号专项元信息：分类与数量 */
+    public Map<String, Object> symbolMeta() {
+        return Map.of(
+                "java", Map.of(
+                        "name", "Java",
+                        "categories", symbolRepository.findCategoriesByLang("java"),
+                        "count", symbolRepository.countByLang("java")),
+                "python", Map.of(
+                        "name", "Python",
+                        "categories", symbolRepository.findCategoriesByLang("python"),
+                        "count", symbolRepository.countByLang("python")));
+    }
+
+    /* ==================== 代码补全（挖空） ==================== */
+
+    /**
+     * 把代码片段解析为「可见骨架 + 待输入空位」的片段序列。
+     *
+     * @param ratio 目标挖空比例（0.2 ~ 0.8），默认 0.6
+     */
+    public Map<String, Object> snippetCloze(Long id, double ratio) {
+        CodeSnippet snippet = getSnippet(id);
+        double r = ratio <= 0 ? 0.6 : Math.min(Math.max(ratio, 0.2), 0.8);
+        List<ClozeService.Segment> segments = clozeService.analyze(snippet.getCode(), r);
+        List<Map<String, String>> out = segments.stream()
+                .map(s -> Map.of("type", s.type(), "text", s.text()))
+                .toList();
+        return Map.of(
+                "snippetId", snippet.getId(),
+                "lang", snippet.getLang(),
+                "title", snippet.getTitle(),
+                "segments", out);
     }
 }

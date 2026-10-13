@@ -17,7 +17,7 @@
 
 | 模块 | 功能 |
 |------|------|
-| 模块一 · 编程语言 | 通过真实代码片段练习打字，覆盖 Java（32 题）与 Python（36 题），5 大分类：基础语法 / 面向对象 / 集合 / 异常 / 常用 API，支持语法高亮对照 |
+| 模块一 · 编程语言 | 按编程语言的真实打字习惯训练，三种模式：**符号专项**（括号配对 / 运算符 / 标点 / 关键字 / 代码结构，Java 51 + Python 47 组，附指法提示）、**代码补全**（真实代码留出关键位置，照着骨架补全）、**整段抄写**（Java 32 + Python 36 题，语法高亮对照） |
 | 模块二 · 英文词汇 | 看释义拼写单词，内置六级（1111 词）与考研（5384 词）词汇库，按单元推进或随机测验，配有音标与词根记忆提示 |
 | 通用能力 | 实时 WPM / CPM / 正确率、S-D 等级评定、成绩历史曲线（ECharts）、错题本自动收集（重练通过 2 次即掌握）、排行榜（日/周/总）、每日打卡、7 种成就徽章、JWT 登录体系 |
 
@@ -123,7 +123,11 @@ npm run dev     # http://localhost:5173，已配置 /api 代理到 8080
 | GET | /api/user/me | 当前用户信息 | 是 |
 | GET | /api/content/snippets | 代码片段列表（lang/category/difficulty/keyword） | 否 |
 | GET | /api/content/snippets/{id} | 代码片段详情 | 否 |
+| GET | /api/content/snippets/{id}/cloze?ratio= | **代码补全**：解析为「可见骨架 + 待输入空位」 | 否 |
 | GET | /api/content/snippets/random?lang= | 随机代码片段 | 否 |
+| GET | /api/content/symbols | 符号专项列表（lang/category/difficulty） | 否 |
+| GET | /api/content/symbols/random?lang=&category=&count= | 随机符号组 | 否 |
+| GET | /api/content/symbols/meta | 符号题库元信息 | 否 |
 | GET | /api/content/words | 词汇列表（book/unit/keyword） | 否 |
 | GET | /api/content/words/random?book=&count= | 随机词汇 | 否 |
 | POST | /api/practice/sessions | 开始练习会话 | 是 |
@@ -164,6 +168,7 @@ npm run dev     # http://localhost:5173，已配置 /api 代理到 8080
 |------|------|------|
 | java-snippets.json | Java 代码片段（含标题/分类/难度/学习要点） | 32 |
 | python-snippets.json | Python 代码片段 | 36 |
+| symbols.json | 编程符号 / 代码模式专项（括号/运算符/标点/关键字/结构） | 98 |
 | cet6.json | 英语六级词汇（单词/音标/释义/例句） | 1111 |
 | kaoyan.json | 考研词汇（覆盖大纲 · 含音标/释义/词根/词频） | 5384 |
 

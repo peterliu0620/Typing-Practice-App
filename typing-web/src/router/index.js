@@ -11,6 +11,7 @@ const routes = [
       { path: 'code', name: 'code', component: () => import('../views/CodePracticeView.vue') },
       { path: 'word', name: 'word', component: () => import('../views/WordPracticeView.vue') },
       { path: 'typing/code/:id', name: 'typing-code', component: () => import('../views/TypingView.vue') },
+      { path: 'typing/symbol', name: 'typing-symbol', component: () => import('../views/TypingView.vue') },
       { path: 'typing/word', name: 'typing-word', component: () => import('../views/TypingView.vue') },
       { path: 'typing/mistake/:id', name: 'typing-mistake', component: () => import('../views/TypingView.vue') },
       { path: 'history', name: 'history', component: () => import('../views/HistoryView.vue') },

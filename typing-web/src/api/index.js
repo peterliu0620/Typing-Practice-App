@@ -87,6 +87,27 @@ export const api = {
   },
   randomSnippet: (lang) => request(`/api/content/snippets/random?lang=${lang}`),
 
+  // 代码补全：把片段解析为「可见骨架 + 待输入空位」
+  snippetCloze: (id, ratio = 0.6) => request(`/api/content/snippets/${id}/cloze?ratio=${ratio}`),
+
+  // ---- 内容：符号 / 代码模式专项 ----
+  symbolMeta: () => request('/api/content/symbols/meta'),
+  symbols: (params) => {
+    const q = new URLSearchParams()
+    Object.entries(params).forEach(([k, v]) => {
+      if (v !== '' && v != null && !(typeof v === 'number' && v === 0 && k === 'difficulty')) {
+        q.set(k, v)
+      }
+    })
+    return request(`/api/content/symbols?${q.toString()}`)
+  },
+  randomSymbols: (lang, category, difficulty, count) => {
+    const q = new URLSearchParams({ lang, count })
+    if (category) q.set('category', category)
+    if (difficulty) q.set('difficulty', difficulty)
+    return request(`/api/content/symbols/random?${q.toString()}`)
+  },
+
   // ---- 内容：词汇 ----
   wordMeta: () => request('/api/content/words/meta'),
   words: (params) => {

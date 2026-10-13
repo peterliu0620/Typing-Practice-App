@@ -2,8 +2,10 @@ package com.typing.content.data;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.typing.content.entity.CodeSnippet;
+import com.typing.content.entity.SymbolItem;
 import com.typing.content.entity.WordItem;
 import com.typing.content.repository.CodeSnippetRepository;
+import com.typing.content.repository.SymbolItemRepository;
 import com.typing.content.repository.WordItemRepository;
 import jakarta.annotation.PostConstruct;
 import org.slf4j.Logger;
@@ -20,6 +22,7 @@ import java.util.Map;
  * 题库数据加载器：服务首次启动且库为空时，从 classpath:data/*.json 导入初始题库。
  * 数据文件：
  *   java-snippets.json / python-snippets.json —— 代码片段
+ *   symbols.json                             —— 编程符号 / 代码模式专项
  *   cet6.json / kaoyan.json                  —— 词汇
  */
 @Component
@@ -29,6 +32,7 @@ public class DataLoader {
 
     private final CodeSnippetRepository snippetRepository;
     private final WordItemRepository wordRepository;
+    private final SymbolItemRepository symbolRepository;
     private final ObjectMapper objectMapper = new ObjectMapper();
 
     @Value("${typing.content.seed-on-start:true}")
@@ -37,9 +41,12 @@ public class DataLoader {
     @Value("${typing.content.words-per-unit:25}")
     private int wordsPerUnit;
 
-    public DataLoader(CodeSnippetRepository snippetRepository, WordItemRepository wordRepository) {
+    public DataLoader(CodeSnippetRepository snippetRepository,
+                      WordItemRepository wordRepository,
+                      SymbolItemRepository symbolRepository) {
         this.snippetRepository = snippetRepository;
         this.wordRepository = wordRepository;
+        this.symbolRepository = symbolRepository;
     }
 
     @PostConstruct
@@ -49,6 +56,30 @@ public class DataLoader {
         }
         seedSnippets();
         seedWords();
+        seedSymbols();
+    }
+
+    private void seedSymbols() {
+        if (symbolRepository.count() > 0) {
+            log.info("符号专项题库已存在（{} 条），跳过导入", symbolRepository.count());
+            return;
+        }
+        try (InputStream in = new ClassPathResource("data/symbols.json").getInputStream()) {
+            List<Map<String, Object>> items = objectMapper.readValue(
+                    in, objectMapper.getTypeFactory().constructCollectionType(List.class, Map.class));
+            for (Map<String, Object> item : items) {
+                SymbolItem s = new SymbolItem();
+                s.setLang((String) item.getOrDefault("lang", "java"));
+                s.setCategory((String) item.getOrDefault("category", "bracket"));
+                s.setDifficulty(((Number) item.getOrDefault("difficulty", 1)).intValue());
+                s.setText((String) item.get("text"));
+                s.setHint((String) item.getOrDefault("hint", ""));
+                symbolRepository.save(s);
+            }
+            log.info("导入 symbols.json：{} 条", items.size());
+        } catch (Exception e) {
+            log.warn("导入 symbols.json 失败: {}", e.getMessage());
+        }
     }
 
     private void seedSnippets() {

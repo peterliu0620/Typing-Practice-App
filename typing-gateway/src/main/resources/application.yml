@@ -1,6 +1,11 @@
 server:
   port: 8080
 
+# 禁用管理端口：默认会随机分配一个端口，容易与系统其它进程（如 IDE）抢占导致启动失败
+management:
+  server:
+    port: -1
+
 spring:
   application:
     name: typing-gateway
