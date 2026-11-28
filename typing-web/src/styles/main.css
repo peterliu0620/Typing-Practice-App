@@ -321,6 +321,15 @@ input:focus, select:focus { border-color: var(--primary); }
   min-height: 200px;
   user-select: none;
 }
+/* 中文练习面板：汉字逐字照打，换用中文字体、加大行距与字距，长文自动换行 */
+.code-panel.chinese-panel {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+  font-size: 17.5px;
+  letter-spacing: 1px;
+  line-height: 2.1;
+  white-space: pre-wrap;
+  overflow-x: hidden;
+}
 
 .char { position: relative; border-radius: 2px; }
 .char.pending { color: #b8c2d1; }
@@ -389,7 +398,116 @@ input:focus, select:focus { border-color: var(--primary); }
 .word-progress i.current { background: var(--primary); }
 .word-progress i.error { background: var(--danger); }
 
+/* 常用字模式：看拼音 + 组词输入汉字（按 CPM 评定） */
+.char-panel {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 36px 28px;
+  text-align: center;
+}
+.char-panel .cp-pinyin {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--primary);
+  margin-bottom: 6px;
+  min-height: 38px;
+}
+.char-panel .cp-word {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 22px;
+  min-height: 22px;
+}
+.char-panel .cp-target {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+  font-size: 88px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  min-height: 108px;
+}
+.char-panel .cp-target .char { padding: 0 6px; }
+.char-panel .cp-hint { font-size: 12px; color: var(--text-secondary); }
+
+/* 常用字库：单元入口网格 */
+.unit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.unit-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.unit-card:hover { border-color: var(--primary); transform: translateY(-2px); }
+.unit-card .u-name { font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+.unit-card .u-diff { display: flex; justify-content: center; gap: 4px; margin-bottom: 8px; }
+.unit-card .u-diff i { width: 8px; height: 8px; border-radius: 50%; background: var(--border); display: inline-block; }
+.unit-card .u-diff i.on { background: var(--warning); }
+.unit-card .u-count { font-size: 12px; color: var(--text-secondary); }
+
+/* 常用字库：字卡网格 */
+.char-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 12px;
+}
+.char-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 10px;
+  text-align: center;
+  transition: border-color 0.15s ease;
+}
+.char-card:hover { border-color: var(--primary); }
+.char-card .cc-ch {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+.char-card .cc-pinyin { font-size: 12.5px; color: var(--primary); margin-bottom: 4px; }
+.char-card .cc-word { font-size: 12px; color: var(--text-secondary); }
+
 .typing-tip { margin-top: 14px; font-size: 12px; color: var(--text-secondary); text-align: center; }
+
+/* 隐藏输入框：承接键盘输入（含中文输入法 IME），保持聚焦但不可见 */
+.hidden-input {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  opacity: 0;
+  z-index: -1;
+}
+
+/* 忽略大小写开关 */
+.lenient-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 14px;
+  cursor: pointer;
+  user-select: none;
+  color: var(--text-secondary);
+}
+.lenient-toggle:hover { color: var(--primary); }
+.lenient-toggle input { width: auto; margin: 0; cursor: pointer; }
 
 /* ============ 成绩卡片 ============ */
 .result-card { text-align: center; padding: 34px; max-width: 560px; margin: 40px auto; }

@@ -121,6 +121,38 @@ export const api = {
   },
   randomWords: (book, count) => request(`/api/content/words/random?book=${book}&count=${count}`),
 
+  // ---- 内容：中文文本 ----
+  chineseMeta: () => request('/api/content/chinese/meta'),
+  chineseTexts: (params) => {
+    const q = new URLSearchParams()
+    Object.entries(params).forEach(([k, v]) => {
+      if (v !== '' && v != null && !(typeof v === 'number' && v === 0 && k === 'difficulty')) {
+        q.set(k, v)
+      }
+    })
+    return request(`/api/content/chinese?${q.toString()}`)
+  },
+  chineseText: (id) => request(`/api/content/chinese/${id}`),
+  randomChineseText: (category) => request(`/api/content/chinese/random?category=${category}`),
+
+  // ---- 内容：常用汉字 ----
+  charMeta: () => request('/api/content/chars/meta'),
+  commonChars: (params) => {
+    const q = new URLSearchParams()
+    Object.entries(params).forEach(([k, v]) => {
+      if (v !== '' && v != null && !(typeof v === 'number' && v === 0 && (k === 'unit' || k === 'difficulty'))) {
+        q.set(k, v)
+      }
+    })
+    return request(`/api/content/chars?${q.toString()}`)
+  },
+  randomCommonChars: (unit, difficulty, count) => {
+    const q = new URLSearchParams({ count })
+    if (unit) q.set('unit', unit)
+    if (difficulty) q.set('difficulty', difficulty)
+    return request(`/api/content/chars/random?${q.toString()}`)
+  },
+
   // ---- 练习 ----
   startSession: (type, refId, title, subject) =>
     request('/api/practice/sessions', {

@@ -1,13 +1,15 @@
 <template>
   <div>
     <h1 class="page-title">🏆 排行榜</h1>
-    <p class="page-desc">与所有练习者比拼速度。每个用户在周期内取最高 WPM 参与排名。</p>
+    <p class="page-desc">与所有练习者比拼速度。每个用户在周期内取最高成绩参与排名（中文按 CPM，其余按 WPM）。</p>
 
     <div class="filter-bar">
       <div class="tabs" style="margin-bottom:0">
         <div class="tab" :class="{ active: type === '' }" @click="switchType('')">总榜</div>
         <div class="tab" :class="{ active: type === 'code' }" @click="switchType('code')">☕🐍 代码</div>
         <div class="tab" :class="{ active: type === 'word' }" @click="switchType('word')">📖 词汇</div>
+        <div class="tab" :class="{ active: type === 'chinese' }" @click="switchType('chinese')">📜 中文</div>
+        <div class="tab" :class="{ active: type === 'chinese_char' }" @click="switchType('chinese_char')">🔤 常用字</div>
       </div>
       <div class="spacer"></div>
       <div class="tabs" style="margin-bottom:0">
@@ -26,7 +28,7 @@
             <th style="width:70px">排名</th>
             <th>用户</th>
             <th>类型</th>
-            <th>WPM</th>
+            <th>{{ type === 'chinese' || type === 'chinese_char' ? 'CPM' : 'WPM' }}</th>
             <th>正确率</th>
             <th>成绩时间</th>
           </tr>
@@ -40,8 +42,8 @@
               <span v-else style="color:var(--text-secondary)">{{ item.rank }}</span>
             </td>
             <td style="font-weight:600">{{ item.username }}</td>
-            <td><span class="tag">{{ item.type === 'code' ? '代码' : '词汇' }}</span></td>
-            <td style="font-weight:700;font-size:15px">{{ item.wpm }}</td>
+            <td><span class="tag">{{ item.type === 'code' ? '代码' : (item.type === 'chinese' ? '中文' : (item.type === 'chinese_char' ? '常用字' : '词汇')) }}</span></td>
+            <td style="font-weight:700;font-size:15px">{{ item.type === 'chinese' || item.type === 'chinese_char' ? (item.cpm || 0) : item.wpm }}</td>
             <td>{{ item.accuracy }}%</td>
             <td style="color:var(--text-secondary);font-size:12.5px">{{ formatTime(item.createdAt) }}</td>
           </tr>

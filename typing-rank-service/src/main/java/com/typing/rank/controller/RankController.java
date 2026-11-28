@@ -33,6 +33,7 @@ public class RankController {
                 (String) body.get("type"),
                 (String) body.get("subject"),
                 ((Number) body.get("wpm")).intValue(),
+                body.get("cpm") == null ? 0 : ((Number) body.get("cpm")).intValue(),
                 ((Number) body.get("accuracy")).doubleValue(),
                 body.get("recordId") == null ? null : ((Number) body.get("recordId")).longValue());
         return Result.ok();

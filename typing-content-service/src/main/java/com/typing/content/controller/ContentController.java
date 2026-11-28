@@ -1,6 +1,7 @@
 package com.typing.content.controller;
 
 import com.typing.common.Result;
+import com.typing.content.entity.ChineseText;
 import com.typing.content.entity.CodeSnippet;
 import com.typing.content.entity.WordItem;
 import com.typing.content.service.ContentService;
@@ -119,5 +120,70 @@ public class ContentController {
             @RequestParam String book,
             @RequestParam(defaultValue = "10") int count) {
         return Result.ok(contentService.randomWords(book, count));
+    }
+
+    /* ==================== 中文练习文本 ==================== */
+
+    /** 中文题库元信息：分类、难度、数量 */
+    @GetMapping("/chinese/meta")
+    public Result<Map<String, Object>> chineseMeta() {
+        return Result.ok(contentService.chineseMeta());
+    }
+
+    /** 中文文本列表 */
+    @GetMapping("/chinese")
+    public Result<Map<String, Object>> listChineseTexts(
+            @RequestParam String category,
+            @RequestParam(defaultValue = "0") int difficulty,
+            @RequestParam(required = false) String keyword,
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "50") int size) {
+        var result = contentService.listChineseTexts(category, difficulty, keyword, page, size);
+        return Result.ok(Map.of(
+                "list", result.getContent(),
+                "total", result.getTotalElements()));
+    }
+
+    /** 中文文本详情 */
+    @GetMapping("/chinese/{id}")
+    public Result<ChineseText> getChineseText(@PathVariable Long id) {
+        return Result.ok(contentService.getChineseText(id));
+    }
+
+    /** 随机抽取一篇中文文本 */
+    @GetMapping("/chinese/random")
+    public Result<ChineseText> randomChineseText(@RequestParam String category) {
+        return Result.ok(contentService.randomChineseText(category));
+    }
+
+    /* ==================== 常用汉字 ==================== */
+
+    /** 常用字库元信息：单元、难度、各单元数量 */
+    @GetMapping("/chars/meta")
+    public Result<Map<String, Object>> commonCharMeta() {
+        return Result.ok(contentService.commonCharMeta());
+    }
+
+    /** 常用字列表（按字频排序） */
+    @GetMapping("/chars")
+    public Result<Map<String, Object>> listCommonChars(
+            @RequestParam(defaultValue = "0") int unit,
+            @RequestParam(defaultValue = "0") int difficulty,
+            @RequestParam(required = false) String keyword,
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "50") int size) {
+        var result = contentService.listCommonChars(unit, difficulty, keyword, page, size);
+        return Result.ok(Map.of(
+                "list", result.getContent(),
+                "total", result.getTotalElements()));
+    }
+
+    /** 随机抽取 N 个常用字 */
+    @GetMapping("/chars/random")
+    public Result<List<com.typing.content.entity.CommonChar>> randomCommonChars(
+            @RequestParam(defaultValue = "0") int unit,
+            @RequestParam(defaultValue = "0") int difficulty,
+            @RequestParam(defaultValue = "25") int count) {
+        return Result.ok(contentService.randomCommonChars(unit, difficulty, count));
     }
 }

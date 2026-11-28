@@ -1,290 +1,290 @@
 [
- {
-  "title": "第一个 Python 程序",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "Python 用缩进表示代码块，print() 是最常用的输出函数。",
-  "keyPoints": "print()|缩进即语法|# 注释",
-  "code": "# 第一个 Python 程序\nprint(\"Hello, World!\")\n\nname = \"typing-app\"\nprint(\"欢迎使用\", name)"
- },
- {
-  "title": "变量与数据类型",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "Python 变量无需声明类型，动态类型让代码更简洁。",
-  "keyPoints": "动态类型|int str float bool list dict|type() 查看类型",
-  "code": "age = 20\nheight = 1.75\nname = \"小明\"\nis_student = True\n\nprint(type(age))\nprint(f\"{name} 今年 {age} 岁\")\nprint(\"姓名: %s, 身高: %.2f\" % (name, height))"
- },
- {
-  "title": "if-elif-else 分支",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "Python 用 elif 表示 else if，条件后必须加冒号。",
-  "keyPoints": "if elif else|冒号|缩进",
-  "code": "score = 85\n\nif score >= 90:\n    level = \"优秀\"\nelif score >= 60:\n    level = \"及格\"\nelse:\n    level = \"不及格\"\n\nprint(f\"成绩 {score} 分，等级: {level}\")"
- },
- {
-  "title": "for 循环遍历",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "for-in 直接遍历可迭代对象，range() 生成数字序列。",
-  "keyPoints": "for in|range()|enumerate()",
-  "code": "for i in range(1, 6):\n    print(f\"第 {i} 次循环\")\n\nfruits = [\"苹果\", \"香蕉\", \"橙子\"]\nfor index, fruit in enumerate(fruits):\n    print(index, fruit)"
- },
- {
-  "title": "while 循环与 break",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "while 适合次数不确定的循环，break 立即跳出，continue 跳过本次。",
-  "keyPoints": "while|break|continue",
-  "code": "count = 0\nwhile True:\n    count += 1\n    if count == 3:\n        continue\n    if count > 5:\n        break\n    print(\"count =\", count)"
- },
- {
-  "title": "列表切片操作",
-  "category": "basic",
-  "difficulty": 2,
-  "description": "切片语法 [start:end:step] 是 Python 的精髓，支持负索引。",
-  "keyPoints": "切片|负索引|步长",
-  "code": "numbers = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n\nprint(numbers[2:5])\nprint(numbers[:3])\nprint(numbers[-3:])\nprint(numbers[::2])\nprint(numbers[::-1])"
- },
- {
-  "title": "函数定义与默认参数",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "def 定义函数，默认参数让调用更灵活，*args 收集多余位置参数。",
-  "keyPoints": "def|默认参数|*args|return",
-  "code": "def greet(name, greeting=\"你好\"):\n    return f\"{greeting}, {name}!\"\n\ndef total(*args):\n    return sum(args)\n\nprint(greet(\"小明\"))\nprint(greet(\"小红\", greeting=\"嗨\"))\nprint(total(1, 2, 3, 4))"
- },
- {
-  "title": "推导式：列表与字典",
-  "category": "basic",
-  "difficulty": 2,
-  "description": "推导式用一行生成集合，比普通循环更简洁高效。",
-  "keyPoints": "列表推导式|字典推导式|条件筛选",
-  "code": "squares = [x * x for x in range(1, 6)]\nprint(squares)\n\nevens = [x for x in range(10) if x % 2 == 0]\nprint(evens)\n\nword_lengths = {word: len(word) for word in [\"java\", \"python\", \"go\"]}\nprint(word_lengths)"
- },
- {
-  "title": "类与对象基础",
-  "category": "oop",
-  "difficulty": 1,
-  "description": "class 定义类，__init__ 是构造器，self 指向实例本身。",
-  "keyPoints": "class|__init__|self|实例化",
-  "code": "class Animal:\n    def __init__(self, name):\n        self.name = name\n\n    def speak(self):\n        print(f\"{self.name} makes a sound\")\n\ncat = Animal(\"小猫\")\ncat.speak()"
- },
- {
-  "title": "继承与方法重写",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "子类继承父类并用 super() 调用父类方法，重写改变行为。",
-  "keyPoints": "继承|super()|方法重写|isinstance",
-  "code": "class Dog(Animal):\n    def __init__(self, name):\n        super().__init__(name)\n\n    def speak(self):\n        print(f\"{self.name} says: 汪汪汪\")\n\ndog = Dog(\"旺财\")\ndog.speak()\nprint(isinstance(dog, Animal))"
- },
- {
-  "title": "魔术方法 __str__ 与 __repr__",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "魔术方法让对象支持 print()、len()、比较等内置行为。",
-  "keyPoints": "__str__|__repr__|__len__|运算符重载",
-  "code": "class Point:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n\n    def __str__(self):\n        return f\"Point({self.x}, {self.y})\"\n\n    def __add__(self, other):\n        return Point(self.x + other.x, self.y + other.y)\n\np = Point(1, 2) + Point(3, 4)\nprint(p)"
- },
- {
-  "title": "属性装饰器 @property",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "@property 把方法变成属性访问，@setter 控制赋值校验。",
-  "keyPoints": "@property|@setter|封装",
-  "code": "class Circle:\n    def __init__(self, radius):\n        self._radius = radius\n\n    @property\n    def radius(self):\n        return self._radius\n\n    @radius.setter\n    def radius(self, value):\n        if value < 0:\n            raise ValueError(\"半径不能为负\")\n        self._radius = value\n\n    @property\n    def area(self):\n        return 3.14159 * self._radius ** 2"
- },
- {
-  "title": "类属性与静态方法",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "类属性被所有实例共享，@staticmethod 不依赖实例状态。",
-  "keyPoints": "类属性|@staticmethod|@classmethod",
-  "code": "class Counter:\n    count = 0\n\n    def __init__(self):\n        Counter.count += 1\n\n    @staticmethod\n    def description():\n        return \"这是一个计数器类\"\n\n    @classmethod\n    def create(cls):\n        return cls()\n\nc1 = Counter()\nc2 = Counter()\nprint(Counter.count)\nprint(Counter.description())"
- },
- {
-  "title": "鸭子类型与多态",
-  "category": "oop",
-  "difficulty": 3,
-  "description": "Python 不关心对象类型，只关心有没有对应方法，这就是鸭子类型。",
-  "keyPoints": "鸭子类型|多态|协议",
-  "code": "class Car:\n    def run(self):\n        print(\"汽车行驶中\")\n\nclass Boat:\n    def run(self):\n        print(\"船航行中\")\n\ndef start(vehicle):\n    vehicle.run()\n\nstart(Car())\nstart(Boat())"
- },
- {
-  "title": "抽象基类 ABC",
-  "category": "oop",
-  "difficulty": 3,
-  "description": "abc 模块定义接口规范，子类必须实现所有抽象方法。",
-  "keyPoints": "ABC|abstractmethod|强制实现",
-  "code": "from abc import ABC, abstractmethod\n\nclass Shape(ABC):\n    @abstractmethod\n    def area(self):\n        pass\n\nclass Rectangle(Shape):\n    def __init__(self, w, h):\n        self.w = w\n        self.h = h\n\n    def area(self):\n        return self.w * self.h\n\nprint(Rectangle(3, 4).area())"
- },
- {
-  "title": "数据类 dataclass",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "@dataclass 自动生成 __init__、__repr__、__eq__，专为数据载体设计。",
-  "keyPoints": "@dataclass|类型注解|field 默认值",
-  "code": "from dataclasses import dataclass, field\n\n@dataclass\nclass Student:\n    name: str\n    age: int\n    scores: list = field(default_factory=list)\n\n    def average(self):\n        return sum(self.scores) / len(self.scores)\n\ns = Student(\"小明\", 20, [90, 85, 92])\nprint(s)\nprint(s.average())"
- },
- {
-  "title": "列表常用操作",
-  "category": "collection",
-  "difficulty": 1,
-  "description": "append 追加、insert 插入、sort 排序、切片删除，注意深浅拷贝。",
-  "keyPoints": "append|sort|切片|copy 模块",
-  "code": "fruits = [\"苹果\", \"香蕉\"]\nfruits.append(\"橙子\")\nfruits.insert(1, \"葡萄\")\nfruits.sort()\n\nprint(fruits)\nprint(fruits[1:3])\nprint(len(fruits))\n\nimport copy\ndeep = copy.deepcopy(fruits)"
- },
- {
-  "title": "字典操作与遍历",
-  "category": "collection",
-  "difficulty": 1,
-  "description": "字典是键值对容器，items() 同时遍历键和值，get() 安全取值。",
-  "keyPoints": "dict|items()|get()|setdefault",
-  "code": "scores = {\"语文\": 90, \"数学\": 85, \"英语\": 78}\n\nfor subject, score in scores.items():\n    print(f\"{subject}: {score}\")\n\nprint(scores.get(\"体育\", 0))\n\nscores.setdefault(\"体育\", 88)\nprint(scores[\"体育\"])"
- },
- {
-  "title": "集合运算",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "set 支持交集、并集、差集运算，自动去重，成员判断 O(1)。",
-  "keyPoints": "set|交集并集差集|去重",
-  "code": "a = {1, 2, 3, 4}\nb = {3, 4, 5, 6}\n\nprint(\"交集:\", a & b)\nprint(\"并集:\", a | b)\nprint(\"差集:\", a - b)\n\nnums = [1, 1, 2, 3, 3]\nprint(\"去重:\", set(nums))"
- },
- {
-  "title": "元组解包与交换变量",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "元组不可变，解包让多返回值、变量交换一行搞定。",
-  "keyPoints": "元组|解包|交换变量|* 收集",
-  "code": "point = (3, 4)\nx, y = point\nprint(x, y)\n\na, b = 1, 2\na, b = b, a\nprint(a, b)\n\nfirst, *rest = [1, 2, 3, 4]\nprint(first, rest)"
- },
- {
-  "title": "字典推导式与计数",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "Counter 一行统计频率，推导式转换数据结构。",
-  "keyPoints": "collections.Counter|most_common|推导式",
-  "code": "from collections import Counter\n\nwords = [\"java\", \"python\", \"java\", \"go\", \"java\"]\ncounter = Counter(words)\nprint(counter)\nprint(counter.most_common(2))\n\nsquared = {k: v ** 2 for k, v in {\"a\": 1, \"b\": 2}.items()}\nprint(squared)"
- },
- {
-  "title": "sorted 与 lambda 排序",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "sorted 返回新列表，key 指定排序依据，reverse 降序。",
-  "keyPoints": "sorted|key lambda|reverse|itemgetter",
-  "code": "students = [\n    {\"name\": \"小明\", \"score\": 85},\n    {\"name\": \"小红\", \"score\": 92},\n    {\"name\": \"小刚\", \"score\": 78},\n]\n\nby_score = sorted(students, key=lambda s: s[\"score\"], reverse=True)\nfor s in by_score:\n    print(s[\"name\"], s[\"score\"])"
- },
- {
-  "title": "zip 与 enumerate",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "zip 并行遍历多个序列，enumerate 带索引遍历。",
-  "keyPoints": "zip|enumerate|解包遍历",
-  "code": "names = [\"Java\", \"Python\", \"Go\"]\nyears = [1995, 1991, 2009]\n\nfor name, year in zip(names, years):\n    print(f\"{name} 诞生于 {year}\")\n\nfor index, name in enumerate(names, start=1):\n    print(f\"排名 {index}: {name}\")"
- },
- {
-  "title": "双端队列 deque",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "deque 两端增删都是 O(1)，可做队列和栈。",
-  "keyPoints": "collections.deque|appendleft|popleft",
-  "code": "from collections import deque\n\nqueue = deque([\"一号\", \"二号\"])\nqueue.append(\"三号\")\nqueue.appendleft(\"VIP\")\n\nprint(queue.popleft())\nprint(queue.pop())\nprint(queue)"
- },
- {
-  "title": "文件读写基础",
-  "category": "file_io",
-  "difficulty": 2,
-  "description": "with 语句自动关闭文件，encoding 指定编码避免乱码。",
-  "keyPoints": "open|with|read write|encoding",
-  "code": "with open(\"notes.txt\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"第一行笔记\\n\")\n    f.write(\"第二行笔记\\n\")\n\nwith open(\"notes.txt\", \"r\", encoding=\"utf-8\") as f:\n    for line in f:\n        print(line.strip())"
- },
- {
-  "title": "异常处理 try-except",
-  "category": "file_io",
-  "difficulty": 1,
-  "description": "try 捕获异常，except 指定类型，finally 兜底清理，else 无异常时执行。",
-  "keyPoints": "try except else finally|as e|异常类型",
-  "code": "try:\n    result = 10 / int(input(\"请输入除数: \"))\nexcept ValueError:\n    print(\"输入不是数字\")\nexcept ZeroDivisionError:\n    print(\"除数不能为 0\")\nelse:\n    print(f\"结果是 {result}\")\nfinally:\n    print(\"计算结束\")"
- },
- {
-  "title": "JSON 序列化与反序列化",
-  "category": "file_io",
-  "difficulty": 2,
-  "description": "json 模块在 Python 对象与 JSON 文本间转换，ensure_ascii 保留中文。",
-  "keyPoints": "json.dump|json.load|ensure_ascii|indent",
-  "code": "import json\n\ndata = {\"name\": \"小明\", \"skills\": [\"Java\", \"Python\"]}\n\nwith open(\"profile.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump(data, f, ensure_ascii=False, indent=2)\n\nwith open(\"profile.json\", \"r\", encoding=\"utf-8\") as f:\n    loaded = json.load(f)\nprint(loaded[\"name\"])"
- },
- {
-  "title": "自定义异常",
-  "category": "file_io",
-  "difficulty": 2,
-  "description": "继承 Exception 定义业务异常，raise 主动抛出。",
-  "keyPoints": "class Exception|raise|异常链",
-  "code": "class AgeError(Exception):\n    def __init__(self, age, message=\"年龄必须在 0-150 之间\"):\n        self.age = age\n        super().__init__(message)\n\ndef check_age(age):\n    if not 0 <= age <= 150:\n        raise AgeError(age)\n    return age\n\ntry:\n    check_age(200)\nexcept AgeError as e:\n    print(f\"错误: {e}, 输入: {e.age}\")"
- },
- {
-  "title": "路径操作 pathlib",
-  "category": "file_io",
-  "difficulty": 2,
-  "description": "pathlib 用面向对象方式操作路径，跨平台更安全。",
-  "keyPoints": "Path|exists|mkdir|glob|read_text",
-  "code": "from pathlib import Path\n\nbase = Path(\"./data\")\nbase.mkdir(exist_ok=True)\n\nconfig = base / \"config.txt\"\nconfig.write_text(\"debug=true\", encoding=\"utf-8\")\n\nprint(config.exists())\nprint(config.read_text(encoding=\"utf-8\"))\nfor txt in base.glob(\"*.txt\"):\n    print(txt.name)"
- },
- {
-  "title": "csv 文件处理",
-  "category": "file_io",
-  "difficulty": 2,
-  "description": "csv 模块读写表格数据，DictReader 让每行变成字典。",
-  "keyPoints": "csv.writer|DictReader|newline",
-  "code": "import csv\n\nrows = [\n    {\"name\": \"Java\", \"year\": 1995},\n    {\"name\": \"Python\", \"year\": 1991},\n]\n\nwith open(\"langs.csv\", \"w\", newline=\"\", encoding=\"utf-8\") as f:\n    writer = csv.DictWriter(f, fieldnames=[\"name\", \"year\"])\n    writer.writeheader()\n    writer.writerows(rows)"
- },
- {
-  "title": "上下文管理器",
-  "category": "file_io",
-  "difficulty": 3,
-  "description": "__enter__ 和 __exit__ 让自定义类支持 with 语句，资源管理利器。",
-  "keyPoints": "__enter__|__exit__|with|contextmanager",
-  "code": "class Timer:\n    def __enter__(self):\n        import time\n        self.start = time.time()\n        return self\n\n    def __exit__(self, exc_type, exc_val, exc_tb):\n        import time\n        print(f\"耗时: {time.time() - self.start:.2f} 秒\")\n\nwith Timer():\n    total = sum(range(1000000))\n    print(total)"
- },
- {
-  "title": "生成器 yield",
-  "category": "file_io",
-  "difficulty": 3,
-  "description": "生成器惰性求值，用 yield 逐个产出，内存友好，适合大数据流。",
-  "keyPoints": "yield|生成器表达式|next()|惰性计算",
-  "code": "def fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        yield a\n        a, b = b, a + b\n\nprint(list(fib(10)))\n\ngen = (x * x for x in range(5))\nprint(next(gen))\nprint(next(gen))"
- },
- {
-  "title": "f-string 格式化",
-  "category": "common",
-  "difficulty": 1,
-  "description": "f-string 是 Python 3.6+ 的格式化方案，支持表达式与格式说明符。",
-  "keyPoints": "f-string|格式说明符|:.2f|对齐",
-  "code": "name = \"小明\"\nscore = 92.567\n\nprint(f\"姓名: {name}\")\nprint(f\"成绩: {score:.2f}\")\nprint(f\"成绩: {score:>10.1f}\")\nprint(f\"姓名长度: {len(name)}\")"
- },
- {
-  "title": "函数式编程三件套",
-  "category": "common",
-  "difficulty": 2,
-  "description": "map/filter/reduce 是函数式编程基础，配合 lambda 使用。",
-  "keyPoints": "map|filter|reduce|lambda",
-  "code": "from functools import reduce\n\nnums = [1, 2, 3, 4, 5]\n\ndoubled = list(map(lambda x: x * 2, nums))\nevens = list(filter(lambda x: x % 2 == 0, nums))\ntotal = reduce(lambda a, b: a + b, nums)\n\nprint(doubled)\nprint(evens)\nprint(total)"
- },
- {
-  "title": "解压与合并字典",
-  "category": "common",
-  "difficulty": 2,
-  "description": "** 解包字典，| 运算符合并字典（3.9+），非常实用。",
-  "keyPoints": "** 解包|字典合并|默认参数",
-  "code": "default = {\"host\": \"localhost\", \"port\": 8080}\ncustom = {\"port\": 9090}\n\nconfig = default | custom\nprint(config)\n\ndef connect(**options):\n    print(options)\n\nconnect(**config, timeout=30)"
- },
- {
-  "title": "正则表达式入门",
-  "category": "common",
-  "difficulty": 2,
-  "description": "re 模块匹配文本模式，findall 找全部，sub 替换。",
-  "keyPoints": "re.findall|re.sub|re.match|分组",
-  "code": "import re\n\ntext = \"联系: 138-1234-5678, 备用: 159-8765-4321\"\n\nphones = re.findall(r\"\\d{3}-\\d{4}-\\d{4}\", text)\nprint(phones)\n\nmasked = re.sub(r\"(\\d{3})-\\d{4}-(\\d{4})\", r\"\\1-****-\\2\", text)\nprint(masked)"
- }
+  {
+    "title": "第一个 Python 程序",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "Python 用缩进表示代码块，print() 是最常用的输出函数。",
+    "keyPoints": "print()|缩进即语法|# 注释",
+    "code": "# 第一个 Python 程序\nprint(\"Hello, World!\")\n\nname = \"typing-app\"\n# print 可以同时输出多个内容，用逗号分隔\nprint(\"欢迎使用\", name)"
+  },
+  {
+    "title": "变量与数据类型",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "Python 变量无需声明类型，动态类型让代码更简洁。",
+    "keyPoints": "动态类型|int str float bool list dict|type() 查看类型",
+    "code": "# Python 变量不用声明类型，赋值时自动确定\nage = 20\nheight = 1.75\nname = \"小明\"\nis_student = True\n\n# type 查看变量当前类型\nprint(type(age))\n# f-string 用花括号把变量嵌进文字，简洁直观\nprint(f\"{name} 今年 {age} 岁\")\n# 百分号格式是老写法，%s 占位文字，%f 占位小数\nprint(\"姓名: %s, 身高: %.2f\" % (name, height))"
+  },
+  {
+    "title": "if-elif-else 分支",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "Python 用 elif 表示 else if，条件后必须加冒号。",
+    "keyPoints": "if elif else|冒号|缩进",
+    "code": "score = 85\n\n# 条件成立才执行下面缩进的代码，注意行尾冒号\nif score >= 90:\n    level = \"优秀\"\n# 上一个不成立时继续判断这个条件\nelif score >= 60:\n    level = \"及格\"\n# 所有条件都不成立时走这里\nelse:\n    level = \"不及格\"\n\nprint(f\"成绩 {score} 分，等级: {level}\")"
+  },
+  {
+    "title": "for 循环遍历",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "for-in 直接遍历可迭代对象，range() 生成数字序列。",
+    "keyPoints": "for in|range()|enumerate()",
+    "code": "# range 生成一到五的整数序列，不含右边端点\nfor i in range(1, 6):\n    print(f\"第 {i} 次循环\")\n\nfruits = [\"苹果\", \"香蕉\", \"橙子\"]\n# enumerate 同时给出下标和元素，从零开始\nfor index, fruit in enumerate(fruits):\n    print(index, fruit)"
+  },
+  {
+    "title": "while 循环与 break",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "while 适合次数不确定的循环，break 立即跳出，continue 跳过本次。",
+    "keyPoints": "while|break|continue",
+    "code": "count = 0\n# 条件写真，循环一直转，靠内部条件跳出\nwhile True:\n    count += 1\n    # 数到三时跳过本次，直接进入下一轮\n    if count == 3:\n        continue\n    # 数过五就立刻跳出循环\n    if count > 5:\n        break\n    print(\"count =\", count)"
+  },
+  {
+    "title": "列表切片操作",
+    "category": "basic",
+    "difficulty": 2,
+    "description": "切片语法 [start:end:step] 是 Python 的精髓，支持负索引。",
+    "keyPoints": "切片|负索引|步长",
+    "code": "numbers = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n\n# 切片取左闭右开区间，得到第二到第五个元素\nprint(numbers[2:5])\n# 省略起点表示从头开始\nprint(numbers[:3])\n# 负数下标从末尾倒数，取最后三个\nprint(numbers[-3:])\n# 步长为二，隔一个取一个\nprint(numbers[::2])\n# 步长为负，整个倒过来\nprint(numbers[::-1])"
+  },
+  {
+    "title": "函数定义与默认参数",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "def 定义函数，默认参数让调用更灵活，*args 收集多余位置参数。",
+    "keyPoints": "def|默认参数|*args|return",
+    "code": "# 定义问候函数，greeting 有默认值，调用时可以不传\ndef greet(name, greeting=\"你好\"):\n    return f\"{greeting}, {name}!\"\n\n# 星号把多余的位置参数收集成元组\ndef total(*args):\n    return sum(args)\n\nprint(greet(\"小明\"))\nprint(greet(\"小红\", greeting=\"嗨\"))\nprint(total(1, 2, 3, 4))"
+  },
+  {
+    "title": "推导式：列表与字典",
+    "category": "basic",
+    "difficulty": 2,
+    "description": "推导式用一行生成集合，比普通循环更简洁高效。",
+    "keyPoints": "列表推导式|字典推导式|条件筛选",
+    "code": "# 一行生成平方列表：对每个元素算平方\nsquares = [x * x for x in range(1, 6)]\nprint(squares)\n\n# 推导式也能带条件，只留下偶数\nevens = [x for x in range(10) if x % 2 == 0]\nprint(evens)\n\n# 字典推导式：键是单词，值是长度\nword_lengths = {word: len(word) for word in [\"java\", \"python\", \"go\"]}\nprint(word_lengths)"
+  },
+  {
+    "title": "类与对象基础",
+    "category": "oop",
+    "difficulty": 1,
+    "description": "class 定义类，__init__ 是构造器，self 指向实例本身。",
+    "keyPoints": "class|__init__|self|实例化",
+    "code": "class Animal:\n    # 构造器：创建对象时自动执行，把名字存到实例上\n    def __init__(self, name):\n        self.name = name\n\n    # 实例方法必须带第一个参数，指代调用它的那个对象\n    def speak(self):\n        print(f\"{self.name} makes a sound\")\n\n# 创建一只小猫，cat 就是实例\ncat = Animal(\"小猫\")\ncat.speak()"
+  },
+  {
+    "title": "继承与方法重写",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "子类继承父类并用 super() 调用父类方法，重写改变行为。",
+    "keyPoints": "继承|super()|方法重写|isinstance",
+    "code": "# 括号里写父类，Dog 就继承 Animal 的成员\nclass Dog(Animal):\n    def __init__(self, name):\n        # 先调父类构造器完成初始化，再做自己的事\n        super().__init__(name)\n\n    # 重写说话方法：内容换成狗叫声\n    def speak(self):\n        print(f\"{self.name} says: 汪汪汪\")\n\ndog = Dog(\"旺财\")\ndog.speak()\n# isinstance 判断对象是不是某个类的实例\nprint(isinstance(dog, Animal))"
+  },
+  {
+    "title": "魔术方法 __str__ 与 __repr__",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "魔术方法让对象支持 print()、len()、比较等内置行为。",
+    "keyPoints": "__str__|__repr__|__len__|运算符重载",
+    "code": "class Point:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n\n    # 打印对象时自动调用，返回给人看的文字\n    def __str__(self):\n        return f\"Point({self.x}, {self.y})\"\n\n    # 加号运算符重载：两个点相加得到新点\n    def __add__(self, other):\n        return Point(self.x + other.x, self.y + other.y)\n\n# 两个点相加，结果直接打印\np = Point(1, 2) + Point(3, 4)\nprint(p)"
+  },
+  {
+    "title": "属性装饰器 @property",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "@property 把方法变成属性访问，@setter 控制赋值校验。",
+    "keyPoints": "@property|@setter|封装",
+    "code": "class Circle:\n    def __init__(self, radius):\n        # 单个下划线表示内部属性，建议从外部只读\n        self._radius = radius\n\n    # 装饰器把方法变成属性：像读字段一样读半径\n    @property\n    def radius(self):\n        return self._radius\n\n    # 对应的赋值方法，可以在这里做校验\n    @radius.setter\n    def radius(self, value):\n        if value < 0:\n            raise ValueError(\"半径不能为负\")\n        self._radius = value\n\n    # 面积也能像属性一样直接读出来\n    @property\n    def area(self):\n        return 3.14159 * self._radius ** 2"
+  },
+  {
+    "title": "类属性与静态方法",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "类属性被所有实例共享，@staticmethod 不依赖实例状态。",
+    "keyPoints": "类属性|@staticmethod|@classmethod",
+    "code": "class Counter:\n    # 类属性属于类本身，所有实例共享同一份\n    count = 0\n\n    def __init__(self):\n        # 每创建一个实例，计数加一\n        Counter.count += 1\n\n    # 静态方法不接收实例，和普通函数差不多\n    @staticmethod\n    def description():\n        return \"这是一个计数器类\"\n\n    # 类方法的第一个参数是类本身，常用来自造实例\n    @classmethod\n    def create(cls):\n        return cls()\n\nc1 = Counter()\nc2 = Counter()\nprint(Counter.count)\nprint(Counter.description())"
+  },
+  {
+    "title": "鸭子类型与多态",
+    "category": "oop",
+    "difficulty": 3,
+    "description": "Python 不关心对象类型，只关心有没有对应方法，这就是鸭子类型。",
+    "keyPoints": "鸭子类型|多态|协议",
+    "code": "class Car:\n    def run(self):\n        print(\"汽车行驶中\")\n\nclass Boat:\n    def run(self):\n        print(\"船航行中\")\n\n# 这个函数不关心传入什么类型，只要有 run 方法就能跑\ndef start(vehicle):\n    vehicle.run()\n\n# 汽车和船都能传进去，各自执行自己的 run\nstart(Car())\nstart(Boat())"
+  },
+  {
+    "title": "抽象基类 ABC",
+    "category": "oop",
+    "difficulty": 3,
+    "description": "abc 模块定义接口规范，子类必须实现所有抽象方法。",
+    "keyPoints": "ABC|abstractmethod|强制实现",
+    "code": "from abc import ABC, abstractmethod\n\nclass Shape(ABC):\n    # 抽象方法只声明不实现，子类必须补上\n    @abstractmethod\n    def area(self):\n        pass\n\nclass Rectangle(Shape):\n    def __init__(self, w, h):\n        self.w = w\n        self.h = h\n\n    # 实现面积计算：长乘宽\n    def area(self):\n        return self.w * self.h\n\nprint(Rectangle(3, 4).area())"
+  },
+  {
+    "title": "数据类 dataclass",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "@dataclass 自动生成 __init__、__repr__、__eq__，专为数据载体设计。",
+    "keyPoints": "@dataclass|类型注解|field 默认值",
+    "code": "from dataclasses import dataclass, field\n\n# 装饰器自动生成构造器和打印方法，专放数据\n@dataclass\nclass Student:\n    name: str\n    age: int\n    # field 指定可变默认值的正确写法\n    scores: list = field(default_factory=list)\n\n    def average(self):\n        return sum(self.scores) / len(self.scores)\n\ns = Student(\"小明\", 20, [90, 85, 92])\nprint(s)\nprint(s.average())"
+  },
+  {
+    "title": "列表常用操作",
+    "category": "collection",
+    "difficulty": 1,
+    "description": "append 追加、insert 插入、sort 排序、切片删除，注意深浅拷贝。",
+    "keyPoints": "append|sort|切片|copy 模块",
+    "code": "fruits = [\"苹果\", \"香蕉\"]\n# append 在末尾追加一个元素\nfruits.append(\"橙子\")\n# insert 在指定下标位置插入\nfruits.insert(1, \"葡萄\")\n# sort 原地排序，直接改变列表\nfruits.sort()\n\nprint(fruits)\n# 切片取一段\nprint(fruits[1:3])\n# len 返回元素个数\nprint(len(fruits))\n\n# 深拷贝得到独立副本，改副本不影响原件\nimport copy\ndeep = copy.deepcopy(fruits)"
+  },
+  {
+    "title": "字典操作与遍历",
+    "category": "collection",
+    "difficulty": 1,
+    "description": "字典是键值对容器，items() 同时遍历键和值，get() 安全取值。",
+    "keyPoints": "dict|items()|get()|setdefault",
+    "code": "scores = {\"语文\": 90, \"数学\": 85, \"英语\": 78}\n\n# items 同时遍历键和值\nfor subject, score in scores.items():\n    print(f\"{subject}: {score}\")\n\n# get 取不到时返回默认值，不会报错\nprint(scores.get(\"体育\", 0))\n\n# setdefault 没有这个键才写入，已存在则不动\nscores.setdefault(\"体育\", 88)\nprint(scores[\"体育\"])"
+  },
+  {
+    "title": "集合运算",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "set 支持交集、并集、差集运算，自动去重，成员判断 O(1)。",
+    "keyPoints": "set|交集并集差集|去重",
+    "code": "a = {1, 2, 3, 4}\nb = {3, 4, 5, 6}\n\n# 和号取交集：两边都有的元素\nprint(\"交集:\", a & b)\n# 竖线取并集：合并所有元素并去重\nprint(\"并集:\", a | b)\n# 减号取差集：在前者不在后者的元素\nprint(\"差集:\", a - b)\n\n# 集合自动去重，重复元素只留一个\nnums = [1, 1, 2, 3, 3]\nprint(\"去重:\", set(nums))"
+  },
+  {
+    "title": "元组解包与交换变量",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "元组不可变，解包让多返回值、变量交换一行搞定。",
+    "keyPoints": "元组|解包|交换变量|* 收集",
+    "code": "point = (3, 4)\n# 解包：按顺序把元组元素分给多个变量\nx, y = point\nprint(x, y)\n\n# Python 特色：一行交换两个变量的值\na, b = 1, 2\na, b = b, a\nprint(a, b)\n\n# 星号把剩下的元素收集成一个列表\nfirst, *rest = [1, 2, 3, 4]\nprint(first, rest)"
+  },
+  {
+    "title": "字典推导式与计数",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "Counter 一行统计频率，推导式转换数据结构。",
+    "keyPoints": "collections.Counter|most_common|推导式",
+    "code": "from collections import Counter\n\nwords = [\"java\", \"python\", \"java\", \"go\", \"java\"]\n# Counter 自动统计每个元素出现次数\ncounter = Counter(words)\nprint(counter)\n# most_common 取出现最多的前几名\nprint(counter.most_common(2))\n\n# 推导式把字典的值逐个平方，生成新字典\nsquared = {k: v ** 2 for k, v in {\"a\": 1, \"b\": 2}.items()}\nprint(squared)"
+  },
+  {
+    "title": "sorted 与 lambda 排序",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "sorted 返回新列表，key 指定排序依据，reverse 降序。",
+    "keyPoints": "sorted|key lambda|reverse|itemgetter",
+    "code": "students = [\n    {\"name\": \"小明\", \"score\": 85},\n    {\"name\": \"小红\", \"score\": 92},\n    {\"name\": \"小刚\", \"score\": 78},\n]\n\n# key 指定排序依据，这里按分数；reverse 反转为降序\nby_score = sorted(students, key=lambda s: s[\"score\"], reverse=True)\n# sorted 返回新列表，原列表不变\nfor s in by_score:\n    print(s[\"name\"], s[\"score\"])"
+  },
+  {
+    "title": "zip 与 enumerate",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "zip 并行遍历多个序列，enumerate 带索引遍历。",
+    "keyPoints": "zip|enumerate|解包遍历",
+    "code": "names = [\"Java\", \"Python\", \"Go\"]\nyears = [1995, 1991, 2009]\n\n# zip 把多个序列配对遍历，短的先耗尽\nfor name, year in zip(names, years):\n    print(f\"{name} 诞生于 {year}\")\n\n# start 指定起始序号，不从零开始\nfor index, name in enumerate(names, start=1):\n    print(f\"排名 {index}: {name}\")"
+  },
+  {
+    "title": "双端队列 deque",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "deque 两端增删都是 O(1)，可做队列和栈。",
+    "keyPoints": "collections.deque|appendleft|popleft",
+    "code": "from collections import deque\n\n# deque 两端都能快速增删\nqueue = deque([\"一号\", \"二号\"])\n# append 从右端追加\nqueue.append(\"三号\")\n# appendleft 从左端追加\nqueue.appendleft(\"VIP\")\n\n# popleft 从左端取出，符合先进先出\nprint(queue.popleft())\n# pop 从右端取出，当作栈用\nprint(queue.pop())\nprint(queue)"
+  },
+  {
+    "title": "文件读写基础",
+    "category": "file_io",
+    "difficulty": 2,
+    "description": "with 语句自动关闭文件，encoding 指定编码避免乱码。",
+    "keyPoints": "open|with|read write|encoding",
+    "code": "# 这样打开文件，语句结束会自动关闭，不怕忘记\nwith open(\"notes.txt\", \"w\", encoding=\"utf-8\") as f:\n    # 写入两行笔记，换行符手动加\n    f.write(\"第一行笔记\n\")\n    f.write(\"第二行笔记\n\")\n\n# 重新打开文件，逐行读取\nwith open(\"notes.txt\", \"r\", encoding=\"utf-8\") as f:\n    for line in f:\n        # strip 去掉行尾换行符\n        print(line.strip())"
+  },
+  {
+    "title": "异常处理 try-except",
+    "category": "file_io",
+    "difficulty": 1,
+    "description": "try 捕获异常，except 指定类型，finally 兜底清理，else 无异常时执行。",
+    "keyPoints": "try except else finally|as e|异常类型",
+    "code": "# 把可能出错的代码放进来看\ntry:\n    result = 10 / int(input(\"请输入除数: \"))\n# 输入不是数字时走这里\nexcept ValueError:\n    print(\"输入不是数字\")\n# 除数为零时走这里\nexcept ZeroDivisionError:\n    print(\"除数不能为 0\")\n# 没出错时执行最后一个分支\nelse:\n    print(f\"结果是 {result}\")\n# 收尾块：无论如何都会执行\nfinally:\n    print(\"计算结束\")"
+  },
+  {
+    "title": "JSON 序列化与反序列化",
+    "category": "file_io",
+    "difficulty": 2,
+    "description": "json 模块在 Python 对象与 JSON 文本间转换，ensure_ascii 保留中文。",
+    "keyPoints": "json.dump|json.load|ensure_ascii|indent",
+    "code": "import json\n\ndata = {\"name\": \"小明\", \"skills\": [\"Java\", \"Python\"]}\n\n# ensure_ascii 关掉才能正常显示中文，indent 美化缩进\nwith open(\"profile.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump(data, f, ensure_ascii=False, indent=2)\n\n# load 把文件内容读回成 Python 对象\nwith open(\"profile.json\", \"r\", encoding=\"utf-8\") as f:\n    loaded = json.load(f)\nprint(loaded[\"name\"])"
+  },
+  {
+    "title": "自定义异常",
+    "category": "file_io",
+    "difficulty": 2,
+    "description": "继承 Exception 定义业务异常，raise 主动抛出。",
+    "keyPoints": "class Exception|raise|异常链",
+    "code": "# 继承 Exception 定义自己的异常类型\nclass AgeError(Exception):\n    def __init__(self, age, message=\"年龄必须在 0-150 之间\"):\n        self.age = age\n        # 把消息交给父类统一处理\n        super().__init__(message)\n\n# 年龄超出范围就主动抛出异常\ndef check_age(age):\n    if not 0 <= age <= 150:\n        raise AgeError(age)\n    return age\n\ntry:\n    check_age(200)\n# 捕获的同时把异常对象存进变量，方便取用\nexcept AgeError as e:\n    print(f\"错误: {e}, 输入: {e.age}\")"
+  },
+  {
+    "title": "路径操作 pathlib",
+    "category": "file_io",
+    "difficulty": 2,
+    "description": "pathlib 用面向对象方式操作路径，跨平台更安全。",
+    "keyPoints": "Path|exists|mkdir|glob|read_text",
+    "code": "from pathlib import Path\n\n# Path 用对象方式操作路径，斜杠拼接更直观\nbase = Path(\"./data\")\n# exist_ok 表示目录已存在时不报错\nbase.mkdir(exist_ok=True)\n\n# 斜杠运算符拼接路径，跨平台安全\nconfig = base / \"config.txt\"\n# write_text 一步完成写文件\nconfig.write_text(\"debug=true\", encoding=\"utf-8\")\n\n# exists 判断路径是否存在\nprint(config.exists())\n# read_text 一步读全部内容\nprint(config.read_text(encoding=\"utf-8\"))\n# glob 按通配符找文件\nfor txt in base.glob(\"*.txt\"):\n    print(txt.name)"
+  },
+  {
+    "title": "csv 文件处理",
+    "category": "file_io",
+    "difficulty": 2,
+    "description": "csv 模块读写表格数据，DictReader 让每行变成字典。",
+    "keyPoints": "csv.writer|DictReader|newline",
+    "code": "import csv\n\nrows = [\n    {\"name\": \"Java\", \"year\": 1995},\n    {\"name\": \"Python\", \"year\": 1991},\n]\n\n# newline 留空防止表格行之间出现空行\nwith open(\"langs.csv\", \"w\", newline=\"\", encoding=\"utf-8\") as f:\n    # fieldnames 声明表头顺序\n    writer = csv.DictWriter(f, fieldnames=[\"name\", \"year\"])\n    # 先写表头\n    writer.writeheader()\n    # 再批量写入多行\n    writer.writerows(rows)"
+  },
+  {
+    "title": "上下文管理器",
+    "category": "file_io",
+    "difficulty": 3,
+    "description": "__enter__ 和 __exit__ 让自定义类支持 with 语句，资源管理利器。",
+    "keyPoints": "__enter__|__exit__|with|contextmanager",
+    "code": "class Timer:\n    # 进入语句块时调用，记录开始时间\n    def __enter__(self):\n        import time\n        self.start = time.time()\n        return self\n\n    # 离开语句块时调用，即使出错也会执行\n    def __exit__(self, exc_type, exc_val, exc_tb):\n        import time\n        print(f\"耗时: {time.time() - self.start:.2f} 秒\")\n\n# 离开时自动打印这段代码的耗时\nwith Timer() as t:\n    total = sum(range(1000000))\n    print(total)"
+  },
+  {
+    "title": "生成器 yield",
+    "category": "file_io",
+    "difficulty": 3,
+    "description": "生成器惰性求值，用 yield 逐个产出，内存友好，适合大数据流。",
+    "keyPoints": "yield|生成器表达式|next()|惰性计算",
+    "code": "# 生成器逐个产出值，用一次算一次，省内存\ndef fib(n):\n    a, b = 0, 1\n    # 循环 n 次，每次交出一个数\n    for _ in range(n):\n        yield a\n        a, b = b, a + b\n\n# list 把生成器产出的值收成列表\nprint(list(fib(10)))\n\n# 圆括号写生成器表达式，更省内存\ngen = (x * x for x in range(5))\n# next 逐个取下一个值\nprint(next(gen))\nprint(next(gen))"
+  },
+  {
+    "title": "f-string 格式化",
+    "category": "common",
+    "difficulty": 1,
+    "description": "f-string 是 Python 3.6+ 的格式化方案，支持表达式与格式说明符。",
+    "keyPoints": "f-string|格式说明符|:.2f|对齐",
+    "code": "name = \"小明\"\nscore = 92.567\n\n# 花括号里直接放变量\nprint(f\"姓名: {name}\")\n# 冒号后是格式说明：保留两位小数\nprint(f\"成绩: {score:.2f}\")\n# 大于号表示右对齐，宽度十位\nprint(f\"成绩: {score:>10.1f}\")\n# 花括号里还能写函数调用\nprint(f\"姓名长度: {len(name)}\")"
+  },
+  {
+    "title": "函数式编程三件套",
+    "category": "common",
+    "difficulty": 2,
+    "description": "map/filter/reduce 是函数式编程基础，配合 lambda 使用。",
+    "keyPoints": "map|filter|reduce|lambda",
+    "code": "from functools import reduce\n\nnums = [1, 2, 3, 4, 5]\n\n# map 把每个元素按规则转换成新值\ndoubled = list(map(lambda x: x * 2, nums))\n# filter 按条件筛选，留下满足的\nevens = list(filter(lambda x: x % 2 == 0, nums))\n# reduce 把前两个元素反复合并，最后得到一个值\ntotal = reduce(lambda a, b: a + b, nums)\n\nprint(doubled)\nprint(evens)\nprint(total)"
+  },
+  {
+    "title": "解压与合并字典",
+    "category": "common",
+    "difficulty": 2,
+    "description": "** 解包字典，| 运算符合并字典（3.9+），非常实用。",
+    "keyPoints": "** 解包|字典合并|默认参数",
+    "code": "default = {\"host\": \"localhost\", \"port\": 8080}\ncustom = {\"port\": 9090}\n\n# 竖线合并字典，右边的值覆盖左边\nconfig = default | custom\nprint(config)\n\n# 两个星号把字典打散成关键字参数传进去\ndef connect(**options):\n    print(options)\n\nconnect(**config, timeout=30)"
+  },
+  {
+    "title": "正则表达式入门",
+    "category": "common",
+    "difficulty": 2,
+    "description": "re 模块匹配文本模式，findall 找全部，sub 替换。",
+    "keyPoints": "re.findall|re.sub|re.match|分组",
+    "code": "import re\n\ntext = \"联系: 138-1234-5678, 备用: 159-8765-4321\"\n\n# findall 找出所有匹配的子串，返回列表\nphones = re.findall(r\"\\d{3}-\\d{4}-\\d{4}\", text)\nprint(phones)\n\n# sub 替换匹配部分，括号是分组，序号指代第几组\nmasked = re.sub(r\"(\\d{3})-\\d{4}-(\\d{4})\", r\"\u0001-****-\u0002\", text)\nprint(masked)"
+  }
 ]

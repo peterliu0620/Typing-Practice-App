@@ -37,23 +37,26 @@ public class RankService {
 
     /** 接收练习服务上报的成绩，并检查成就 */
     public void report(Long userId, String username, String type, String subject,
-                       int wpm, double accuracy, Long recordId) {
+                       int wpm, int cpm, double accuracy, Long recordId) {
         RankEntry entry = new RankEntry();
         entry.setUserId(userId);
         entry.setUsername(username != null ? username : "用户" + userId);
         entry.setType(type);
         entry.setSubject(subject);
         entry.setWpm(wpm);
+        entry.setCpm(cpm);
         entry.setAccuracy(accuracy);
         entry.setRecordId(recordId);
         entryRepository.save(entry);
 
         grantAchievement(userId, "first_practice", "初出茅庐", "完成第一次练习");
-        if (wpm >= 60) {
-            grantAchievement(userId, "speed_60", "快如闪电", "速度达到 60 WPM");
+        // 中文类按 CPM 评速度，代码/词汇按 WPM
+        int speed = "chinese".equals(type) || "chinese_char".equals(type) ? cpm : wpm;
+        if (speed >= 60) {
+            grantAchievement(userId, "speed_60", "快如闪电", "速度达到 60");
         }
-        if (wpm >= 80) {
-            grantAchievement(userId, "speed_80", "键盘飞舞", "速度达到 80 WPM");
+        if (speed >= 80) {
+            grantAchievement(userId, "speed_80", "键盘飞舞", "速度达到 80");
         }
         if (accuracy >= 100) {
             grantAchievement(userId, "accuracy_100", "完美主义", "完成一次 100% 正确率练习");
@@ -64,6 +67,14 @@ public class RankService {
                     .anyMatch(e -> e.getUserId().equals(userId) && "word".equals(e.getType()));
             if (hasWord) {
                 grantAchievement(userId, "polyglot", "双语达人", "代码与词汇练习都有涉猎");
+            }
+        }
+        // 三全其美：代码、词汇、中文三类都练过
+        if ("chinese".equals(type)) {
+            boolean hasCode = entryRepository.existsByUserIdAndType(userId, "code");
+            boolean hasWord = entryRepository.existsByUserIdAndType(userId, "word");
+            if (hasCode && hasWord) {
+                grantAchievement(userId, "trilingual", "三全其美", "代码、词汇与中文练习都有涉猎");
             }
         }
     }
@@ -84,7 +95,7 @@ public class RankService {
         int rank = 1;
         for (RankEntry e : entries) {
             result.add(new LeaderboardVO(rank++, e.getUserId(), e.getUsername(),
-                    e.getWpm(), Math.round(e.getAccuracy() * 10) / 10.0,
+                    e.getWpm(), e.getCpm(), Math.round(e.getAccuracy() * 10) / 10.0,
                     e.getType(), e.getSubject(), e.getCreatedAt().toString()));
         }
         return result;

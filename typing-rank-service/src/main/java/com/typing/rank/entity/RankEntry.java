@@ -32,6 +32,10 @@ public class RankEntry {
 
     private int wpm;
 
+    /** CPM（字/分）：中文文章与常用字模式的速度指标，其余类型为 0。
+     *  用包装类型：存量表加列时可空，避免 not null 无默认值导致 DDL 失败 */
+    private Integer cpm;
+
     private double accuracy;
 
     /** 来源成绩记录 ID */

@@ -1,0 +1,2802 @@
+[
+ {
+  "ch": "的",
+  "pinyin": "de",
+  "word": "目的",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 1
+ },
+ {
+  "ch": "一",
+  "pinyin": "yī",
+  "word": "第一",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 2
+ },
+ {
+  "ch": "是",
+  "pinyin": "shì",
+  "word": "但是",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 3
+ },
+ {
+  "ch": "了",
+  "pinyin": "le",
+  "word": "好了",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 4
+ },
+ {
+  "ch": "我",
+  "pinyin": "wǒ",
+  "word": "我们",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 5
+ },
+ {
+  "ch": "不",
+  "pinyin": "bù",
+  "word": "不同",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 6
+ },
+ {
+  "ch": "人",
+  "pinyin": "rén",
+  "word": "人民",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 7
+ },
+ {
+  "ch": "在",
+  "pinyin": "zài",
+  "word": "现在",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 8
+ },
+ {
+  "ch": "他",
+  "pinyin": "tā",
+  "word": "他们",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 9
+ },
+ {
+  "ch": "有",
+  "pinyin": "yǒu",
+  "word": "没有",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 10
+ },
+ {
+  "ch": "这",
+  "pinyin": "zhè",
+  "word": "这个",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 11
+ },
+ {
+  "ch": "个",
+  "pinyin": "gè",
+  "word": "一个",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 12
+ },
+ {
+  "ch": "上",
+  "pinyin": "shàng",
+  "word": "上面",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 13
+ },
+ {
+  "ch": "们",
+  "pinyin": "men",
+  "word": "我们",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 14
+ },
+ {
+  "ch": "来",
+  "pinyin": "lái",
+  "word": "过来",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 15
+ },
+ {
+  "ch": "到",
+  "pinyin": "dào",
+  "word": "到达",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 16
+ },
+ {
+  "ch": "时",
+  "pinyin": "shí",
+  "word": "时间",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 17
+ },
+ {
+  "ch": "大",
+  "pinyin": "dà",
+  "word": "大家",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 18
+ },
+ {
+  "ch": "地",
+  "pinyin": "dì",
+  "word": "地方",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 19
+ },
+ {
+  "ch": "为",
+  "pinyin": "wèi",
+  "word": "因为",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 20
+ },
+ {
+  "ch": "子",
+  "pinyin": "zǐ",
+  "word": "孩子",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 21
+ },
+ {
+  "ch": "中",
+  "pinyin": "zhōng",
+  "word": "中国",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 22
+ },
+ {
+  "ch": "你",
+  "pinyin": "nǐ",
+  "word": "你好",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 23
+ },
+ {
+  "ch": "说",
+  "pinyin": "shuō",
+  "word": "说话",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 24
+ },
+ {
+  "ch": "生",
+  "pinyin": "shēng",
+  "word": "生活",
+  "unit": 1,
+  "difficulty": 1,
+  "sortNo": 25
+ },
+ {
+  "ch": "国",
+  "pinyin": "guó",
+  "word": "国家",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 26
+ },
+ {
+  "ch": "年",
+  "pinyin": "nián",
+  "word": "今年",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 27
+ },
+ {
+  "ch": "着",
+  "pinyin": "zhe",
+  "word": "看着",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 28
+ },
+ {
+  "ch": "就",
+  "pinyin": "jiù",
+  "word": "就是",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 29
+ },
+ {
+  "ch": "那",
+  "pinyin": "nà",
+  "word": "那个",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 30
+ },
+ {
+  "ch": "和",
+  "pinyin": "hé",
+  "word": "和平",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 31
+ },
+ {
+  "ch": "要",
+  "pinyin": "yào",
+  "word": "需要",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 32
+ },
+ {
+  "ch": "她",
+  "pinyin": "tā",
+  "word": "她们",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 33
+ },
+ {
+  "ch": "出",
+  "pinyin": "chū",
+  "word": "出去",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 34
+ },
+ {
+  "ch": "也",
+  "pinyin": "yě",
+  "word": "也是",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 35
+ },
+ {
+  "ch": "得",
+  "pinyin": "de",
+  "word": "觉得",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 36
+ },
+ {
+  "ch": "里",
+  "pinyin": "lǐ",
+  "word": "里面",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 37
+ },
+ {
+  "ch": "后",
+  "pinyin": "hòu",
+  "word": "后面",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 38
+ },
+ {
+  "ch": "自",
+  "pinyin": "zì",
+  "word": "自己",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 39
+ },
+ {
+  "ch": "以",
+  "pinyin": "yǐ",
+  "word": "以后",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 40
+ },
+ {
+  "ch": "会",
+  "pinyin": "huì",
+  "word": "开会",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 41
+ },
+ {
+  "ch": "家",
+  "pinyin": "jiā",
+  "word": "家庭",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 42
+ },
+ {
+  "ch": "可",
+  "pinyin": "kě",
+  "word": "可以",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 43
+ },
+ {
+  "ch": "下",
+  "pinyin": "xià",
+  "word": "下面",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 44
+ },
+ {
+  "ch": "而",
+  "pinyin": "ér",
+  "word": "而且",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 45
+ },
+ {
+  "ch": "过",
+  "pinyin": "guò",
+  "word": "过去",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 46
+ },
+ {
+  "ch": "天",
+  "pinyin": "tiān",
+  "word": "天空",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 47
+ },
+ {
+  "ch": "去",
+  "pinyin": "qù",
+  "word": "去年",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 48
+ },
+ {
+  "ch": "能",
+  "pinyin": "néng",
+  "word": "能力",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 49
+ },
+ {
+  "ch": "对",
+  "pinyin": "duì",
+  "word": "对面",
+  "unit": 2,
+  "difficulty": 1,
+  "sortNo": 50
+ },
+ {
+  "ch": "小",
+  "pinyin": "xiǎo",
+  "word": "小心",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 51
+ },
+ {
+  "ch": "多",
+  "pinyin": "duō",
+  "word": "多少",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 52
+ },
+ {
+  "ch": "然",
+  "pinyin": "rán",
+  "word": "然后",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 53
+ },
+ {
+  "ch": "于",
+  "pinyin": "yú",
+  "word": "对于",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 54
+ },
+ {
+  "ch": "心",
+  "pinyin": "xīn",
+  "word": "心里",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 55
+ },
+ {
+  "ch": "学",
+  "pinyin": "xué",
+  "word": "学习",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 56
+ },
+ {
+  "ch": "么",
+  "pinyin": "me",
+  "word": "什么",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 57
+ },
+ {
+  "ch": "之",
+  "pinyin": "zhī",
+  "word": "之间",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 58
+ },
+ {
+  "ch": "都",
+  "pinyin": "dōu",
+  "word": "都是",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 59
+ },
+ {
+  "ch": "好",
+  "pinyin": "hǎo",
+  "word": "好坏",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 60
+ },
+ {
+  "ch": "看",
+  "pinyin": "kàn",
+  "word": "看见",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 61
+ },
+ {
+  "ch": "起",
+  "pinyin": "qǐ",
+  "word": "起来",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 62
+ },
+ {
+  "ch": "发",
+  "pinyin": "fā",
+  "word": "发现",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 63
+ },
+ {
+  "ch": "当",
+  "pinyin": "dāng",
+  "word": "当时",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 64
+ },
+ {
+  "ch": "没",
+  "pinyin": "méi",
+  "word": "没有",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 65
+ },
+ {
+  "ch": "成",
+  "pinyin": "chéng",
+  "word": "成功",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 66
+ },
+ {
+  "ch": "只",
+  "pinyin": "zhǐ",
+  "word": "只有",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 67
+ },
+ {
+  "ch": "如",
+  "pinyin": "rú",
+  "word": "如果",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 68
+ },
+ {
+  "ch": "事",
+  "pinyin": "shì",
+  "word": "事情",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 69
+ },
+ {
+  "ch": "把",
+  "pinyin": "bǎ",
+  "word": "把握",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 70
+ },
+ {
+  "ch": "还",
+  "pinyin": "hái",
+  "word": "还是",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 71
+ },
+ {
+  "ch": "用",
+  "pinyin": "yòng",
+  "word": "作用",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 72
+ },
+ {
+  "ch": "第",
+  "pinyin": "dì",
+  "word": "第一",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 73
+ },
+ {
+  "ch": "样",
+  "pinyin": "yàng",
+  "word": "一样",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 74
+ },
+ {
+  "ch": "道",
+  "pinyin": "dào",
+  "word": "知道",
+  "unit": 3,
+  "difficulty": 1,
+  "sortNo": 75
+ },
+ {
+  "ch": "想",
+  "pinyin": "xiǎng",
+  "word": "思想",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 76
+ },
+ {
+  "ch": "作",
+  "pinyin": "zuò",
+  "word": "工作",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 77
+ },
+ {
+  "ch": "种",
+  "pinyin": "zhǒng",
+  "word": "种子",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 78
+ },
+ {
+  "ch": "开",
+  "pinyin": "kāi",
+  "word": "开始",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 79
+ },
+ {
+  "ch": "美",
+  "pinyin": "měi",
+  "word": "美丽",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 80
+ },
+ {
+  "ch": "总",
+  "pinyin": "zǒng",
+  "word": "总是",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 81
+ },
+ {
+  "ch": "从",
+  "pinyin": "cóng",
+  "word": "从前",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 82
+ },
+ {
+  "ch": "无",
+  "pinyin": "wú",
+  "word": "无边",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 83
+ },
+ {
+  "ch": "情",
+  "pinyin": "qíng",
+  "word": "情况",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 84
+ },
+ {
+  "ch": "己",
+  "pinyin": "jǐ",
+  "word": "自己",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 85
+ },
+ {
+  "ch": "面",
+  "pinyin": "miàn",
+  "word": "面前",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 86
+ },
+ {
+  "ch": "最",
+  "pinyin": "zuì",
+  "word": "最后",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 87
+ },
+ {
+  "ch": "女",
+  "pinyin": "nǚ",
+  "word": "女孩",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 88
+ },
+ {
+  "ch": "但",
+  "pinyin": "dàn",
+  "word": "但是",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 89
+ },
+ {
+  "ch": "现",
+  "pinyin": "xiàn",
+  "word": "现在",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 90
+ },
+ {
+  "ch": "前",
+  "pinyin": "qián",
+  "word": "前面",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 91
+ },
+ {
+  "ch": "些",
+  "pinyin": "xiē",
+  "word": "一些",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 92
+ },
+ {
+  "ch": "所",
+  "pinyin": "suǒ",
+  "word": "所以",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 93
+ },
+ {
+  "ch": "同",
+  "pinyin": "tóng",
+  "word": "相同",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 94
+ },
+ {
+  "ch": "日",
+  "pinyin": "rì",
+  "word": "日子",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 95
+ },
+ {
+  "ch": "手",
+  "pinyin": "shǒu",
+  "word": "双手",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 96
+ },
+ {
+  "ch": "又",
+  "pinyin": "yòu",
+  "word": "又是",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 97
+ },
+ {
+  "ch": "行",
+  "pinyin": "xíng",
+  "word": "行动",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 98
+ },
+ {
+  "ch": "意",
+  "pinyin": "yì",
+  "word": "意思",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 99
+ },
+ {
+  "ch": "动",
+  "pinyin": "dòng",
+  "word": "动作",
+  "unit": 4,
+  "difficulty": 1,
+  "sortNo": 100
+ },
+ {
+  "ch": "方",
+  "pinyin": "fāng",
+  "word": "方向",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 101
+ },
+ {
+  "ch": "期",
+  "pinyin": "qī",
+  "word": "日期",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 102
+ },
+ {
+  "ch": "它",
+  "pinyin": "tā",
+  "word": "它们",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 103
+ },
+ {
+  "ch": "头",
+  "pinyin": "tóu",
+  "word": "头发",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 104
+ },
+ {
+  "ch": "经",
+  "pinyin": "jīng",
+  "word": "经过",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 105
+ },
+ {
+  "ch": "长",
+  "pinyin": "cháng",
+  "word": "长短",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 106
+ },
+ {
+  "ch": "儿",
+  "pinyin": "ér",
+  "word": "儿子",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 107
+ },
+ {
+  "ch": "回",
+  "pinyin": "huí",
+  "word": "回来",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 108
+ },
+ {
+  "ch": "位",
+  "pinyin": "wèi",
+  "word": "位置",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 109
+ },
+ {
+  "ch": "分",
+  "pinyin": "fēn",
+  "word": "分开",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 110
+ },
+ {
+  "ch": "爱",
+  "pinyin": "ài",
+  "word": "热爱",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 111
+ },
+ {
+  "ch": "老",
+  "pinyin": "lǎo",
+  "word": "老师",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 112
+ },
+ {
+  "ch": "因",
+  "pinyin": "yīn",
+  "word": "原因",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 113
+ },
+ {
+  "ch": "很",
+  "pinyin": "hěn",
+  "word": "很好",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 114
+ },
+ {
+  "ch": "给",
+  "pinyin": "gěi",
+  "word": "送给",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 115
+ },
+ {
+  "ch": "名",
+  "pinyin": "míng",
+  "word": "名字",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 116
+ },
+ {
+  "ch": "法",
+  "pinyin": "fǎ",
+  "word": "办法",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 117
+ },
+ {
+  "ch": "间",
+  "pinyin": "jiān",
+  "word": "中间",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 118
+ },
+ {
+  "ch": "知",
+  "pinyin": "zhī",
+  "word": "知识",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 119
+ },
+ {
+  "ch": "世",
+  "pinyin": "shì",
+  "word": "世界",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 120
+ },
+ {
+  "ch": "什",
+  "pinyin": "shén",
+  "word": "什么",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 121
+ },
+ {
+  "ch": "两",
+  "pinyin": "liǎng",
+  "word": "两个",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 122
+ },
+ {
+  "ch": "次",
+  "pinyin": "cì",
+  "word": "次数",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 123
+ },
+ {
+  "ch": "使",
+  "pinyin": "shǐ",
+  "word": "使用",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 124
+ },
+ {
+  "ch": "身",
+  "pinyin": "shēn",
+  "word": "身体",
+  "unit": 5,
+  "difficulty": 1,
+  "sortNo": 125
+ },
+ {
+  "ch": "者",
+  "pinyin": "zhě",
+  "word": "或者",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 126
+ },
+ {
+  "ch": "被",
+  "pinyin": "bèi",
+  "word": "被动",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 127
+ },
+ {
+  "ch": "高",
+  "pinyin": "gāo",
+  "word": "高兴",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 128
+ },
+ {
+  "ch": "已",
+  "pinyin": "yǐ",
+  "word": "已经",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 129
+ },
+ {
+  "ch": "亲",
+  "pinyin": "qīn",
+  "word": "亲人",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 130
+ },
+ {
+  "ch": "其",
+  "pinyin": "qí",
+  "word": "其中",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 131
+ },
+ {
+  "ch": "进",
+  "pinyin": "jìn",
+  "word": "前进",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 132
+ },
+ {
+  "ch": "话",
+  "pinyin": "huà",
+  "word": "说话",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 133
+ },
+ {
+  "ch": "常",
+  "pinyin": "cháng",
+  "word": "经常",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 134
+ },
+ {
+  "ch": "与",
+  "pinyin": "yǔ",
+  "word": "参与",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 135
+ },
+ {
+  "ch": "活",
+  "pinyin": "huó",
+  "word": "生活",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 136
+ },
+ {
+  "ch": "正",
+  "pinyin": "zhèng",
+  "word": "正在",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 137
+ },
+ {
+  "ch": "感",
+  "pinyin": "gǎn",
+  "word": "感谢",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 138
+ },
+ {
+  "ch": "见",
+  "pinyin": "jiàn",
+  "word": "意见",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 139
+ },
+ {
+  "ch": "明",
+  "pinyin": "míng",
+  "word": "明天",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 140
+ },
+ {
+  "ch": "问",
+  "pinyin": "wèn",
+  "word": "问题",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 141
+ },
+ {
+  "ch": "力",
+  "pinyin": "lì",
+  "word": "力量",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 142
+ },
+ {
+  "ch": "理",
+  "pinyin": "lǐ",
+  "word": "道理",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 143
+ },
+ {
+  "ch": "点",
+  "pinyin": "diǎn",
+  "word": "点头",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 144
+ },
+ {
+  "ch": "文",
+  "pinyin": "wén",
+  "word": "文化",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 145
+ },
+ {
+  "ch": "几",
+  "pinyin": "jǐ",
+  "word": "几个",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 146
+ },
+ {
+  "ch": "定",
+  "pinyin": "dìng",
+  "word": "一定",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 147
+ },
+ {
+  "ch": "本",
+  "pinyin": "běn",
+  "word": "本来",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 148
+ },
+ {
+  "ch": "公",
+  "pinyin": "gōng",
+  "word": "公园",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 149
+ },
+ {
+  "ch": "特",
+  "pinyin": "tè",
+  "word": "特别",
+  "unit": 6,
+  "difficulty": 2,
+  "sortNo": 150
+ },
+ {
+  "ch": "做",
+  "pinyin": "zuò",
+  "word": "做饭",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 151
+ },
+ {
+  "ch": "外",
+  "pinyin": "wài",
+  "word": "外面",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 152
+ },
+ {
+  "ch": "孩",
+  "pinyin": "hái",
+  "word": "孩子",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 153
+ },
+ {
+  "ch": "相",
+  "pinyin": "xiāng",
+  "word": "相互",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 154
+ },
+ {
+  "ch": "西",
+  "pinyin": "xī",
+  "word": "西边",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 155
+ },
+ {
+  "ch": "果",
+  "pinyin": "guǒ",
+  "word": "水果",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 156
+ },
+ {
+  "ch": "走",
+  "pinyin": "zǒu",
+  "word": "走路",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 157
+ },
+ {
+  "ch": "将",
+  "pinyin": "jiāng",
+  "word": "将来",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 158
+ },
+ {
+  "ch": "月",
+  "pinyin": "yuè",
+  "word": "月亮",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 159
+ },
+ {
+  "ch": "十",
+  "pinyin": "shí",
+  "word": "十分",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 160
+ },
+ {
+  "ch": "实",
+  "pinyin": "shí",
+  "word": "真实",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 161
+ },
+ {
+  "ch": "向",
+  "pinyin": "xiàng",
+  "word": "方向",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 162
+ },
+ {
+  "ch": "声",
+  "pinyin": "shēng",
+  "word": "声音",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 163
+ },
+ {
+  "ch": "车",
+  "pinyin": "chē",
+  "word": "汽车",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 164
+ },
+ {
+  "ch": "全",
+  "pinyin": "quán",
+  "word": "完全",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 165
+ },
+ {
+  "ch": "信",
+  "pinyin": "xìn",
+  "word": "相信",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 166
+ },
+ {
+  "ch": "重",
+  "pinyin": "zhòng",
+  "word": "重要",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 167
+ },
+ {
+  "ch": "三",
+  "pinyin": "sān",
+  "word": "三角",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 168
+ },
+ {
+  "ch": "机",
+  "pinyin": "jī",
+  "word": "机会",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 169
+ },
+ {
+  "ch": "工",
+  "pinyin": "gōng",
+  "word": "工作",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 170
+ },
+ {
+  "ch": "物",
+  "pinyin": "wù",
+  "word": "物体",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 171
+ },
+ {
+  "ch": "气",
+  "pinyin": "qì",
+  "word": "空气",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 172
+ },
+ {
+  "ch": "每",
+  "pinyin": "měi",
+  "word": "每天",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 173
+ },
+ {
+  "ch": "并",
+  "pinyin": "bìng",
+  "word": "并且",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 174
+ },
+ {
+  "ch": "别",
+  "pinyin": "bié",
+  "word": "别人",
+  "unit": 7,
+  "difficulty": 2,
+  "sortNo": 175
+ },
+ {
+  "ch": "真",
+  "pinyin": "zhēn",
+  "word": "真正",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 176
+ },
+ {
+  "ch": "打",
+  "pinyin": "dǎ",
+  "word": "打开",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 177
+ },
+ {
+  "ch": "太",
+  "pinyin": "tài",
+  "word": "太阳",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 178
+ },
+ {
+  "ch": "新",
+  "pinyin": "xīn",
+  "word": "新鲜",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 179
+ },
+ {
+  "ch": "比",
+  "pinyin": "bǐ",
+  "word": "比较",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 180
+ },
+ {
+  "ch": "才",
+  "pinyin": "cái",
+  "word": "才能",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 181
+ },
+ {
+  "ch": "便",
+  "pinyin": "biàn",
+  "word": "方便",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 182
+ },
+ {
+  "ch": "夫",
+  "pinyin": "fū",
+  "word": "丈夫",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 183
+ },
+ {
+  "ch": "再",
+  "pinyin": "zài",
+  "word": "再见",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 184
+ },
+ {
+  "ch": "书",
+  "pinyin": "shū",
+  "word": "图书",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 185
+ },
+ {
+  "ch": "部",
+  "pinyin": "bù",
+  "word": "部分",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 186
+ },
+ {
+  "ch": "水",
+  "pinyin": "shuǐ",
+  "word": "水果",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 187
+ },
+ {
+  "ch": "像",
+  "pinyin": "xiàng",
+  "word": "好像",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 188
+ },
+ {
+  "ch": "眼",
+  "pinyin": "yǎn",
+  "word": "眼睛",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 189
+ },
+ {
+  "ch": "等",
+  "pinyin": "děng",
+  "word": "等待",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 190
+ },
+ {
+  "ch": "体",
+  "pinyin": "tǐ",
+  "word": "身体",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 191
+ },
+ {
+  "ch": "却",
+  "pinyin": "què",
+  "word": "后退",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 192
+ },
+ {
+  "ch": "加",
+  "pinyin": "jiā",
+  "word": "增加",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 193
+ },
+ {
+  "ch": "电",
+  "pinyin": "diàn",
+  "word": "电话",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 194
+ },
+ {
+  "ch": "主",
+  "pinyin": "zhǔ",
+  "word": "主要",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 195
+ },
+ {
+  "ch": "界",
+  "pinyin": "jiè",
+  "word": "世界",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 196
+ },
+ {
+  "ch": "门",
+  "pinyin": "mén",
+  "word": "大门",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 197
+ },
+ {
+  "ch": "利",
+  "pinyin": "lì",
+  "word": "利益",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 198
+ },
+ {
+  "ch": "海",
+  "pinyin": "hǎi",
+  "word": "大海",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 199
+ },
+ {
+  "ch": "受",
+  "pinyin": "shòu",
+  "word": "接受",
+  "unit": 8,
+  "difficulty": 2,
+  "sortNo": 200
+ },
+ {
+  "ch": "听",
+  "pinyin": "tīng",
+  "word": "听见",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 201
+ },
+ {
+  "ch": "表",
+  "pinyin": "biǎo",
+  "word": "手表",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 202
+ },
+ {
+  "ch": "德",
+  "pinyin": "dé",
+  "word": "道德",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 203
+ },
+ {
+  "ch": "少",
+  "pinyin": "shǎo",
+  "word": "多少",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 204
+ },
+ {
+  "ch": "克",
+  "pinyin": "kè",
+  "word": "千克",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 205
+ },
+ {
+  "ch": "代",
+  "pinyin": "dài",
+  "word": "年代",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 206
+ },
+ {
+  "ch": "员",
+  "pinyin": "yuán",
+  "word": "成员",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 207
+ },
+ {
+  "ch": "许",
+  "pinyin": "xǔ",
+  "word": "许多",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 208
+ },
+ {
+  "ch": "先",
+  "pinyin": "xiān",
+  "word": "先生",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 209
+ },
+ {
+  "ch": "口",
+  "pinyin": "kǒu",
+  "word": "开口",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 210
+ },
+ {
+  "ch": "由",
+  "pinyin": "yóu",
+  "word": "理由",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 211
+ },
+ {
+  "ch": "死",
+  "pinyin": "sǐ",
+  "word": "死亡",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 212
+ },
+ {
+  "ch": "安",
+  "pinyin": "ān",
+  "word": "安全",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 213
+ },
+ {
+  "ch": "写",
+  "pinyin": "xiě",
+  "word": "写字",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 214
+ },
+ {
+  "ch": "性",
+  "pinyin": "xìng",
+  "word": "性格",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 215
+ },
+ {
+  "ch": "马",
+  "pinyin": "mǎ",
+  "word": "马上",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 216
+ },
+ {
+  "ch": "光",
+  "pinyin": "guāng",
+  "word": "光明",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 217
+ },
+ {
+  "ch": "白",
+  "pinyin": "bái",
+  "word": "白色",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 218
+ },
+ {
+  "ch": "或",
+  "pinyin": "huò",
+  "word": "或者",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 219
+ },
+ {
+  "ch": "住",
+  "pinyin": "zhù",
+  "word": "居住",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 220
+ },
+ {
+  "ch": "难",
+  "pinyin": "nán",
+  "word": "困难",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 221
+ },
+ {
+  "ch": "望",
+  "pinyin": "wàng",
+  "word": "希望",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 222
+ },
+ {
+  "ch": "教",
+  "pinyin": "jiào",
+  "word": "教师",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 223
+ },
+ {
+  "ch": "命",
+  "pinyin": "mìng",
+  "word": "命令",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 224
+ },
+ {
+  "ch": "花",
+  "pinyin": "huā",
+  "word": "花朵",
+  "unit": 9,
+  "difficulty": 2,
+  "sortNo": 225
+ },
+ {
+  "ch": "结",
+  "pinyin": "jié",
+  "word": "结果",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 226
+ },
+ {
+  "ch": "乐",
+  "pinyin": "lè",
+  "word": "快乐",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 227
+ },
+ {
+  "ch": "色",
+  "pinyin": "sè",
+  "word": "颜色",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 228
+ },
+ {
+  "ch": "更",
+  "pinyin": "gèng",
+  "word": "更加",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 229
+ },
+ {
+  "ch": "拉",
+  "pinyin": "lā",
+  "word": "拉手",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 230
+ },
+ {
+  "ch": "东",
+  "pinyin": "dōng",
+  "word": "东方",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 231
+ },
+ {
+  "ch": "神",
+  "pinyin": "shén",
+  "word": "神奇",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 232
+ },
+ {
+  "ch": "记",
+  "pinyin": "jì",
+  "word": "记住",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 233
+ },
+ {
+  "ch": "处",
+  "pinyin": "chù",
+  "word": "到处",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 234
+ },
+ {
+  "ch": "让",
+  "pinyin": "ràng",
+  "word": "让开",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 235
+ },
+ {
+  "ch": "母",
+  "pinyin": "mǔ",
+  "word": "母亲",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 236
+ },
+ {
+  "ch": "父",
+  "pinyin": "fù",
+  "word": "父亲",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 237
+ },
+ {
+  "ch": "应",
+  "pinyin": "yīng",
+  "word": "应该",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 238
+ },
+ {
+  "ch": "直",
+  "pinyin": "zhí",
+  "word": "直接",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 239
+ },
+ {
+  "ch": "字",
+  "pinyin": "zì",
+  "word": "汉字",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 240
+ },
+ {
+  "ch": "场",
+  "pinyin": "chǎng",
+  "word": "场地",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 241
+ },
+ {
+  "ch": "平",
+  "pinyin": "píng",
+  "word": "平安",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 242
+ },
+ {
+  "ch": "报",
+  "pinyin": "bào",
+  "word": "报告",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 243
+ },
+ {
+  "ch": "友",
+  "pinyin": "yǒu",
+  "word": "朋友",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 244
+ },
+ {
+  "ch": "关",
+  "pinyin": "guān",
+  "word": "关心",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 245
+ },
+ {
+  "ch": "放",
+  "pinyin": "fàng",
+  "word": "放学",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 246
+ },
+ {
+  "ch": "至",
+  "pinyin": "zhì",
+  "word": "至于",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 247
+ },
+ {
+  "ch": "认",
+  "pinyin": "rèn",
+  "word": "认真",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 248
+ },
+ {
+  "ch": "接",
+  "pinyin": "jiē",
+  "word": "接着",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 249
+ },
+ {
+  "ch": "告",
+  "pinyin": "gào",
+  "word": "告诉",
+  "unit": 10,
+  "difficulty": 2,
+  "sortNo": 250
+ },
+ {
+  "ch": "入",
+  "pinyin": "rù",
+  "word": "进入",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 251
+ },
+ {
+  "ch": "笑",
+  "pinyin": "xiào",
+  "word": "微笑",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 252
+ },
+ {
+  "ch": "内",
+  "pinyin": "nèi",
+  "word": "内部",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 253
+ },
+ {
+  "ch": "英",
+  "pinyin": "yīng",
+  "word": "英语",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 254
+ },
+ {
+  "ch": "军",
+  "pinyin": "jūn",
+  "word": "军队",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 255
+ },
+ {
+  "ch": "候",
+  "pinyin": "hòu",
+  "word": "等候",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 256
+ },
+ {
+  "ch": "民",
+  "pinyin": "mín",
+  "word": "人民",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 257
+ },
+ {
+  "ch": "岁",
+  "pinyin": "suì",
+  "word": "岁月",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 258
+ },
+ {
+  "ch": "往",
+  "pinyin": "wǎng",
+  "word": "往往",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 259
+ },
+ {
+  "ch": "何",
+  "pinyin": "hé",
+  "word": "任何",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 260
+ },
+ {
+  "ch": "度",
+  "pinyin": "dù",
+  "word": "温度",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 261
+ },
+ {
+  "ch": "山",
+  "pinyin": "shān",
+  "word": "高山",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 262
+ },
+ {
+  "ch": "觉",
+  "pinyin": "jué",
+  "word": "感觉",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 263
+ },
+ {
+  "ch": "路",
+  "pinyin": "lù",
+  "word": "道路",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 264
+ },
+ {
+  "ch": "带",
+  "pinyin": "dài",
+  "word": "带领",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 265
+ },
+ {
+  "ch": "万",
+  "pinyin": "wàn",
+  "word": "一万",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 266
+ },
+ {
+  "ch": "男",
+  "pinyin": "nán",
+  "word": "男孩",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 267
+ },
+ {
+  "ch": "边",
+  "pinyin": "biān",
+  "word": "旁边",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 268
+ },
+ {
+  "ch": "风",
+  "pinyin": "fēng",
+  "word": "风车",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 269
+ },
+ {
+  "ch": "解",
+  "pinyin": "jiě",
+  "word": "解放",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 270
+ },
+ {
+  "ch": "叫",
+  "pinyin": "jiào",
+  "word": "叫声",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 271
+ },
+ {
+  "ch": "任",
+  "pinyin": "rèn",
+  "word": "任务",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 272
+ },
+ {
+  "ch": "金",
+  "pinyin": "jīn",
+  "word": "黄金",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 273
+ },
+ {
+  "ch": "快",
+  "pinyin": "kuài",
+  "word": "快乐",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 274
+ },
+ {
+  "ch": "原",
+  "pinyin": "yuán",
+  "word": "原来",
+  "unit": 11,
+  "difficulty": 3,
+  "sortNo": 275
+ },
+ {
+  "ch": "吃",
+  "pinyin": "chī",
+  "word": "吃饭",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 276
+ },
+ {
+  "ch": "妈",
+  "pinyin": "mā",
+  "word": "妈妈",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 277
+ },
+ {
+  "ch": "变",
+  "pinyin": "biàn",
+  "word": "变化",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 278
+ },
+ {
+  "ch": "通",
+  "pinyin": "tōng",
+  "word": "通过",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 279
+ },
+ {
+  "ch": "师",
+  "pinyin": "shī",
+  "word": "老师",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 280
+ },
+ {
+  "ch": "立",
+  "pinyin": "lì",
+  "word": "立正",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 281
+ },
+ {
+  "ch": "象",
+  "pinyin": "xiàng",
+  "word": "现象",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 282
+ },
+ {
+  "ch": "数",
+  "pinyin": "shù",
+  "word": "数字",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 283
+ },
+ {
+  "ch": "四",
+  "pinyin": "sì",
+  "word": "四季",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 284
+ },
+ {
+  "ch": "失",
+  "pinyin": "shī",
+  "word": "失去",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 285
+ },
+ {
+  "ch": "满",
+  "pinyin": "mǎn",
+  "word": "满意",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 286
+ },
+ {
+  "ch": "战",
+  "pinyin": "zhàn",
+  "word": "战争",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 287
+ },
+ {
+  "ch": "远",
+  "pinyin": "yuǎn",
+  "word": "远近",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 288
+ },
+ {
+  "ch": "格",
+  "pinyin": "gé",
+  "word": "格子",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 289
+ },
+ {
+  "ch": "士",
+  "pinyin": "shì",
+  "word": "士兵",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 290
+ },
+ {
+  "ch": "音",
+  "pinyin": "yīn",
+  "word": "音乐",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 291
+ },
+ {
+  "ch": "轻",
+  "pinyin": "qīng",
+  "word": "年轻",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 292
+ },
+ {
+  "ch": "目",
+  "pinyin": "mù",
+  "word": "目光",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 293
+ },
+ {
+  "ch": "条",
+  "pinyin": "tiáo",
+  "word": "条件",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 294
+ },
+ {
+  "ch": "病",
+  "pinyin": "bìng",
+  "word": "生病",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 295
+ },
+ {
+  "ch": "始",
+  "pinyin": "shǐ",
+  "word": "开始",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 296
+ },
+ {
+  "ch": "达",
+  "pinyin": "dá",
+  "word": "到达",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 297
+ },
+ {
+  "ch": "深",
+  "pinyin": "shēn",
+  "word": "深浅",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 298
+ },
+ {
+  "ch": "完",
+  "pinyin": "wán",
+  "word": "完成",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 299
+ },
+ {
+  "ch": "今",
+  "pinyin": "jīn",
+  "word": "今天",
+  "unit": 12,
+  "difficulty": 3,
+  "sortNo": 300
+ },
+ {
+  "ch": "提",
+  "pinyin": "tí",
+  "word": "提高",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 301
+ },
+ {
+  "ch": "求",
+  "pinyin": "qiú",
+  "word": "要求",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 302
+ },
+ {
+  "ch": "清",
+  "pinyin": "qīng",
+  "word": "清水",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 303
+ },
+ {
+  "ch": "王",
+  "pinyin": "wáng",
+  "word": "国王",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 304
+ },
+ {
+  "ch": "化",
+  "pinyin": "huà",
+  "word": "变化",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 305
+ },
+ {
+  "ch": "空",
+  "pinyin": "kōng",
+  "word": "天空",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 306
+ },
+ {
+  "ch": "业",
+  "pinyin": "yè",
+  "word": "事业",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 307
+ },
+ {
+  "ch": "思",
+  "pinyin": "sī",
+  "word": "思想",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 308
+ },
+ {
+  "ch": "切",
+  "pinyin": "qiè",
+  "word": "亲切",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 309
+ },
+ {
+  "ch": "怎",
+  "pinyin": "zěn",
+  "word": "怎么",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 310
+ },
+ {
+  "ch": "非",
+  "pinyin": "fēi",
+  "word": "是非",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 311
+ },
+ {
+  "ch": "找",
+  "pinyin": "zhǎo",
+  "word": "找到",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 312
+ },
+ {
+  "ch": "片",
+  "pinyin": "piàn",
+  "word": "照片",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 313
+ },
+ {
+  "ch": "罗",
+  "pinyin": "luó",
+  "word": "罗列",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 314
+ },
+ {
+  "ch": "钱",
+  "pinyin": "qián",
+  "word": "金钱",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 315
+ },
+ {
+  "ch": "吗",
+  "pinyin": "ma",
+  "word": "好吗",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 316
+ },
+ {
+  "ch": "语",
+  "pinyin": "yǔ",
+  "word": "语言",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 317
+ },
+ {
+  "ch": "元",
+  "pinyin": "yuán",
+  "word": "元旦",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 318
+ },
+ {
+  "ch": "喜",
+  "pinyin": "xǐ",
+  "word": "喜欢",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 319
+ },
+ {
+  "ch": "曾",
+  "pinyin": "céng",
+  "word": "曾经",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 320
+ },
+ {
+  "ch": "离",
+  "pinyin": "lí",
+  "word": "离开",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 321
+ },
+ {
+  "ch": "飞",
+  "pinyin": "fēi",
+  "word": "飞机",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 322
+ },
+ {
+  "ch": "科",
+  "pinyin": "kē",
+  "word": "科学",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 323
+ },
+ {
+  "ch": "言",
+  "pinyin": "yán",
+  "word": "语言",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 324
+ },
+ {
+  "ch": "干",
+  "pinyin": "gān",
+  "word": "干净",
+  "unit": 13,
+  "difficulty": 3,
+  "sortNo": 325
+ },
+ {
+  "ch": "流",
+  "pinyin": "liú",
+  "word": "流水",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 326
+ },
+ {
+  "ch": "欢",
+  "pinyin": "huān",
+  "word": "欢乐",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 327
+ },
+ {
+  "ch": "约",
+  "pinyin": "yuē",
+  "word": "约定",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 328
+ },
+ {
+  "ch": "各",
+  "pinyin": "gè",
+  "word": "各自",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 329
+ },
+ {
+  "ch": "即",
+  "pinyin": "jí",
+  "word": "立即",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 330
+ },
+ {
+  "ch": "指",
+  "pinyin": "zhǐ",
+  "word": "手指",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 331
+ },
+ {
+  "ch": "合",
+  "pinyin": "hé",
+  "word": "合作",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 332
+ },
+ {
+  "ch": "反",
+  "pinyin": "fǎn",
+  "word": "反对",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 333
+ },
+ {
+  "ch": "题",
+  "pinyin": "tí",
+  "word": "问题",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 334
+ },
+ {
+  "ch": "必",
+  "pinyin": "bì",
+  "word": "必须",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 335
+ },
+ {
+  "ch": "该",
+  "pinyin": "gāi",
+  "word": "应该",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 336
+ },
+ {
+  "ch": "论",
+  "pinyin": "lùn",
+  "word": "讨论",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 337
+ },
+ {
+  "ch": "交",
+  "pinyin": "jiāo",
+  "word": "交通",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 338
+ },
+ {
+  "ch": "终",
+  "pinyin": "zhōng",
+  "word": "终于",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 339
+ },
+ {
+  "ch": "林",
+  "pinyin": "lín",
+  "word": "森林",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 340
+ },
+ {
+  "ch": "请",
+  "pinyin": "qǐng",
+  "word": "请求",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 341
+ },
+ {
+  "ch": "早",
+  "pinyin": "zǎo",
+  "word": "早上",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 342
+ },
+ {
+  "ch": "买",
+  "pinyin": "mǎi",
+  "word": "购买",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 343
+ },
+ {
+  "ch": "紧",
+  "pinyin": "jǐn",
+  "word": "紧张",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 344
+ },
+ {
+  "ch": "城",
+  "pinyin": "chéng",
+  "word": "城市",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 345
+ },
+ {
+  "ch": "纸",
+  "pinyin": "zhǐ",
+  "word": "纸张",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 346
+ },
+ {
+  "ch": "玩",
+  "pinyin": "wán",
+  "word": "玩耍",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 347
+ },
+ {
+  "ch": "唱",
+  "pinyin": "chàng",
+  "word": "唱歌",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 348
+ },
+ {
+  "ch": "河",
+  "pinyin": "hé",
+  "word": "河水",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 349
+ },
+ {
+  "ch": "桌",
+  "pinyin": "zhuō",
+  "word": "桌子",
+  "unit": 14,
+  "difficulty": 3,
+  "sortNo": 350
+ }
+]

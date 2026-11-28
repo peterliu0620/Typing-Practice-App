@@ -1,10 +1,14 @@
 package com.typing.content.data;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.typing.content.entity.ChineseText;
 import com.typing.content.entity.CodeSnippet;
+import com.typing.content.entity.CommonChar;
 import com.typing.content.entity.SymbolItem;
 import com.typing.content.entity.WordItem;
+import com.typing.content.repository.ChineseTextRepository;
 import com.typing.content.repository.CodeSnippetRepository;
+import com.typing.content.repository.CommonCharRepository;
 import com.typing.content.repository.SymbolItemRepository;
 import com.typing.content.repository.WordItemRepository;
 import jakarta.annotation.PostConstruct;
@@ -24,6 +28,8 @@ import java.util.Map;
  *   java-snippets.json / python-snippets.json —— 代码片段
  *   symbols.json                             —— 编程符号 / 代码模式专项
  *   cet6.json / kaoyan.json                  —— 词汇
+ *   chinese-texts.json                       —— 中文练习文本（古诗词/名言/古文/散文）
+ *   common-chars.json                        —— 常用汉字（350 字，看拼音+组词输汉字）
  */
 @Component
 public class DataLoader {
@@ -33,6 +39,8 @@ public class DataLoader {
     private final CodeSnippetRepository snippetRepository;
     private final WordItemRepository wordRepository;
     private final SymbolItemRepository symbolRepository;
+    private final ChineseTextRepository chineseTextRepository;
+    private final CommonCharRepository commonCharRepository;
     private final ObjectMapper objectMapper = new ObjectMapper();
 
     @Value("${typing.content.seed-on-start:true}")
@@ -43,10 +51,14 @@ public class DataLoader {
 
     public DataLoader(CodeSnippetRepository snippetRepository,
                       WordItemRepository wordRepository,
-                      SymbolItemRepository symbolRepository) {
+                      SymbolItemRepository symbolRepository,
+                      ChineseTextRepository chineseTextRepository,
+                      CommonCharRepository commonCharRepository) {
         this.snippetRepository = snippetRepository;
         this.wordRepository = wordRepository;
         this.symbolRepository = symbolRepository;
+        this.chineseTextRepository = chineseTextRepository;
+        this.commonCharRepository = commonCharRepository;
     }
 
     @PostConstruct
@@ -57,6 +69,8 @@ public class DataLoader {
         seedSnippets();
         seedWords();
         seedSymbols();
+        seedChineseTexts();
+        seedCommonChars();
     }
 
     private void seedSymbols() {
@@ -156,6 +170,54 @@ public class DataLoader {
         } catch (Exception e) {
             log.warn("导入 {} 失败（可稍后通过接口补充数据）: {}", fileName, e.getMessage());
             return 0;
+        }
+    }
+
+    private void seedChineseTexts() {
+        if (chineseTextRepository.count() > 0) {
+            log.info("中文题库已存在（{} 篇），跳过导入", chineseTextRepository.count());
+            return;
+        }
+        try (InputStream in = new ClassPathResource("data/chinese-texts.json").getInputStream()) {
+            List<Map<String, Object>> items = objectMapper.readValue(
+                    in, objectMapper.getTypeFactory().constructCollectionType(List.class, Map.class));
+            for (Map<String, Object> item : items) {
+                ChineseText c = new ChineseText();
+                c.setCategory((String) item.getOrDefault("category", "poetry"));
+                c.setTitle((String) item.getOrDefault("title", "未命名"));
+                c.setAuthor((String) item.getOrDefault("author", "佚名"));
+                c.setDifficulty(((Number) item.getOrDefault("difficulty", 1)).intValue());
+                c.setContent((String) item.get("content"));
+                c.setComment((String) item.getOrDefault("comment", ""));
+                chineseTextRepository.save(c);
+            }
+            log.info("导入 chinese-texts.json：{} 篇", items.size());
+        } catch (Exception e) {
+            log.warn("导入 chinese-texts.json 失败（可稍后通过接口补充数据）: {}", e.getMessage());
+        }
+    }
+
+    private void seedCommonChars() {
+        if (commonCharRepository.count() > 0) {
+            log.info("常用字库已存在（{} 字），跳过导入", commonCharRepository.count());
+            return;
+        }
+        try (InputStream in = new ClassPathResource("data/common-chars.json").getInputStream()) {
+            List<Map<String, Object>> items = objectMapper.readValue(
+                    in, objectMapper.getTypeFactory().constructCollectionType(List.class, Map.class));
+            for (Map<String, Object> item : items) {
+                CommonChar c = new CommonChar();
+                c.setCh((String) item.get("ch"));
+                c.setPinyin((String) item.getOrDefault("pinyin", ""));
+                c.setWord((String) item.getOrDefault("word", ""));
+                c.setUnit(((Number) item.getOrDefault("unit", 1)).intValue());
+                c.setDifficulty(((Number) item.getOrDefault("difficulty", 1)).intValue());
+                c.setSortNo(((Number) item.getOrDefault("sortNo", 0)).intValue());
+                commonCharRepository.save(c);
+            }
+            log.info("导入 common-chars.json：{} 字", items.size());
+        } catch (Exception e) {
+            log.warn("导入 common-chars.json 失败（可稍后通过接口补充数据）: {}", e.getMessage());
         }
     }
 }

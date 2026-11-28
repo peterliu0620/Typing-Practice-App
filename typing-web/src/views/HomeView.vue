@@ -33,7 +33,7 @@
         </div>
       </div>
 
-      <!-- 两个练习模块 -->
+      <!-- 三个练习模块 -->
       <div class="module-grid">
         <div class="card module-card" @click="$router.push('/code')">
           <div class="m-icon">☕🐍</div>
@@ -46,6 +46,12 @@
           <h3>模块二 · 英文词汇打字</h3>
           <p>看释义拼写单词，或看单词巩固拼写。内置英语六级与考研核心词库，按单元推进，错词自动进错题本。</p>
           <div class="m-meta">六级 {{ wordMeta.cet6?.count || 0 }} 词 · 考研 {{ wordMeta.kaoyan?.count || 0 }} 词 →</div>
+        </div>
+        <div class="card module-card" @click="$router.push('/chinese')">
+          <div class="m-icon">📜</div>
+          <h3>模块三 · 中文打字</h3>
+          <p>从古诗词、名言警句到经典古文与散文名篇，逐字照打；也可以练 350 个最常用汉字，看拼音输汉字。中文标点同样要输入，速度按 CPM（字/分）评定。</p>
+          <div class="m-meta">古诗词 {{ chineseMeta.poetry?.count || 0 }} 篇 · 古文 {{ chineseMeta.classic?.count || 0 }} 篇 · 常用字 {{ charMeta.count || 0 }} 字 →</div>
         </div>
       </div>
 
@@ -86,19 +92,25 @@ const loading = ref(true)
 const stats = reactive({})
 const snippetMeta = reactive({ java: null, python: null })
 const wordMeta = reactive({ cet6: null, kaoyan: null })
+const chineseMeta = reactive({ poetry: null, quote: null, classic: null, prose: null })
+const charMeta = reactive({})
 const checkinInfo = reactive({ checkedToday: false, streakDays: 0, totalDays: 0, monthDays: [] })
 
 onMounted(async () => {
-  const [statsRes, snippetRes, wordRes, checkinRes] = await Promise.all([
+  const [statsRes, snippetRes, wordRes, chineseRes, checkinRes, charRes] = await Promise.all([
     api.stats(),
     api.snippetMeta(),
     api.wordMeta(),
-    api.myCheckin()
+    api.chineseMeta(),
+    api.myCheckin(),
+    api.charMeta()
   ])
   if (statsRes.ok) Object.assign(stats, statsRes.data)
   if (snippetRes.ok) Object.assign(snippetMeta, snippetRes.data)
   if (wordRes.ok) Object.assign(wordMeta, wordRes.data)
+  if (chineseRes.ok) Object.assign(chineseMeta, chineseRes.data)
   if (checkinRes.ok) Object.assign(checkinInfo, checkinRes.data)
+  if (charRes.ok) Object.assign(charMeta, charRes.data)
   loading.value = false
 })
 

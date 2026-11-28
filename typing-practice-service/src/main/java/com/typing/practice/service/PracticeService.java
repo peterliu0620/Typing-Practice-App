@@ -49,8 +49,9 @@ public class PracticeService {
 
     /** 开始一个练习会话 */
     public Long startSession(Long userId, StartSessionRequest req) {
-        if (!"code".equals(req.getType()) && !"word".equals(req.getType())) {
-            throw new com.typing.common.BizException("练习类型仅支持 code / word");
+        if (!"code".equals(req.getType()) && !"word".equals(req.getType())
+                && !"chinese".equals(req.getType()) && !"chinese_char".equals(req.getType())) {
+            throw new com.typing.common.BizException("练习类型仅支持 code / word / chinese / chinese_char");
         }
         TypingSession session = new TypingSession();
         session.setUserId(userId);
@@ -91,7 +92,7 @@ public class PracticeService {
         record.setDurationSec(req.getDurationSec());
         record.setTotalChars(totalChars);
         record.setErrorChars(errorChars);
-        record.setGrade(gradeOf(wpm, accuracy));
+        record.setGrade(gradeOf(session.getType(), wpm, cpm, accuracy));
         record.setErrorDetail(buildErrorDetail(req.getErrors()));
         recordRepository.save(record);
 
@@ -104,7 +105,8 @@ public class PracticeService {
         reportToRank(userId, username, record);
 
         return new com.typing.practice.dto.PracticeResultVO(
-                com.typing.practice.dto.RecordVO.from(record), newBest, newMistakes, commentOf(wpm, accuracy));
+                com.typing.practice.dto.RecordVO.from(record), newBest, newMistakes,
+                commentOf(session.getType(), wpm, cpm, accuracy));
     }
 
     /** 放弃会话 */
@@ -136,6 +138,7 @@ public class PracticeService {
         return Map.of(
                 "labels", recent.stream().map(r -> r.getCreatedAt().toLocalDate().toString()).toList(),
                 "wpm", recent.stream().map(PracticeRecord::getWpm).toList(),
+                "cpm", recent.stream().map(PracticeRecord::getCpm).toList(),
                 "accuracy", recent.stream().map(r -> Math.round(r.getAccuracy() * 10) / 10.0).toList());
     }
 
@@ -186,23 +189,23 @@ public class PracticeService {
 
     // ---------------- 内部逻辑 ----------------
 
-    /** 收集错题：word 按单词，code 按片段聚合 */
+    /** 收集错题：word / chinese_char 按单字词，code / chinese 按内容聚合 */
     private int collectMistakes(Long userId, TypingSession session, List<FinishSessionRequest.ErrorItem> errors) {
         if (errors == null || errors.isEmpty()) {
             return 0;
         }
         int newCount = 0;
-        if ("word".equals(session.getType())) {
+        if ("word".equals(session.getType()) || "chinese_char".equals(session.getType())) {
             for (FinishSessionRequest.ErrorItem e : errors) {
                 if (e.getRefId() == null) {
                     continue;
                 }
                 Mistake exist = mistakeRepository
-                        .findByUserIdAndTypeAndRefId(userId, "word", e.getRefId()).orElse(null);
+                        .findByUserIdAndTypeAndRefId(userId, session.getType(), e.getRefId()).orElse(null);
                 if (exist == null) {
                     Mistake m = new Mistake();
                     m.setUserId(userId);
-                    m.setType("word");
+                    m.setType(session.getType());
                     m.setRefId(e.getRefId());
                     m.setTitle(e.getExpected());
                     m.setTranslation(e.getTranslation());
@@ -221,13 +224,13 @@ public class PracticeService {
                 }
             }
         } else {
-            // code 模式：同一片段的错误聚合为一条错题
+            // code / chinese 模式：同一篇内容的错误聚合为一条错题
             Mistake exist = mistakeRepository
-                    .findByUserIdAndTypeAndRefId(userId, "code", session.getRefId()).orElse(null);
+                    .findByUserIdAndTypeAndRefId(userId, session.getType(), session.getRefId()).orElse(null);
             if (exist == null) {
                 Mistake m = new Mistake();
                 m.setUserId(userId);
-                m.setType("code");
+                m.setType(session.getType());
                 m.setRefId(session.getRefId());
                 m.setTitle(session.getTitle());
                 m.setErrorCount(errors.size());
@@ -256,6 +259,7 @@ public class PracticeService {
             body.put("type", record.getType());
             body.put("subject", record.getSubject());
             body.put("wpm", record.getWpm());
+            body.put("cpm", record.getCpm());
             body.put("accuracy", record.getAccuracy());
             body.put("recordId", record.getId());
             HttpHeaders headers = new HttpHeaders();
@@ -278,10 +282,28 @@ public class PracticeService {
         }
     }
 
-    /** 等级评定：S 极速且高准确 / A 优秀 / B 良好 / C 及格 / D 待提高 */
-    private String gradeOf(int wpm, double accuracy) {
+    /**
+     * 等级评定：S 极速且高准确 / A 优秀 / B 良好 / C 及格 / D 待提高。
+     * 代码与词汇按 WPM（每 5 字符折算 1 词）；
+     * 中文（文章 chinese / 常用字 chinese_char）按 CPM（字/分钟）——汉字一字一意，
+     * WPM 折算不适用，且正常中文打字速度远低于同数值的英文 WPM，故单列标准
+     * （参考：普通用户 40~60 字/分）。
+     */
+    private String gradeOf(String type, int wpm, int cpm, double accuracy) {
         if (accuracy < 80) {
             return "D";
+        }
+        if ("chinese".equals(type) || "chinese_char".equals(type)) {
+            if (cpm >= 100 && accuracy >= 98) {
+                return "S";
+            }
+            if (cpm >= 70 && accuracy >= 95) {
+                return "A";
+            }
+            if (cpm >= 45 && accuracy >= 90) {
+                return "B";
+            }
+            return "C";
         }
         if (wpm >= 80 && accuracy >= 98) {
             return "S";
@@ -295,17 +317,22 @@ public class PracticeService {
         return "C";
     }
 
-    private String commentOf(int wpm, double accuracy) {
+    private String commentOf(String type, int wpm, int cpm, double accuracy) {
         if (accuracy < 80) {
-            return "正确率偏低，先求稳再提速，建议把错词加入重练。";
+            return "正确率偏低，先求稳再提速，建议把出错的内容加入重练。";
         }
-        if (wpm >= 80) {
-            return "行云流水！这个速度已经超过大多数程序员了。";
+        boolean chineseSpeed = "chinese".equals(type) || "chinese_char".equals(type);
+        int speed = chineseSpeed ? cpm : wpm;
+        int fast = chineseSpeed ? 100 : 80;
+        int good = chineseSpeed ? 70 : 60;
+        int ok = chineseSpeed ? 45 : 40;
+        if (speed >= fast) {
+            return "行云流水！这个速度已经超过大多数使用者了。";
         }
-        if (wpm >= 60) {
+        if (speed >= good) {
             return "相当不错！保持节奏，注意常见易错字符。";
         }
-        if (wpm >= 40) {
+        if (speed >= ok) {
             return "稳定进步中，盲打熟练后速度还会上一个台阶。";
         }
         return "起步顺利，多练几遍肌肉记忆就形成了。";

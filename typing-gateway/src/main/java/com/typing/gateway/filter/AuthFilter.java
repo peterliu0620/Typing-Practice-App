@@ -36,6 +36,8 @@ public class AuthFilter implements GlobalFilter, Ordered {
             "/api/content/snippets/**",
             "/api/content/words/**",
             "/api/content/symbols/**",
+            "/api/content/chinese/**",
+            "/api/content/chars/**",
             "/api/rank/leaderboard",
             "/api/rank/report");
 

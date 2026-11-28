@@ -42,6 +42,7 @@ const navs = [
   { path: '/', icon: '🏠', label: '首页' },
   { path: '/code', icon: '☕', label: '编程语言练习' },
   { path: '/word', icon: '📖', label: '英文词汇练习' },
+  { path: '/chinese', icon: '📜', label: '中文练习' },
   { path: '/history', icon: '📈', label: '练习历史' },
   { path: '/mistakes', icon: '📕', label: '错题本' },
   { path: '/rank', icon: '🏆', label: '排行榜' },

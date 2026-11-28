@@ -62,7 +62,8 @@ const allAchievements = [
   { code: 'accuracy_100', icon: '🎯', name: '完美主义', desc: '一次 100% 正确率' },
   { code: 'streak_3', icon: '🔥', name: '坚持不懈', desc: '连续打卡 3 天' },
   { code: 'streak_7', icon: '💎', name: '一周坚持', desc: '连续打卡 7 天' },
-  { code: 'polyglot', icon: '🌟', name: '双语达人', desc: '代码与词汇都有涉猎' }
+  { code: 'polyglot', icon: '🌟', name: '双语达人', desc: '代码与词汇都有涉猎' },
+  { code: 'trilingual', icon: '🏅', name: '三全其美', desc: '代码、词汇与中文都有涉猎' }
 ]
 
 function hasAchievement(code) {

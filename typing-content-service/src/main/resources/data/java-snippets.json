@@ -1,258 +1,258 @@
 [
- {
-  "title": "第一个 Java 程序 Hello World",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "每一个 Java 程序都从 main 方法开始执行，这是所有 Java 学习者的起点。",
-  "keyPoints": "public static void main|System.out.println|类名与文件名一致",
-  "code": "public class HelloWorld {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}"
- },
- {
-  "title": "变量与基本数据类型",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "Java 是强类型语言，声明变量必须指定类型。注意 long 和 float 需要后缀。",
-  "keyPoints": "int long float double char boolean|变量命名规范",
-  "code": "public class Variables {\n    public static void main(String[] args) {\n        int age = 20;\n        long population = 1400000000L;\n        double price = 9.99;\n        char grade = 'A';\n        boolean isJavaFun = true;\n        String name = \"typing-app\";\n        System.out.println(name + \" is \" + age + \" years old\");\n    }\n}"
- },
- {
-  "title": "if-else 条件判断",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "if-else 是最常用的分支结构，注意条件必须放在圆括号中。",
-  "keyPoints": "if else if else|关系运算符|代码块花括号",
-  "code": "public class ScoreLevel {\n    public static void main(String[] args) {\n        int score = 85;\n        if (score >= 90) {\n            System.out.println(\"优秀\");\n        } else if (score >= 60) {\n            System.out.println(\"及格\");\n        } else {\n            System.out.println(\"不及格，需要努力\");\n        }\n    }\n}"
- },
- {
-  "title": "for 循环累加求和",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "for 循环三段式：初始化、条件判断、迭代。计算 1 到 100 的和。",
-  "keyPoints": "for 循环|累加器|i++ 与 ++i",
-  "code": "public class SumOneToHundred {\n    public static void main(String[] args) {\n        int sum = 0;\n        for (int i = 1; i <= 100; i++) {\n            sum += i;\n        }\n        System.out.println(\"1 到 100 的和为: \" + sum);\n    }\n}"
- },
- {
-  "title": "while 循环猜数字",
-  "category": "basic",
-  "difficulty": 2,
-  "description": "while 循环在条件满足时重复执行，适合次数不确定的场景。",
-  "keyPoints": "while 循环|Random 随机数|break 跳出",
-  "code": "import java.util.Random;\n\npublic class GuessNumber {\n    public static void main(String[] args) {\n        Random random = new Random();\n        int target = random.nextInt(100) + 1;\n        int guess = 50;\n        while (guess != target) {\n            if (guess < target) {\n                guess++;\n            } else {\n                guess--;\n            }\n        }\n        System.out.println(\"猜到了: \" + guess);\n    }\n}"
- },
- {
-  "title": "数组遍历与最大值",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "数组是固定长度的同类型容器，通过下标访问，下标从 0 开始。",
-  "keyPoints": "数组声明|for-each 遍历|length 属性",
-  "code": "public class ArrayMax {\n    public static void main(String[] args) {\n        int[] scores = {88, 92, 76, 95, 81};\n        int max = scores[0];\n        for (int score : scores) {\n            if (score > max) {\n                max = score;\n            }\n        }\n        System.out.println(\"最高分: \" + max);\n    }\n}"
- },
- {
-  "title": "switch 星期判断",
-  "category": "basic",
-  "difficulty": 2,
-  "description": "switch 适合多分支等值判断，不要忘记 break，否则会贯穿执行。",
-  "keyPoints": "switch case break|default|case 贯穿",
-  "code": "public class WeekDay {\n    public static void main(String[] args) {\n        int day = 3;\n        switch (day) {\n            case 1:\n                System.out.println(\"星期一\");\n                break;\n            case 3:\n                System.out.println(\"星期三\");\n                break;\n            default:\n                System.out.println(\"其他日子\");\n        }\n    }\n}"
- },
- {
-  "title": "方法定义与调用",
-  "category": "basic",
-  "difficulty": 1,
-  "description": "方法封装可复用的逻辑，返回值类型与 return 匹配，void 表示无返回值。",
-  "keyPoints": "方法签名|参数传递|return 返回值",
-  "code": "public class Calculator {\n    static int add(int a, int b) {\n        return a + b;\n    }\n\n    public static void main(String[] args) {\n        int result = add(3, 5);\n        System.out.println(\"3 + 5 = \" + result);\n    }\n}"
- },
- {
-  "title": "类与对象基础",
-  "category": "oop",
-  "difficulty": 1,
-  "description": "类是对象的模板，new 关键字创建对象实例，点号访问成员。",
-  "keyPoints": "class 定义|new 实例化|构造器|this 关键字",
-  "code": "public class Animal {\n    String name;\n\n    public Animal(String name) {\n        this.name = name;\n    }\n\n    void speak() {\n        System.out.println(name + \" makes a sound\");\n    }\n\n    public static void main(String[] args) {\n        Animal cat = new Animal(\"小猫\");\n        cat.speak();\n    }\n}"
- },
- {
-  "title": "继承：Dog 继承 Animal",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "继承使用 extends，子类获得父类成员并可通过 super 调用父类构造器。",
-  "keyPoints": "extends 继承|super()|方法重写 @Override",
-  "code": "public class Dog extends Animal {\n    public Dog(String name) {\n        super(name);\n    }\n\n    @Override\n    void speak() {\n        System.out.println(name + \" says: 汪汪汪\");\n    }\n\n    public static void main(String[] args) {\n        Dog dog = new Dog(\"旺财\");\n        dog.speak();\n    }\n}"
- },
- {
-  "title": "接口与实现",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "接口定义行为契约，implements 实现接口必须实现全部抽象方法。",
-  "keyPoints": "interface 接口|implements 实现|多接口",
-  "code": "interface Flyable {\n    void fly();\n}\n\nclass Bird implements Flyable {\n    public void fly() {\n        System.out.println(\"小鸟展翅高飞\");\n    }\n}\n\npublic class InterfaceDemo {\n    public static void main(String[] args) {\n        Flyable bird = new Bird();\n        bird.fly();\n    }\n}"
- },
- {
-  "title": "抽象类：图形面积",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "抽象类不能实例化，抽象方法由子类实现，适合统一算法骨架。",
-  "keyPoints": "abstract 抽象类|抽象方法|子类实现",
-  "code": "abstract class Shape {\n    abstract double area();\n}\n\nclass Circle extends Shape {\n    double radius;\n\n    Circle(double radius) {\n        this.radius = radius;\n    }\n\n    double area() {\n        return Math.PI * radius * radius;\n    }\n}\n\npublic class AbstractDemo {\n    public static void main(String[] args) {\n        Shape circle = new Circle(2.0);\n        System.out.println(\"圆面积: \" + circle.area());\n    }\n}"
- },
- {
-  "title": "多态：父类引用指向子类",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "多态让同一方法调用在不同对象上表现不同行为，是面向对象的核心。",
-  "keyPoints": "向上转型|动态绑定|@Override 重写",
-  "code": "class Cat extends Animal {\n    public Cat(String name) {\n        super(name);\n    }\n\n    void speak() {\n        System.out.println(name + \" says: 喵喵喵\");\n    }\n}\n\npublic class PolymorphismDemo {\n    public static void main(String[] args) {\n        Animal[] animals = {new Dog(\"旺财\"), new Cat(\"咪咪\")};\n        for (Animal animal : animals) {\n            animal.speak();\n        }\n    }\n}"
- },
- {
-  "title": "封装：私有属性与 getter/setter",
-  "category": "oop",
-  "difficulty": 1,
-  "description": "封装隐藏内部细节，通过 public 方法控制访问，保护数据安全。",
-  "keyPoints": "private 私有|getter/setter|数据校验",
-  "code": "public class Student {\n    private String name;\n    private int score;\n\n    public String getName() {\n        return name;\n    }\n\n    public void setScore(int score) {\n        if (score >= 0 && score <= 100) {\n            this.score = score;\n        }\n    }\n\n    public int getScore() {\n        return score;\n    }\n}"
- },
- {
-  "title": "静态成员与工具类",
-  "category": "oop",
-  "difficulty": 2,
-  "description": "static 成员属于类而非实例，工具类通常将构造器私有化。",
-  "keyPoints": "static 修饰|类名调用|私有构造器",
-  "code": "public class MathUtils {\n    private MathUtils() {\n    }\n\n    public static int max(int a, int b) {\n        return a > b ? a : b;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(MathUtils.max(10, 20));\n    }\n}"
- },
- {
-  "title": "record 记录类（Java 17）",
-  "category": "oop",
-  "difficulty": 3,
-  "description": "record 用一行声明不可变数据类，自动生成构造器、getter、equals 等。",
-  "keyPoints": "record 声明|不可变|自动生成方法",
-  "code": "public record Point(int x, int y) {\n    public double distanceTo(Point other) {\n        int dx = this.x - other.x();\n        int dy = this.y - other.y();\n        return Math.sqrt(dx * dx + dy * dy);\n    }\n\n    public static void main(String[] args) {\n        Point p1 = new Point(0, 0);\n        Point p2 = new Point(3, 4);\n        System.out.println(p1.distanceTo(p2));\n    }\n}"
- },
- {
-  "title": "ArrayList 增删遍历",
-  "category": "collection",
-  "difficulty": 1,
-  "description": "ArrayList 是动态数组，查询快、增删慢，最常用的 List 实现。",
-  "keyPoints": "add get remove|size|for-each",
-  "code": "import java.util.ArrayList;\nimport java.util.List;\n\npublic class ListDemo {\n    public static void main(String[] args) {\n        List<String> fruits = new ArrayList<>();\n        fruits.add(\"苹果\");\n        fruits.add(\"香蕉\");\n        fruits.add(\"橙子\");\n        fruits.remove(\"香蕉\");\n        for (String fruit : fruits) {\n            System.out.println(fruit);\n        }\n    }\n}"
- },
- {
-  "title": "HashMap 词频统计",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "HashMap 按键值对存储，getOrDefault 一行实现词频统计。",
-  "keyPoints": "HashMap put get|getOrDefault|Map.Entry",
-  "code": "import java.util.HashMap;\nimport java.util.Map;\n\npublic class WordCount {\n    public static void main(String[] args) {\n        String[] words = {\"java\", \"python\", \"java\", \"go\", \"java\"};\n        Map<String, Integer> count = new HashMap<>();\n        for (String word : words) {\n            count.put(word, count.getOrDefault(word, 0) + 1);\n        }\n        System.out.println(count);\n    }\n}"
- },
- {
-  "title": "HashSet 去重",
-  "category": "collection",
-  "difficulty": 1,
-  "description": "HashSet 基于哈希表，元素不重复，没有下标概念。",
-  "keyPoints": "HashSet add|去重|无序性",
-  "code": "import java.util.HashSet;\nimport java.util.Set;\n\npublic class SetDemo {\n    public static void main(String[] args) {\n        Set<Integer> numbers = new HashSet<>();\n        numbers.add(1);\n        numbers.add(2);\n        numbers.add(1);\n        System.out.println(\"元素个数: \" + numbers.size());\n    }\n}"
- },
- {
-  "title": "Lambda 与 forEach 遍历",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "Java 8 引入 Lambda，让函数式编程更简洁，forEach 替代传统循环。",
-  "keyPoints": "Lambda 表达式|forEach|方法引用",
-  "code": "import java.util.List;\n\npublic class LambdaDemo {\n    public static void main(String[] args) {\n        List<String> languages = List.of(\"Java\", \"Python\", \"Go\");\n        languages.forEach(lang -> System.out.println(\"学习: \" + lang));\n    }\n}"
- },
- {
-  "title": "Collections.sort 排序",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "Collections 工具类提供排序等静态方法，Comparator 定制比较规则。",
-  "keyPoints": "Collections.sort|Comparator|lambda 比较器",
-  "code": "import java.util.ArrayList;\nimport java.util.Collections;\nimport java.util.List;\n\npublic class SortDemo {\n    public static void main(String[] args) {\n        List<Integer> nums = new ArrayList<>(List.of(3, 1, 4, 1, 5));\n        Collections.sort(nums);\n        Collections.sort(nums, (a, b) -> b - a);\n        System.out.println(nums);\n    }\n}"
- },
- {
-  "title": "HashMap 遍历两种方式",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "entrySet 同时拿到键和值效率更高，keySet 适合只需要键的场景。",
-  "keyPoints": "entrySet|keySet|泛型",
-  "code": "import java.util.Map;\n\npublic class MapIterate {\n    public static void main(String[] args) {\n        Map<String, Integer> scores = Map.of(\"语文\", 90, \"数学\", 85);\n        for (Map.Entry<String, Integer> entry : scores.entrySet()) {\n            System.out.println(entry.getKey() + \": \" + entry.getValue());\n        }\n    }\n}"
- },
- {
-  "title": "数组与 List 互转",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "Arrays.asList 返回固定大小 List，Stream 可收集为可变 List。",
-  "keyPoints": "Arrays.asList|Stream toList|toArray",
-  "code": "import java.util.Arrays;\nimport java.util.List;\nimport java.util.stream.Collectors;\n\npublic class ArrayConvert {\n    public static void main(String[] args) {\n        String[] array = {\"a\", \"b\", \"c\"};\n        List<String> list = Arrays.asList(array);\n        String[] back = list.toArray(new String[0]);\n        System.out.println(back.length);\n    }\n}"
- },
- {
-  "title": "Queue 队列先进先出",
-  "category": "collection",
-  "difficulty": 2,
-  "description": "LinkedList 实现 Queue，offer 入队、poll 出队，模拟排队场景。",
-  "keyPoints": "Queue offer poll peek|FIFO",
-  "code": "import java.util.LinkedList;\nimport java.util.Queue;\n\npublic class QueueDemo {\n    public static void main(String[] args) {\n        Queue<String> queue = new LinkedList<>();\n        queue.offer(\"一号\");\n        queue.offer(\"二号\");\n        System.out.println(queue.poll());\n        System.out.println(queue.peek());\n    }\n}"
- },
- {
-  "title": "try-catch 捕获异常",
-  "category": "exception",
-  "difficulty": 1,
-  "description": "try 中放可能出错的代码，catch 捕获指定异常并处理，程序不会崩溃。",
-  "keyPoints": "try catch|ArithmeticException|异常类型",
-  "code": "public class TryCatchDemo {\n    public static void main(String[] args) {\n        try {\n            int result = 10 / 0;\n            System.out.println(result);\n        } catch (ArithmeticException e) {\n            System.out.println(\"除数不能为 0\");\n        }\n    }\n}"
- },
- {
-  "title": "try-with-resources 自动关流",
-  "category": "exception",
-  "difficulty": 2,
-  "description": "实现了 AutoCloseable 的资源会自动关闭，无需手动 finally。",
-  "keyPoints": "try-with-resources|AutoCloseable|Scanner",
-  "code": "import java.util.Scanner;\n\npublic class ResourceDemo {\n    public static void main(String[] args) {\n        try (Scanner scanner = new Scanner(System.in)) {\n            System.out.print(\"请输入: \");\n            String line = scanner.nextLine();\n            System.out.println(\"你输入了: \" + line);\n        }\n    }\n}"
- },
- {
-  "title": "自定义业务异常",
-  "category": "exception",
-  "difficulty": 2,
-  "description": "继承 Exception 定义业务异常，让错误信息更贴合业务语义。",
-  "keyPoints": "extends Exception|throw 抛出|throws 声明",
-  "code": "class BalanceException extends Exception {\n    public BalanceException(String message) {\n        super(message);\n    }\n}\n\npublic class WithdrawDemo {\n    static void withdraw(double balance, double amount) throws BalanceException {\n        if (amount > balance) {\n            throw new BalanceException(\"余额不足\");\n        }\n    }\n}"
- },
- {
-  "title": "finally 与多重 catch",
-  "category": "exception",
-  "difficulty": 2,
-  "description": "finally 无论是否异常都会执行；多 catch 按具体到通用排列。",
-  "keyPoints": "finally|多重 catch|异常顺序",
-  "code": "public class FinallyDemo {\n    public static void main(String[] args) {\n        try {\n            int[] arr = new int[3];\n            arr[5] = 1;\n        } catch (ArrayIndexOutOfBoundsException e) {\n            System.out.println(\"数组越界\");\n        } catch (Exception e) {\n            System.out.println(\"其他异常\");\n        } finally {\n            System.out.println(\"清理完成\");\n        }\n    }\n}"
- },
- {
-  "title": "字符串常用操作",
-  "category": "common",
-  "difficulty": 1,
-  "description": "String 是不可变对象，split 分割、trim 去空格、replace 替换最常用。",
-  "keyPoints": "String 不可变|split|trim|replace",
-  "code": "public class StringDemo {\n    public static void main(String[] args) {\n        String text = \" Java, Python, Go \";\n        String[] parts = text.trim().split(\", \");\n        for (String part : parts) {\n            System.out.println(part);\n        }\n    }\n}"
- },
- {
-  "title": "Stream 过滤与映射",
-  "category": "common",
-  "difficulty": 2,
-  "description": "Stream 流式处理集合：filter 过滤、map 转换、collect 收集。",
-  "keyPoints": "stream filter map collect|方法链",
-  "code": "import java.util.List;\nimport java.util.stream.Collectors;\n\npublic class StreamDemo {\n    public static void main(String[] args) {\n        List<Integer> nums = List.of(1, 2, 3, 4, 5, 6);\n        List<Integer> evens = nums.stream()\n                .filter(n -> n % 2 == 0)\n                .map(n -> n * n)\n                .collect(Collectors.toList());\n        System.out.println(evens);\n    }\n}"
- },
- {
-  "title": "Stream 统计与归约",
-  "category": "common",
-  "difficulty": 2,
-  "description": "reduce 归约求和，mapToInt 避免装箱开销，max/min 求极值。",
-  "keyPoints": "reduce|mapToInt|orElse 默认值",
-  "code": "import java.util.List;\n\npublic class StreamSum {\n    public static void main(String[] args) {\n        List<Integer> scores = List.of(90, 85, 78, 92);\n        int total = scores.stream().mapToInt(Integer::intValue).sum();\n        int max = scores.stream().mapToInt(Integer::intValue).max().orElse(0);\n        System.out.println(\"总分: \" + total + \", 最高: \" + max);\n    }\n}"
- },
- {
-  "title": "LocalDateTime 日期时间",
-  "category": "common",
-  "difficulty": 2,
-  "description": "Java 8 新时间 API 不可变且线程安全，替代旧的 Date 与 Calendar。",
-  "keyPoints": "LocalDateTime|DateTimeFormatter|now()",
-  "code": "import java.time.LocalDateTime;\nimport java.time.format.DateTimeFormatter;\n\npublic class DateTimeDemo {\n    public static void main(String[] args) {\n        LocalDateTime now = LocalDateTime.now();\n        DateTimeFormatter formatter = DateTimeFormatter.ofPattern(\"yyyy-MM-dd HH:mm\");\n        System.out.println(now.format(formatter));\n    }\n}"
- }
+  {
+    "title": "第一个 Java 程序 Hello World",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "每一个 Java 程序都从 main 方法开始执行，这是所有 Java 学习者的起点。",
+    "keyPoints": "public static void main|System.out.println|类名与文件名一致",
+    "code": "public class HelloWorld {\n    // main 方法是程序的入口，所有 Java 程序都从这里开始执行\n    public static void main(String[] args) {\n        // System.out.println 的作用是在控制台打印一行文字\n        System.out.println(\"Hello, World!\");\n    }\n}"
+  },
+  {
+    "title": "变量与基本数据类型",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "Java 是强类型语言，声明变量必须指定类型。注意 long 和 float 需要后缀。",
+    "keyPoints": "int long float double char boolean|变量命名规范",
+    "code": "public class Variables {\n    public static void main(String[] args) {\n        // int 用来存整数，例如年龄、数量\n        int age = 20;\n        // long 存更大的整数，数字后面要加大写 L 作为标记\n        long population = 1400000000L;\n        // double 存小数，例如价格、体重\n        double price = 9.99;\n        // char 存单个字符，值用单引号包起来\n        char grade = 'A';\n        // boolean 表示真或假，常用于开关、判断结果\n        boolean isJavaFun = true;\n        // String 存一串文字，例如姓名、地址\n        String name = \"typing-app\";\n        // 用加号把文字和变量拼在一起输出\n        System.out.println(name + \" is \" + age + \" years old\");\n    }\n}"
+  },
+  {
+    "title": "if-else 条件判断",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "if-else 是最常用的分支结构，注意条件必须放在圆括号中。",
+    "keyPoints": "if else if else|关系运算符|代码块花括号",
+    "code": "public class ScoreLevel {\n    public static void main(String[] args) {\n        int score = 85;\n        // 如果分数大于等于九十，判定为优秀\n        if (score >= 90) {\n            System.out.println(\"优秀\");\n        // 否则如果大于等于六十，判定为及格\n        } else if (score >= 60) {\n            System.out.println(\"及格\");\n        // 以上都不满足，判定为不及格\n        } else {\n            System.out.println(\"不及格，需要努力\");\n        }\n    }\n}"
+  },
+  {
+    "title": "for 循环累加求和",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "for 循环三段式：初始化、条件判断、迭代。计算 1 到 100 的和。",
+    "keyPoints": "for 循环|累加器|i++ 与 ++i",
+    "code": "public class SumOneToHundred {\n    public static void main(String[] args) {\n        // sum 是累加器，先放到零\n        int sum = 0;\n        // 循环三要素：初始化、条件、变化；这里让 i 从一数到一百\n        for (int i = 1; i <= 100; i++) {\n            // 每次把当前的 i 加进 sum\n            sum += i;\n        }\n        System.out.println(\"1 到 100 的和为: \" + sum);\n    }\n}"
+  },
+  {
+    "title": "while 循环猜数字",
+    "category": "basic",
+    "difficulty": 2,
+    "description": "while 循环在条件满足时重复执行，适合次数不确定的场景。",
+    "keyPoints": "while 循环|Random 随机数|break 跳出",
+    "code": "import java.util.Random;\n\npublic class GuessNumber {\n    public static void main(String[] args) {\n        // Random 是随机数工具，nextInt 取零到九十九，加一后为一到一百\n        Random random = new Random();\n        int target = random.nextInt(100) + 1;\n        int guess = 50;\n        // 条件不满足就一直循环：猜小了往大改，猜大了往小改\n        while (guess != target) {\n            if (guess < target) {\n                guess++;\n            } else {\n                guess--;\n            }\n        }\n        System.out.println(\"猜到了: \" + guess);\n    }\n}"
+  },
+  {
+    "title": "数组遍历与最大值",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "数组是固定长度的同类型容器，通过下标访问，下标从 0 开始。",
+    "keyPoints": "数组声明|for-each 遍历|length 属性",
+    "code": "public class ArrayMax {\n    public static void main(String[] args) {\n        // 花括号直接初始化数组，下标从零开始\n        int[] scores = {88, 92, 76, 95, 81};\n        // 先假设第一个元素是最大值\n        int max = scores[0];\n        // 遍历数组，逐个取出分数\n        for (int score : scores) {\n            // 遇到更大的就更新最大值\n            if (score > max) {\n                max = score;\n            }\n        }\n        System.out.println(\"最高分: \" + max);\n    }\n}"
+  },
+  {
+    "title": "switch 星期判断",
+    "category": "basic",
+    "difficulty": 2,
+    "description": "switch 适合多分支等值判断，不要忘记 break，否则会贯穿执行。",
+    "keyPoints": "switch case break|default|case 贯穿",
+    "code": "public class WeekDay {\n    public static void main(String[] args) {\n        int day = 3;\n        // 按值分支：day 是三时输出星期三\n        switch (day) {\n            case 1:\n                System.out.println(\"星期一\");\n                // 匹配成功后立刻停下，否则会继续往下跑\n                break;\n            case 3:\n                System.out.println(\"星期三\");\n                // 每个分支后面都要停一下\n                break;\n            // 以上都不匹配时走这里\n            default:\n                System.out.println(\"其他日子\");\n        }\n    }\n}"
+  },
+  {
+    "title": "方法定义与调用",
+    "category": "basic",
+    "difficulty": 1,
+    "description": "方法封装可复用的逻辑，返回值类型与 return 匹配，void 表示无返回值。",
+    "keyPoints": "方法签名|参数传递|return 返回值",
+    "code": "public class Calculator {\n    // 定义一个相加的方法：传入两个整数，返回它们的和\n    static int add(int a, int b) {\n        return a + b;\n    }\n\n    public static void main(String[] args) {\n        // 调用 add 方法，把结果存进 result\n        int result = add(3, 5);\n        System.out.println(\"3 + 5 = \" + result);\n    }\n}"
+  },
+  {
+    "title": "类与对象基础",
+    "category": "oop",
+    "difficulty": 1,
+    "description": "类是对象的模板，new 关键字创建对象实例，点号访问成员。",
+    "keyPoints": "class 定义|new 实例化|构造器|this 关键字",
+    "code": "public class Animal {\n    // 每个动物都有一个名字\n    String name;\n\n    // 构造器：创建对象时自动调用，把名字存进 name\n    public Animal(String name) {\n        this.name = name;\n    }\n\n    // 说话方法：打印动物发出的声音\n    void speak() {\n        System.out.println(name + \" makes a sound\");\n    }\n\n    public static void main(String[] args) {\n        // 创建一只小猫对象，cat 指向它\n        Animal cat = new Animal(\"小猫\");\n        cat.speak();\n    }\n}"
+  },
+  {
+    "title": "继承：Dog 继承 Animal",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "继承使用 extends，子类获得父类成员并可通过 super 调用父类构造器。",
+    "keyPoints": "extends 继承|super()|方法重写 @Override",
+    "code": "public class Dog extends Animal {\n    // 子类构造器先把名字交给父类构造器\n    public Dog(String name) {\n        super(name);\n    }\n\n    // 重写父类的说话方法：狗会汪汪叫\n    @Override\n    void speak() {\n        System.out.println(name + \" says: 汪汪汪\");\n    }\n\n    public static void main(String[] args) {\n        Dog dog = new Dog(\"旺财\");\n        dog.speak();\n    }\n}"
+  },
+  {
+    "title": "接口与实现",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "接口定义行为契约，implements 实现接口必须实现全部抽象方法。",
+    "keyPoints": "interface 接口|implements 实现|多接口",
+    "code": "// 接口像一份合同：规定实现者必须会飞\ninterface Flyable {\n    void fly();\n}\n\n// Bird 实现 Flyable，就要提供飞的具体行为\nclass Bird implements Flyable {\n    public void fly() {\n        System.out.println(\"小鸟展翅高飞\");\n    }\n}\n\npublic class InterfaceDemo {\n    public static void main(String[] args) {\n        // 用接口类型引用具体对象，调用时执行真实实现\n        Flyable bird = new Bird();\n        bird.fly();\n    }\n}"
+  },
+  {
+    "title": "抽象类：图形面积",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "抽象类不能实例化，抽象方法由子类实现，适合统一算法骨架。",
+    "keyPoints": "abstract 抽象类|抽象方法|子类实现",
+    "code": "// 抽象类不能直接创建对象，但可以规定子类必须会算面积\nabstract class Shape {\n    abstract double area();\n}\n\n// Circle 是具体形状，补上面积的计算方式\nclass Circle extends Shape {\n    double radius;\n\n    Circle(double radius) {\n        this.radius = radius;\n    }\n\n    double area() {\n        // 圆面积等于圆周率乘半径的平方\n        return Math.PI * radius * radius;\n    }\n}\n\npublic class AbstractDemo {\n    public static void main(String[] args) {\n        // 用父类引用指向子类对象，调用时执行子类的算法\n        Shape circle = new Circle(2.0);\n        System.out.println(\"圆面积: \" + circle.area());\n    }\n}"
+  },
+  {
+    "title": "多态：父类引用指向子类",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "多态让同一方法调用在不同对象上表现不同行为，是面向对象的核心。",
+    "keyPoints": "向上转型|动态绑定|@Override 重写",
+    "code": "class Cat extends Animal {\n    public Cat(String name) {\n        super(name);\n    }\n\n    // 同一句 speak，猫有猫的回答\n    void speak() {\n        System.out.println(name + \" says: 喵喵喵\");\n    }\n}\n\npublic class PolymorphismDemo {\n    public static void main(String[] args) {\n        // 狗和猫都放进 Animal 数组，各自按自己的方式说话\n        Animal[] animals = {new Dog(\"旺财\"), new Cat(\"咪咪\")};\n        // 遍历数组，同一个 speak 调用表现出不同行为，这就是多态\n        for (Animal animal : animals) {\n            animal.speak();\n        }\n    }\n}"
+  },
+  {
+    "title": "封装：私有属性与 getter/setter",
+    "category": "oop",
+    "difficulty": 1,
+    "description": "封装隐藏内部细节，通过 public 方法控制访问，保护数据安全。",
+    "keyPoints": "private 私有|getter/setter|数据校验",
+    "code": "public class Student {\n    // 私有属性：类外部不能直接访问，只能走公共方法\n    private String name;\n    private int score;\n\n    // 读取姓名\n    public String getName() {\n        return name;\n    }\n\n    // 修改分数前先校验，零到一百分之外一律拒绝\n    public void setScore(int score) {\n        if (score >= 0 && score <= 100) {\n            this.score = score;\n        }\n    }\n\n    // 读取分数\n    public int getScore() {\n        return score;\n    }\n}"
+  },
+  {
+    "title": "静态成员与工具类",
+    "category": "oop",
+    "difficulty": 2,
+    "description": "static 成员属于类而非实例，工具类通常将构造器私有化。",
+    "keyPoints": "static 修饰|类名调用|私有构造器",
+    "code": "public class MathUtils {\n    // 私有构造器：禁止别人创建这个类的对象，它只提供静态工具\n    private MathUtils() {\n    }\n\n    // 静态方法：用类名直接调用，不需要先创建对象\n    public static int max(int a, int b) {\n        // 三元运算符：条件成立取前者，否则取后者\n        return a > b ? a : b;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(MathUtils.max(10, 20));\n    }\n}"
+  },
+  {
+    "title": "record 记录类（Java 17）",
+    "category": "oop",
+    "difficulty": 3,
+    "description": "record 用一行声明不可变数据类，自动生成构造器、getter、equals 等。",
+    "keyPoints": "record 声明|不可变|自动生成方法",
+    "code": "// record 一行写出一个不可变的数据类，自动带上构造器和取值方法\npublic record Point(int x, int y) {\n    // 计算到另一个点的距离：先求横纵坐标差，再用勾股定理\n    public double distanceTo(Point other) {\n        int dx = this.x - other.x();\n        int dy = this.y - other.y();\n        return Math.sqrt(dx * dx + dy * dy);\n    }\n\n    public static void main(String[] args) {\n        Point p1 = new Point(0, 0);\n        Point p2 = new Point(3, 4);\n        System.out.println(p1.distanceTo(p2));\n    }\n}"
+  },
+  {
+    "title": "ArrayList 增删遍历",
+    "category": "collection",
+    "difficulty": 1,
+    "description": "ArrayList 是动态数组，查询快、增删慢，最常用的 List 实现。",
+    "keyPoints": "add get remove|size|for-each",
+    "code": "import java.util.ArrayList;\nimport java.util.List;\n\npublic class ListDemo {\n    public static void main(String[] args) {\n        // List 是接口，ArrayList 是可变长度的实现，尖括号里放元素类型\n        List<String> fruits = new ArrayList<>();\n        // add 往末尾追加元素\n        fruits.add(\"苹果\");\n        fruits.add(\"香蕉\");\n        fruits.add(\"橙子\");\n        // remove 按值删除元素\n        fruits.remove(\"香蕉\");\n        // 遍历打印剩下的水果\n        for (String fruit : fruits) {\n            System.out.println(fruit);\n        }\n    }\n}"
+  },
+  {
+    "title": "HashMap 词频统计",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "HashMap 按键值对存储，getOrDefault 一行实现词频统计。",
+    "keyPoints": "HashMap put get|getOrDefault|Map.Entry",
+    "code": "import java.util.HashMap;\nimport java.util.Map;\n\npublic class WordCount {\n    public static void main(String[] args) {\n        String[] words = {\"java\", \"python\", \"java\", \"go\", \"java\"};\n        // HashMap 按键值对存数据，这里统计每个词出现几次\n        Map<String, Integer> count = new HashMap<>();\n        for (String word : words) {\n            // getOrDefault 取不到就默认零，加一后放回，一行完成计数\n            count.put(word, count.getOrDefault(word, 0) + 1);\n        }\n        System.out.println(count);\n    }\n}"
+  },
+  {
+    "title": "HashSet 去重",
+    "category": "collection",
+    "difficulty": 1,
+    "description": "HashSet 基于哈希表，元素不重复，没有下标概念。",
+    "keyPoints": "HashSet add|去重|无序性",
+    "code": "import java.util.HashSet;\nimport java.util.Set;\n\npublic class SetDemo {\n    public static void main(String[] args) {\n        // Set 集合自动去重，重复添加同一个数只会保留一份\n        Set<Integer> numbers = new HashSet<>();\n        numbers.add(1);\n        numbers.add(2);\n        numbers.add(1);\n        // size 返回元素个数，这里结果是二\n        System.out.println(\"元素个数: \" + numbers.size());\n    }\n}"
+  },
+  {
+    "title": "Lambda 与 forEach 遍历",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "Java 8 引入 Lambda，让函数式编程更简洁，forEach 替代传统循环。",
+    "keyPoints": "Lambda 表达式|forEach|方法引用",
+    "code": "import java.util.List;\n\npublic class LambdaDemo {\n    public static void main(String[] args) {\n        // List.of 快速创建不可变列表\n        List<String> languages = List.of(\"Java\", \"Python\", \"Go\");\n        // Lambda 把方法写得像变量一样轻巧，箭头左边是参数，右边是做法\n        languages.forEach(lang -> System.out.println(\"学习: \" + lang));\n    }\n}"
+  },
+  {
+    "title": "Collections.sort 排序",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "Collections 工具类提供排序等静态方法，Comparator 定制比较规则。",
+    "keyPoints": "Collections.sort|Comparator|lambda 比较器",
+    "code": "import java.util.ArrayList;\nimport java.util.Collections;\nimport java.util.List;\n\npublic class SortDemo {\n    public static void main(String[] args) {\n        List<Integer> nums = new ArrayList<>(List.of(3, 1, 4, 1, 5));\n        // Collections 是工具类，sort 默认按从小到大排\n        Collections.sort(nums);\n        // 传入比较器就可改规则：这里按从大到小排\n        Collections.sort(nums, (a, b) -> b - a);\n        System.out.println(nums);\n    }\n}"
+  },
+  {
+    "title": "HashMap 遍历两种方式",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "entrySet 同时拿到键和值效率更高，keySet 适合只需要键的场景。",
+    "keyPoints": "entrySet|keySet|泛型",
+    "code": "import java.util.Map;\n\npublic class MapIterate {\n    public static void main(String[] args) {\n        Map<String, Integer> scores = Map.of(\"语文\", 90, \"数学\", 85);\n        // entrySet 把键和值打包成一对，一次遍历同时拿到两者\n        for (Map.Entry<String, Integer> entry : scores.entrySet()) {\n            // getKey 取键，getValue 取值\n            System.out.println(entry.getKey() + \": \" + entry.getValue());\n        }\n    }\n}"
+  },
+  {
+    "title": "数组与 List 互转",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "Arrays.asList 返回固定大小 List，Stream 可收集为可变 List。",
+    "keyPoints": "Arrays.asList|Stream toList|toArray",
+    "code": "import java.util.Arrays;\nimport java.util.List;\nimport java.util.stream.Collectors;\n\npublic class ArrayConvert {\n    public static void main(String[] args) {\n        String[] array = {\"a\", \"b\", \"c\"};\n        // asList 把数组包装成列表，但大小固定不能增删\n        List<String> list = Arrays.asList(array);\n        // toArray 再转回数组\n        String[] back = list.toArray(new String[0]);\n        System.out.println(back.length);\n    }\n}"
+  },
+  {
+    "title": "Queue 队列先进先出",
+    "category": "collection",
+    "difficulty": 2,
+    "description": "LinkedList 实现 Queue，offer 入队、poll 出队，模拟排队场景。",
+    "keyPoints": "Queue offer poll peek|FIFO",
+    "code": "import java.util.LinkedList;\nimport java.util.Queue;\n\npublic class QueueDemo {\n    public static void main(String[] args) {\n        // 队列先进先出：offer 从队尾入队\n        Queue<String> queue = new LinkedList<>();\n        queue.offer(\"一号\");\n        queue.offer(\"二号\");\n        // poll 从队头取出并移除\n        System.out.println(queue.poll());\n        // peek 只看队头，不取出\n        System.out.println(queue.peek());\n    }\n}"
+  },
+  {
+    "title": "try-catch 捕获异常",
+    "category": "exception",
+    "difficulty": 1,
+    "description": "try 中放可能出错的代码，catch 捕获指定异常并处理，程序不会崩溃。",
+    "keyPoints": "try catch|ArithmeticException|异常类型",
+    "code": "public class TryCatchDemo {\n    public static void main(String[] args) {\n        // 把可能出错的代码放在这里\n        try {\n            int result = 10 / 0;\n            System.out.println(result);\n        // 除零会抛出算术异常，这里接住后程序不会崩溃\n        } catch (ArithmeticException e) {\n            System.out.println(\"除数不能为 0\");\n        }\n    }\n}"
+  },
+  {
+    "title": "try-with-resources 自动关流",
+    "category": "exception",
+    "difficulty": 2,
+    "description": "实现了 AutoCloseable 的资源会自动关闭，无需手动 finally。",
+    "keyPoints": "try-with-resources|AutoCloseable|Scanner",
+    "code": "import java.util.Scanner;\n\npublic class ResourceDemo {\n    public static void main(String[] args) {\n        // 这样打开的资源，语句结束会自动关闭，不用手动收尾\n        try (Scanner scanner = new Scanner(System.in)) {\n            System.out.print(\"请输入: \");\n            String line = scanner.nextLine();\n            System.out.println(\"你输入了: \" + line);\n        }\n    }\n}"
+  },
+  {
+    "title": "自定义业务异常",
+    "category": "exception",
+    "difficulty": 2,
+    "description": "继承 Exception 定义业务异常，让错误信息更贴合业务语义。",
+    "keyPoints": "extends Exception|throw 抛出|throws 声明",
+    "code": "// 自定义异常：继承 Exception，让错误信息更贴合业务\nclass BalanceException extends Exception {\n    public BalanceException(String message) {\n        // 把消息传给父类，方便统一获取\n        super(message);\n    }\n}\n\npublic class WithdrawDemo {\n    // 声明这个方法可能抛出异常，调用的人要负责处理\n    static void withdraw(double balance, double amount) throws BalanceException {\n        // 取款超过余额就主动抛出异常，阻止继续执行\n        if (amount > balance) {\n            throw new BalanceException(\"余额不足\");\n        }\n    }\n}"
+  },
+  {
+    "title": "finally 与多重 catch",
+    "category": "exception",
+    "difficulty": 2,
+    "description": "finally 无论是否异常都会执行；多 catch 按具体到通用排列。",
+    "keyPoints": "finally|多重 catch|异常顺序",
+    "code": "public class FinallyDemo {\n    public static void main(String[] args) {\n        try {\n            int[] arr = new int[3];\n            // 下标越界会抛异常\n            arr[5] = 1;\n        // 先接具体异常，再接通用异常，顺序不能反\n        } catch (ArrayIndexOutOfBoundsException e) {\n            System.out.println(\"数组越界\");\n        } catch (Exception e) {\n            System.out.println(\"其他异常\");\n        // 收尾块：无论有没有异常都会执行，适合做清理\n        } finally {\n            System.out.println(\"清理完成\");\n        }\n    }\n}"
+  },
+  {
+    "title": "字符串常用操作",
+    "category": "common",
+    "difficulty": 1,
+    "description": "String 是不可变对象，split 分割、trim 去空格、replace 替换最常用。",
+    "keyPoints": "String 不可变|split|trim|replace",
+    "code": "public class StringDemo {\n    public static void main(String[] args) {\n        String text = \" Java, Python, Go \";\n        // trim 去掉首尾空格，split 按逗号空格切成数组\n        String[] parts = text.trim().split(\", \");\n        // 遍历输出每个部分\n        for (String part : parts) {\n            System.out.println(part);\n        }\n    }\n}"
+  },
+  {
+    "title": "Stream 过滤与映射",
+    "category": "common",
+    "difficulty": 2,
+    "description": "Stream 流式处理集合：filter 过滤、map 转换、collect 收集。",
+    "keyPoints": "stream filter map collect|方法链",
+    "code": "import java.util.List;\nimport java.util.stream.Collectors;\n\npublic class StreamDemo {\n    public static void main(String[] args) {\n        List<Integer> nums = List.of(1, 2, 3, 4, 5, 6);\n        // 流式处理像流水线：filter 筛选偶数\n        List<Integer> evens = nums.stream()\n                .filter(n -> n % 2 == 0)\n                // map 把每个数转换成平方\n                .map(n -> n * n)\n                // collect 把结果收集成列表\n                .collect(Collectors.toList());\n        System.out.println(evens);\n    }\n}"
+  },
+  {
+    "title": "Stream 统计与归约",
+    "category": "common",
+    "difficulty": 2,
+    "description": "reduce 归约求和，mapToInt 避免装箱开销，max/min 求极值。",
+    "keyPoints": "reduce|mapToInt|orElse 默认值",
+    "code": "import java.util.List;\n\npublic class StreamSum {\n    public static void main(String[] args) {\n        List<Integer> scores = List.of(90, 85, 78, 92);\n        // mapToInt 转成基本类型流避免装箱，sum 直接求和\n        int total = scores.stream().mapToInt(Integer::intValue).sum();\n        // max 返回最大值，orElse 给个兜底默认值\n        int max = scores.stream().mapToInt(Integer::intValue).max().orElse(0);\n        System.out.println(\"总分: \" + total + \", 最高: \" + max);\n    }\n}"
+  },
+  {
+    "title": "LocalDateTime 日期时间",
+    "category": "common",
+    "difficulty": 2,
+    "description": "Java 8 新时间 API 不可变且线程安全，替代旧的 Date 与 Calendar。",
+    "keyPoints": "LocalDateTime|DateTimeFormatter|now()",
+    "code": "import java.time.LocalDateTime;\nimport java.time.format.DateTimeFormatter;\n\npublic class DateTimeDemo {\n    public static void main(String[] args) {\n        // now 取当前日期时间\n        LocalDateTime now = LocalDateTime.now();\n        // ofPattern 指定输出格式，大写 H 是二十四小时制\n        DateTimeFormatter formatter = DateTimeFormatter.ofPattern(\"yyyy-MM-dd HH:mm\");\n        System.out.println(now.format(formatter));\n    }\n}"
+  }
 ]
