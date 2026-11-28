@@ -1,0 +1,13 @@
+{
+  "name": "typing-app-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "typing-app 浏览器端实测脚本：中文模块 E2E 回归 + README 截图生成",
+  "scripts": {
+    "test": "node e2e-chinese.js",
+    "shots": "node screenshots.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.64.0"
+  }
+}
